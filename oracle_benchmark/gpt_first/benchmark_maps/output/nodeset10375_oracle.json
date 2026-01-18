@@ -1,0 +1,73 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "You have no idea how many people I've bribed",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I want an expose all book from this guy.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "The book would either be a \"tell-all\" or an \"exposé\". Not 'expose all'.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "It would if he got naked.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Why are you poor? I robbed three banks on my way to this public broadcast.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n6",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n7",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n3"
+    }
+  ]
+}

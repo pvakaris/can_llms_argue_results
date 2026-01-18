@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Bernie's Top Contributors (Career): 1. Machinists/Aerospace Workers Union 2. Teamsters Union 3. National Education Assn 4. United Auto Workers 5. United Food & Commercial Workers Union",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Compare to Hilary's top contributors: 1. Citigroup Inc 2. Goldman Sachs 3. DLA Piper 4. JPMorgan Chase & Co 5. Morgan Stanley",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Bernie is supported by blue-collar workers.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Hilary is backed by Wall Street.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Total contributions from all 5 groups: less than a hundred thousand dollars.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n4"
+    }
+  ]
+}

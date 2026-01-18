@@ -1,0 +1,163 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I represented Wall Street, as a senator from New York, and I went to Wall Street in December of 2007 — before the big crash that we had — and I basically said, ``cut it out! Quit foreclosing on homes! Quit engaging in these kinds of speculative behaviors.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I took on the Bush administration for the same thing.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "my plan would have the potential of actually sending the executives to jail.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Nobody went to jail after $ 100 billion in fines were paid and would give regulators the authority to go after the big banks.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "In my view, Secretary Clinton, you do not — Congress does not regulate Wall Street. Wall Street regulates Congress.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "We have got ta break off these banks. Going to them and saying, ``please, do the right thing '' is kind of naive.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "I think Dodd-Frank was a very good start, and I think that we have to implement it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "We have to prevent the Republicans from ripping it apart.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "We have to save the Consumer Financial Protection board, which is finally beginning to act to protect consumers.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "once we repealed Glass-Steagall back in the late 1999s, the big banks, the six of them, went from controlling, what, the equivalent of 15 percent of our GDP to now 65 percent of our GDP.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "you are not for Glass-Steagall. You are not for putting a firewall between this speculative, risky shadow banking behavior.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "I am, and the people of our country need a president who's on their side, willing to protect the Main Street economy from recklessness on Wall Street.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "everybody on this stage has changed a position or two.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "I never took a position on Keystone until I took a position on Keystone.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "I have been on the forefront of dealing with climate change, starting in 2009, when President Obama and I crashed a meeting with the Chinese and got them to sign up to the first international agreement to combat climate change that they'd ever joined.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n16",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n16",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n17",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n17",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n17",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n18",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n15"
+    }
+  ]
+}

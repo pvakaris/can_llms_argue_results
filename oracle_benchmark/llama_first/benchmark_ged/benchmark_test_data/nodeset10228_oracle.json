@@ -1,0 +1,60 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "When was the last time Chafee got to speak?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Who?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "The guy on the other end not complaining about how much time he's had to speak.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Mike Jones.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "More than 10 minutes, thats for sure",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n5"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "That's a regressive tax",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Just legalize weed. It's helped offset out lack of income tax here in Washington state.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Google \"Washington state budget\" then \"Washington marijuana revenues\". Sorry to burst your bubble.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I didn't say they cancelled out. That'd be pretty foolish, just that it helps offset our regressive tax.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Oh, no doubt about it! Just wondering how much extra we're talking for the lowest 20% of earners would be paying on food and school supplies. 20%? 30%? Are welfare benefits going to go up 40%+ to compensate? (($100 - $30) * 1.42 = $100)",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n6"
+    }
+  ]
+}

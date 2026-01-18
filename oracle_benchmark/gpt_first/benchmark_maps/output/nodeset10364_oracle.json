@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Tithing? wtf does that have to do with taxes",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Because Jesus.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Trying to sell the Flat Tax idea to the Christian demographic.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "It has more to do with appealing to the type of people they're trying to get to support them.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Nothing, unless you're in a theocracy.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I'm right because church",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n9",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n8"
+    }
+  ]
+}

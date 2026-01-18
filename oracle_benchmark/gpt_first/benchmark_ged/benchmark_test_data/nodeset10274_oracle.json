@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Does it seem that the time allotment for responses is too short?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "It was a 2.5 hour debate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "They have to give short times to get through all the topics and allow all candidates to weigh in.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "It also reduces the amount of rambling and fluff.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n5",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n4"
+    }
+  ]
+}

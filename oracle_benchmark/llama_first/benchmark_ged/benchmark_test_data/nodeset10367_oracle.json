@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Chris Christie freaking hugged Obama after a horrible natural disaster ravaged his home state you fucking tool.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I thought Reddit said that Rand Paul was supposed to be the rational one here.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He's a scumbag like all the others on the stage.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "But notice how Christie didn't acknowledge that he hugged Obama. Instead he just talked about the families of Sandy.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "It wasn't just a hug. It was a photo op for Obama during the 2012 campaign. At the same time Christie was refusing to meet with Romney.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n3"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Fox New is hosting this? ...Are they even pretending to hide their bias anymore?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Fox New is hosting this?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Are they even pretending to hide their bias anymore?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "The whole political process is corporate shit now.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "The whole political process is corporate shit now.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "There are at least two Fox News logos and two Facebook logos in like every shot.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "There are at least two Fox News logos and two Facebook logos in like every shot.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "They've actually been (perhaps surprisingly) really balanced so far and are asking a lot of relatively tough questions, as opposed to the usual agenda pushing.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "They've actually been (perhaps surprisingly) really balanced so far and are asking a lot of relatively tough questions, as opposed to the usual agenda pushing.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "MSNBC will host the Democratic one.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n16",
+      "text": "MSNBC will host the Democratic one.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "It goes both ways.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n18",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n19",
+      "text": "It goes both ways.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "text": "That would be awesome.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n21",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n22",
+      "text": "That would be awesome.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n23",
+      "text": "They're like \" Bush, question for you, Hillary, total bitch right\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n24",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n25",
+      "text": "They're like \" Bush, question for you, Hillary, total bitch right\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n26",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n27",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n28",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n29",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n30",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n2",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n15",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n17",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n18",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n20",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n21",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n23",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n24",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n7",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n10",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n26",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n22",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n27",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n25",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n28",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n4",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n13",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e27",
+      "fromID": "n29",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e28",
+      "fromID": "n29",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e29",
+      "fromID": "n4",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e30",
+      "fromID": "n19",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e31",
+      "fromID": "n30",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e32",
+      "fromID": "n30",
+      "toID": "n19"
+    }
+  ]
+}

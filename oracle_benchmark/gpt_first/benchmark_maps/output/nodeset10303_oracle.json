@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "He's saying he's not riding on his families success.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Hes trying to say he earned familiarity with his 'stituents.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I think he's referring to the fact that no one is giving him credit just for being a bush.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "The question was about what separates him from his brother. What he was trying to articulate (not so eloquently) is that in Florida, he's earned the right to not be lumped in the same category as his brother.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Pretty sure he was saying he earned recognition in FL as Jeb, not as Bush.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "He chose a strange way of wording it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I understood it just fine.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Sounds like you don't understand how rhetoric works...",
+      "type": "L"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n1"
+    }
+  ]
+}

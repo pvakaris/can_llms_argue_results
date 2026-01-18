@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "How are you supposed to straighten out the debt mess if the only way you know how to solve your own mess is declaring bankruptcy?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "HE. DECLARES. BANKRUPTCY",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He's blustering hopefully conservatives figure it out. Or don't and that way makes it easy for sander or Bernie or even biden to win",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I DECLARE BANKRUPTCY",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "THANK YOU! Its like we're taking crazy pills over here!",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "He didn't declare bankruptcy, he used this nation's laws.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n7"
+    }
+  ]
+}

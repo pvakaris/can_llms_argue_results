@@ -1,0 +1,146 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Wow, screw you Rand Paul.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Chris Christie freaking hugged Obama after a horrible natural disaster ravaged his home state you fucking tool.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I thought Reddit said that Rand Paul was supposed to be the rational one here.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He's a scumbag like all the others on the stage.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "You'll come to realize that the GOP really is a fucking mess overall.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "There's no rational thinking there man.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "But notice how Christie didn't acknowledge that he hugged Obama.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Instead he just talked about the families of Sandy.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "*9/11",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "It wasn't just a hug.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "It was a photo op for Obama during the 2012 campaign.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "At the same time Christie was refusing to meet with Romney.",
+      "type": "L"
+    },
+    {
+      "nodeID": "s1",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s2",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s3",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s4",
+      "type": "CA"
+    },
+    {
+      "nodeID": "s5",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "s1",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "s2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n11",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n12",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "s3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n4",
+      "toID": "s5"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "s5",
+      "toID": "n1"
+    }
+  ]
+}

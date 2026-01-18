@@ -1,0 +1,7 @@
+{
+  "input_tokens": 1313,
+  "output_tokens": 636,
+  "total_tokens": 1949,
+  "model": "meta-llama/Llama-3.1-70B-Instruct",
+  "elapsed_time": 354.01372957229614
+}

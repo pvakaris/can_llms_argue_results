@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Bernie zoning out",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "this guy isn't fit to be president",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Not listening to his tangent",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Senior moment",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Bern didn't handle that toss well at all",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n2"
+    }
+  ]
+}

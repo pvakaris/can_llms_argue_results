@@ -1,0 +1,1156 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "participant1: I disagree with setting a strict, uniform age limit across Europe.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I disagree with setting a strict, uniform age limit across Europe.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Considering varying road conditions and driver behaviors, a more nuanced approach is needed.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Considering varying road conditions and driver behaviors, a more nuanced approach is needed.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Perhaps a tiered system based on driving experience and demonstrated competency would be more effective.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Perhaps a tiered system based on driving experience and demonstrated competency would be more effective.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Furthermore, focusing on comprehensive driver education and ongoing assessment seems crucial for road safety.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Furthermore, focusing on comprehensive driver education and ongoing assessment seems crucial for road safety.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "participant2: I agree with the need for a nuanced approach, but I believe a blanket age limit would be overly simplistic.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "I agree with the need for a nuanced approach, but I believe a blanket age limit would be overly simplistic.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Instead of focusing solely on age, we should prioritize rigorous medical evaluations for all drivers, regardless of their years.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Instead of focusing solely on age, we should prioritize rigorous medical evaluations for all drivers, regardless of their years.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Implementing advanced driving assessment technologies could objectively measure skills and reaction times, providing a more reliable indicator of driving ability.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "Implementing advanced driving assessment technologies could objectively measure skills and reaction times, providing a more reliable indicator of driving ability.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Ultimately, a combination of thorough medical checks and practical assessments would offer a more effective strategy for enhancing road safety.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "text": "Ultimately, a combination of thorough medical checks and practical assessments would offer a more effective strategy for enhancing road safety.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "participant3: I concur with the emphasis on a combined strategy, but I believe a firm minimum age of 18, aligning with many European standards, is a sensible starting point.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n18",
+      "text": "I concur with the emphasis on a combined strategy, but I believe a firm minimum age of 18, aligning with many European standards, is a sensible starting point.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "Increasing the focus on advanced driver assessment technologies, as suggested, could significantly improve safety monitoring across all age groups.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n20",
+      "text": "Increasing the focus on advanced driver assessment technologies, as suggested, could significantly improve safety monitoring across all age groups.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "text": "A robust system of regular competency tests, potentially incorporating elements of virtual reality simulations, would undoubtedly supplement any medical evaluations.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n22",
+      "text": "A robust system of regular competency tests, potentially incorporating elements of virtual reality simulations, would undoubtedly supplement any medical evaluations.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n23",
+      "text": "Prioritizing proactive safety measures over arbitrary age restrictions represents a fundamentally sound approach.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n24",
+      "text": "Prioritizing proactive safety measures over arbitrary age restrictions represents a fundamentally sound approach.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n25",
+      "text": "participant1: I agree with Participant 3’s suggestion of a minimum age of 18 as a foundational element.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n26",
+      "text": "I agree with Participant 3’s suggestion of a minimum age of 18 as a foundational element.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n27",
+      "text": "However, simply setting an age limit doesn't address the complexities of individual driver capabilities.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n28",
+      "text": "However, simply setting an age limit doesn't address the complexities of individual driver capabilities.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n29",
+      "text": "Integrating virtual reality simulations into competency tests, as proposed, offers a valuable avenue for assessing reaction times and decision-making skills in a controlled environment.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n30",
+      "text": "Integrating virtual reality simulations into competency tests, as proposed, offers a valuable avenue for assessing reaction times and decision-making skills in a controlled environment.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n31",
+      "text": "It’s clear that a multifaceted strategy, combining medical evaluations with realistic simulations, is the most promising path forward.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n32",
+      "text": "It’s clear that a multifaceted strategy, combining medical evaluations with realistic simulations, is the most promising path forward.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n33",
+      "text": "participant2: I disagree with the idea of solely relying on virtual reality simulations.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n34",
+      "text": "I disagree with the idea of solely relying on virtual reality simulations.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n35",
+      "text": "While these simulations can be useful tools, they don’t fully replicate the unpredictable nature of real-world driving conditions.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n36",
+      "text": "While these simulations can be useful tools, they don’t fully replicate the unpredictable nature of real-world driving conditions.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n37",
+      "text": "A more effective approach would involve supplementing medical evaluations with practical, on-road assessments, observing driver behavior in diverse scenarios.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n38",
+      "text": "A more effective approach would involve supplementing medical evaluations with practical, on-road assessments, observing driver behavior in diverse scenarios.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n39",
+      "text": "Focusing on developing defensive driving skills and promoting responsible road usage seems more impactful than relying heavily on simulated environments.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n40",
+      "text": "Focusing on developing defensive driving skills and promoting responsible road usage seems more impactful than relying heavily on simulated environments.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n41",
+      "text": "participant3: I find Participant 2’s critique insightful, highlighting the limitations of simulated environments.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n42",
+      "text": "I find Participant 2’s critique insightful, highlighting the limitations of simulated environments.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n43",
+      "text": "While technology plays a role, the unpredictable realities of driving necessitate practical, on-road assessments.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n44",
+      "text": "While technology plays a role, the unpredictable realities of driving necessitate practical, on-road assessments.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n45",
+      "text": "Therefore, a layered system incorporating medical evaluations alongside rigorous driving proficiency tests is the most suitable model.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n46",
+      "text": "Therefore, a layered system incorporating medical evaluations alongside rigorous driving proficiency tests is the most suitable model.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n47",
+      "text": "Prioritizing continuous driver education, alongside these practical assessments, would ultimately deliver the greatest improvements in road safety.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n48",
+      "text": "Prioritizing continuous driver education, alongside these practical assessments, would ultimately deliver the greatest improvements in road safety.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n49",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n50",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n51",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n52",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n53",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n54",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n55",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n56",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n57",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n58",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n59",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n60",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n61",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n62",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n63",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n64",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n65",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n66",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n67",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n68",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n69",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n70",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n71",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n72",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n73",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n74",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n75",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n76",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n77",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n78",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n79",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n80",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n81",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n82",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n83",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n84",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n85",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n86",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n87",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n88",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n89",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n90",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n91",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n92",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n93",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n94",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n95",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n96",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n97",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n98",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n99",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n100",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n101",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n102",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n103",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n104",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n105",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n106",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n107",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n108",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n109",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n110",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n111",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n112",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n113",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n114",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n115",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n116",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n117",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n118",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n119",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n120",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n121",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n122",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n123",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n124",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n125",
+      "text": "Default Conflict",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n126",
+      "text": "Default Conflict",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n127",
+      "text": "Default Conflict",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n128",
+      "text": "Default Conflict",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n129",
+      "text": "Default Conflict",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n49"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n49",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n50"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n50",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n51"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n51",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n52"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n52",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n53"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n53",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n54"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n54",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n55"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n55",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n56"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n56",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n17",
+      "toID": "n57"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n57",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n19",
+      "toID": "n58"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n58",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n21",
+      "toID": "n59"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n59",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n23",
+      "toID": "n60"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n60",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n25",
+      "toID": "n61"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n61",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e27",
+      "fromID": "n27",
+      "toID": "n62"
+    },
+    {
+      "edgeID": "e28",
+      "fromID": "n62",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e29",
+      "fromID": "n29",
+      "toID": "n63"
+    },
+    {
+      "edgeID": "e30",
+      "fromID": "n63",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e31",
+      "fromID": "n31",
+      "toID": "n64"
+    },
+    {
+      "edgeID": "e32",
+      "fromID": "n64",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e33",
+      "fromID": "n33",
+      "toID": "n65"
+    },
+    {
+      "edgeID": "e34",
+      "fromID": "n65",
+      "toID": "n34"
+    },
+    {
+      "edgeID": "e35",
+      "fromID": "n35",
+      "toID": "n66"
+    },
+    {
+      "edgeID": "e36",
+      "fromID": "n66",
+      "toID": "n36"
+    },
+    {
+      "edgeID": "e37",
+      "fromID": "n37",
+      "toID": "n67"
+    },
+    {
+      "edgeID": "e38",
+      "fromID": "n67",
+      "toID": "n38"
+    },
+    {
+      "edgeID": "e39",
+      "fromID": "n39",
+      "toID": "n68"
+    },
+    {
+      "edgeID": "e40",
+      "fromID": "n68",
+      "toID": "n40"
+    },
+    {
+      "edgeID": "e41",
+      "fromID": "n41",
+      "toID": "n69"
+    },
+    {
+      "edgeID": "e42",
+      "fromID": "n69",
+      "toID": "n42"
+    },
+    {
+      "edgeID": "e43",
+      "fromID": "n43",
+      "toID": "n70"
+    },
+    {
+      "edgeID": "e44",
+      "fromID": "n70",
+      "toID": "n44"
+    },
+    {
+      "edgeID": "e45",
+      "fromID": "n45",
+      "toID": "n71"
+    },
+    {
+      "edgeID": "e46",
+      "fromID": "n71",
+      "toID": "n46"
+    },
+    {
+      "edgeID": "e47",
+      "fromID": "n47",
+      "toID": "n72"
+    },
+    {
+      "edgeID": "e48",
+      "fromID": "n72",
+      "toID": "n48"
+    },
+    {
+      "edgeID": "e49",
+      "fromID": "n4",
+      "toID": "n89"
+    },
+    {
+      "edgeID": "e50",
+      "fromID": "n89",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e51",
+      "fromID": "n4",
+      "toID": "n90"
+    },
+    {
+      "edgeID": "e52",
+      "fromID": "n90",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e53",
+      "fromID": "n12",
+      "toID": "n91"
+    },
+    {
+      "edgeID": "e54",
+      "fromID": "n14",
+      "toID": "n91"
+    },
+    {
+      "edgeID": "e55",
+      "fromID": "n91",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e56",
+      "fromID": "n20",
+      "toID": "n92"
+    },
+    {
+      "edgeID": "e57",
+      "fromID": "n22",
+      "toID": "n92"
+    },
+    {
+      "edgeID": "e58",
+      "fromID": "n92",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e59",
+      "fromID": "n28",
+      "toID": "n93"
+    },
+    {
+      "edgeID": "e60",
+      "fromID": "n30",
+      "toID": "n93"
+    },
+    {
+      "edgeID": "e61",
+      "fromID": "n93",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e62",
+      "fromID": "n36",
+      "toID": "n94"
+    },
+    {
+      "edgeID": "e63",
+      "fromID": "n38",
+      "toID": "n94"
+    },
+    {
+      "edgeID": "e64",
+      "fromID": "n40",
+      "toID": "n94"
+    },
+    {
+      "edgeID": "e65",
+      "fromID": "n94",
+      "toID": "n46"
+    },
+    {
+      "edgeID": "e66",
+      "fromID": "n46",
+      "toID": "n95"
+    },
+    {
+      "edgeID": "e67",
+      "fromID": "n48",
+      "toID": "n95"
+    },
+    {
+      "edgeID": "e68",
+      "fromID": "n95",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e69",
+      "fromID": "n6",
+      "toID": "n96"
+    },
+    {
+      "edgeID": "e70",
+      "fromID": "n8",
+      "toID": "n96"
+    },
+    {
+      "edgeID": "e71",
+      "fromID": "n96",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e72",
+      "fromID": "n12",
+      "toID": "n97"
+    },
+    {
+      "edgeID": "e73",
+      "fromID": "n14",
+      "toID": "n97"
+    },
+    {
+      "edgeID": "e74",
+      "fromID": "n97",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e75",
+      "fromID": "n30",
+      "toID": "n98"
+    },
+    {
+      "edgeID": "e76",
+      "fromID": "n98",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e77",
+      "fromID": "n38",
+      "toID": "n99"
+    },
+    {
+      "edgeID": "e78",
+      "fromID": "n40",
+      "toID": "n99"
+    },
+    {
+      "edgeID": "e79",
+      "fromID": "n99",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e80",
+      "fromID": "n8",
+      "toID": "n100"
+    },
+    {
+      "edgeID": "e81",
+      "fromID": "n48",
+      "toID": "n100"
+    },
+    {
+      "edgeID": "e82",
+      "fromID": "n100",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e83",
+      "fromID": "n18",
+      "toID": "n101"
+    },
+    {
+      "edgeID": "e84",
+      "fromID": "n101",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e85",
+      "fromID": "n32",
+      "toID": "n102"
+    },
+    {
+      "edgeID": "e86",
+      "fromID": "n102",
+      "toID": "n46"
+    },
+    {
+      "edgeID": "e87",
+      "fromID": "n34",
+      "toID": "n125"
+    },
+    {
+      "edgeID": "e88",
+      "fromID": "n32",
+      "toID": "n125"
+    },
+    {
+      "edgeID": "e89",
+      "fromID": "n125",
+      "toID": "n34"
+    },
+    {
+      "edgeID": "e90",
+      "fromID": "n2",
+      "toID": "n126"
+    },
+    {
+      "edgeID": "e91",
+      "fromID": "n18",
+      "toID": "n126"
+    },
+    {
+      "edgeID": "e92",
+      "fromID": "n126",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e93",
+      "fromID": "n2",
+      "toID": "n127"
+    },
+    {
+      "edgeID": "e94",
+      "fromID": "n10",
+      "toID": "n127"
+    },
+    {
+      "edgeID": "e95",
+      "fromID": "n127",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e96",
+      "fromID": "n30",
+      "toID": "n128"
+    },
+    {
+      "edgeID": "e97",
+      "fromID": "n36",
+      "toID": "n128"
+    },
+    {
+      "edgeID": "e98",
+      "fromID": "n128",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e99",
+      "fromID": "n24",
+      "toID": "n129"
+    },
+    {
+      "edgeID": "e100",
+      "fromID": "n46",
+      "toID": "n129"
+    },
+    {
+      "edgeID": "e101",
+      "fromID": "n129",
+      "toID": "n24"
+    }
+  ]
+}

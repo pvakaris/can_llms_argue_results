@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Apparently when Sanders spaced out for a second earlier that was just him re-booting.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "He was just overwhelmed by how weird whatever Webb was saying about China was.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "That was right after Webb brought up China out of the blue, give him a break",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I wasn't criticizing. I'm saying he's doing a lot better since that. It was his turning point.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "BERN INITIALIZED",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n5"
+    }
+  ]
+}

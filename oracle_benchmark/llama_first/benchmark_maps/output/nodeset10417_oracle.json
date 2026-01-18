@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Conservatives don't think there should be no public healthcare, they think it should be efficient, and basic.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "It shouldn't be a life support, it should be a stepping stone to getting better healthcare.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I'd be absolutely fine with hearing that argument if we ever get concrete ideas about what'replacing' would look like.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "But none of those dickweeds actually come up with any ideas.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Conservatives also never have a good answer for what that'replace' is",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "when universal healthcare is in the national debate, the republicans haven't been in a place of power for negotiating.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n6"
+    }
+  ]
+}

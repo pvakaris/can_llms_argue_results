@@ -1,0 +1,7 @@
+{
+  "input_tokens": 1100,
+  "output_tokens": 2152,
+  "total_tokens": 3252,
+  "model": "o3-2025-04-16",
+  "elapsed_time": 14.641334772109985
+}

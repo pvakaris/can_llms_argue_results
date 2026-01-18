@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Jeb Bush called himself \"Veto Corleone.\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Everyone drink.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "And then two questions later said he didn't read every line item",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "so whatever they were talking about got passed, cause he didn't see it...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "After talking about how many line items he vetoed in his budget...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I believe that was in reference to him holding a position on a board at some charity.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Not to when he was holding office.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Listening comprehension is not required.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Favorite moment ever.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n11"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "How to destroy a state, Scott Walker edition",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Edition",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I edited it. Is it showing up? (On mobile so it's showing the edit to me)",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Edition?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Listening and typing is hard to do at the same time..",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Agred",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n7",
+      "toID": "n6"
+    }
+  ]
+}

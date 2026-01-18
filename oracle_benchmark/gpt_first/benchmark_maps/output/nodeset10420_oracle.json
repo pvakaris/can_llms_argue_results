@@ -1,0 +1,237 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I don't know about attending a gay marriage though, it would sort of amount to a sacrilege, as marriage is a sacrament in the catholic church",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "That's not really Catholic position.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "But there's no express rule that says \"CATHOLICS CANNOT ATTEND GAY WEDDINGS BECAUSE IT AMOUNTS TO SACRILEGE.\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I was just at a gay marriage where both families were Catholic.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Catholic lay people go to gay marriages.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "But a union of the same sex is a distortion of the whole institution",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "That answer was so obvious, it was damn near a non-answer.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Any other answer would have had him torn apart online and in the media.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "But there were candidates on that stage who would have given a very different answer, one that would have been torn apart by most of the media but praised by some of the further right media.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "So it's not that much of a softball question.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Of course it was sensible and logical.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "It was a softball question.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "If he was less savvy or less eloquent it could have been just enough rope to hang himself with.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n19",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n20",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n21",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n22",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n4",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n5",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n14",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n15",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n16",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n17",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n11",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n22",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n9",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n18",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n1",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n3",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n19",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n19",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n12",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n10",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n20",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n20",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n1",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n2",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n21",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n21",
+      "toID": "n2"
+    }
+  ]
+}

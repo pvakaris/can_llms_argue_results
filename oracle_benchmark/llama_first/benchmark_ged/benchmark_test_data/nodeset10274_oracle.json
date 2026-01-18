@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Any policy differences??",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "well for one thing....",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "It was a 2.5 hour debate. They have to give short times to get through all the topics and allow all candidates to weigh in. It also reduces the amount of rambling and fluff.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "How is this response any different than any of the other candidates saying, \"Well, I'm not half-black.\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Being female is my policy.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n3"
+    }
+  ]
+}

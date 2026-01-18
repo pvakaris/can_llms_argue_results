@@ -1,0 +1,259 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I am really sad to see all these \"Hillary is killing it\" comments when most of what she said has been fluff and targeted rhetoric (redundant for me to say but there are people here who don't know what rhetoric means)",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "most of what she said has been fluff and targeted rhetoric",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I hope the next hour changes that. I want to see a factual Hillary going in, not this one that is trying to be the High School president by talking over others and barely saying anyting other than empty promises",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I want to see a factual Hillary going in",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "she's staying above the noise, which is all she has to do with a 30% lead in the polls.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "she's staying above the noise",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n11",
+      "text": "30% lead in the polls",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Same reason she's getting tons of cheers for literally NO REASON. People just want to be a part of history in getting the first woman elected president.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "People just want to be a part of history in getting the first woman elected president.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n17",
+      "text": "she's getting tons of cheers for literally NO REASON.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n19",
+      "text": "what? Sanders has just been full of platitudes with no specifics. If anything, Hillary actually has specifics, names names, etc.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n20",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n21",
+      "text": "Sanders has just been full of platitudes with no specifics.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n22",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n23",
+      "text": "Hillary actually has specifics, names names, etc.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n24",
+      "text": "I said nothing about sanders in this. Take off your hilldawg glasses",
+      "type": "L"
+    },
+    {
+      "nodeID": "n25",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n26",
+      "text": "I said nothing about sanders in this.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n27",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n12",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n16",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n18",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n19",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n20",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n19",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n22",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n24",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n25",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n3",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n23",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n27",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n27",
+      "toID": "n23"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Could they be anymore biased against Trump? Seriously is it even possible? They practically ask the other candidates \"So how shitty is Trump?\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "This is a character assassination against Trump. That's not what this debate is about",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I really feel sad for trump, He is trying to protect himself from these cunning assholes.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "\"Is he a bankrupt hypocrite? Gov. Walker, to you\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "That should be the question they ask.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n4"
+    }
+  ]
+}

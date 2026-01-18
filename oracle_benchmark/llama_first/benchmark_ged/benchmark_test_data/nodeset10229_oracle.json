@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Hillary loves to talk, and talk, and talk; what will she DO?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "She will do things. She has plans and stuff.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "She is the only candidate who has put forth comprehensive plans on these issues.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "You want to know what she'll do? It's all on her website.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I just hate listening to politicians, Bernie included, speak in hypotheticals and rhetoric rather than actual plans.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Hillary has plans",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Hillary's plans are comprehensive",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Hillary's plans are on her website",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Politicians speak in hypotheticals and rhetoric rather than actual plans",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n10",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n10",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n2",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n3",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n11",
+      "toID": "n10"
+    }
+  ]
+}

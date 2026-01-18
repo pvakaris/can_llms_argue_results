@@ -1,0 +1,126 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Christi was not Governor, he was not even Attorney General on 9/11.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Christi tried to pull a fast one.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n4",
+      "text": "The reason he hugged Obama was because he came to NJ to help out after hurricane Sandy destroyed towns.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "The attack on him for hugging Obama was just as crazy.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It's ok to show a little respect sometimes.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "The way every other republican is ridiculing him for that is insane.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Christie's attempt to garner the I <3 9/11 victims angle to justify mass surveillance of everyone.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Paul's whole point of mass surveillance is that warrants need to be individualized for individual people as opposed to groups or companies or corporations.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "he came out on top over Christie in that exchange.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n10",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n11",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n12",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n14",
+      "toID": "n13"
+    }
+  ]
+}

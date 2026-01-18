@@ -1,0 +1,316 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Christie's trying so hard to push that 9/11 cred to support the NSA.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "He is trying too hard --- and he wants to make all marijuana illegal based on nothing but his own opinion.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Christie's responses all night came off as being pretty strong.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Christi tried to pull a fast one.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Remember 9/11? They don't do terrorist attacks like they used to. I was alive then",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Paul fucked him up.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Paul kinda rambled about ideology that couldn't be realized.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Paul had a good point, but he said it terribly.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "track the terrorists and not the citizens",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Christie finished the remark they moved into the next question",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Paul's whole point of mass surveillance is that warrants need to be individualized for individual people",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "he remembers hugging those families",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "The attack on him for hugging Obama was just as crazy.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "He's the POTUS, not satan.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "text": "It's ok to show a little respect sometimes.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "text": "The reason he hugged Obama was because he came to NJ to help out after hurricane Sandy destroyed towns.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "Just like when they attacked Obama for bowing \"too deeply\" to the Japanese.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "text": "Even showing respect is disrespectful when you have a fundamental dislike for the person's skin color politics...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "He's the only candidate who can hug several families at the same time.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "text": "Does Christie have a position on giving nutjobs air time on CSPAN?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "text": "Wait was he appointed as the attorney general on 9/10/2001?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n22",
+      "text": "Apparently that's not even true.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n23",
+      "text": "His appointment was announced Dec. 7, 2001.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n24",
+      "text": "Loved Paul's eye roll response",
+      "type": "I"
+    },
+    {
+      "nodeID": "n25",
+      "text": "I liked his bit about hugging the families of the victims of 9/11 after Paul told him to go hug Obama some more",
+      "type": "I"
+    },
+    {
+      "nodeID": "n26",
+      "text": "Playing the \"people I know died in 9/11\" card was pretty fucking low.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n27",
+      "text": "Though I too rolled my eyes, it probably wasn't wise for Paul to do that on stage...with the camera right on him.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n28",
+      "text": "Just a tad insensitive.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n29",
+      "text": "I'm genuinely confused how people think that Christe got the best of Paul on NSA.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n30",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n31",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n32",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n33",
+      "type": "PA"
+    },
+    {
+      "nodeID": "n34",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n31"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n31"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n34"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n34"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n31"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n31"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n17",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n18",
+      "toID": "n34"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n19",
+      "toID": "n34"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n20",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n21",
+      "toID": "n31"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n22",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n23",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n24",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n25",
+      "toID": "n34"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n26",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e27",
+      "fromID": "n27",
+      "toID": "n31"
+    },
+    {
+      "edgeID": "e28",
+      "fromID": "n28",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e29",
+      "fromID": "n29",
+      "toID": "n33"
+    }
+  ]
+}

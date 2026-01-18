@@ -1,0 +1,108 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Rubio says the most logical stuff, too bad thats not what people want to hear.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "they want a crazy candidate and thats just so disappointing.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I don't think so, I think people are starting to come around to Rubio.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He's the only one not making me extremely angry.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Kasich has said some good things about the Medicaid expansion, too.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Shame he's been sidelined.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "i wanted to follow him when i heard that he expanded medicaid because of St. Peter logic or whatever",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "He's definitely winning the debate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n9",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n10",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n1",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n3",
+      "toID": "n11"
+    }
+  ]
+}

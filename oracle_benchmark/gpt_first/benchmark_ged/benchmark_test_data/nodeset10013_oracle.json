@@ -1,0 +1,252 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Sanders isn't answering this question.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "He avoided that question like the plague.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He isn't answering any question.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "It's poison for him.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "The term socialist has been demonized so heavily in US politics from the Cold War era.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "The US is hardly a pure capitalist nation and yet the term socialist makes Americans think it's just a step away from everyone waiting in line for bread rations.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Clinton has identified herself as a progressive.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Sanders has identified himself as a socialist.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "It's empty labeling.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "That's why he responded with actual explanation rather than a simple \"yes\" or \"no.\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "\"Socialism\" means very different things depending on context.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Sanders makes it clear he's referring to capitalism with progressive policies (like all other advanced nations, or \"major countries\" as he called them).",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "He sounds like a broken record every time he speaks.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "I feel like these debates are going to expose the lack of substance in his campaign.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "A lot of people in denial here, but that's the honest truth.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "How is there a lack of substance in his campaign?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n19",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n20",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n21",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n22",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n23",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n24",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n25",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n17",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n18",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n19",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n20",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n4",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n9",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n21",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n21",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n10",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n11",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n12",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n22",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n13",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n23",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n15",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n24",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n14",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n16",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n25",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n25",
+      "toID": "n16"
+    }
+  ]
+}

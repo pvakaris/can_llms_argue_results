@@ -1,0 +1,262 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I strongly disagree with the notion of pineapples on pizza; it's a fundamentally incompatible combination of sweet and savory flavors.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "The acidity of the pineapple disrupts the balance of the cheese and tomato sauce.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Furthermore, the texture contrast creates an unpleasant mouthfeel.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "It’s a matter of culinary tradition and basic flavor principles.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I disagree with the forceful assertion that it’s a matter of culinary tradition.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "While many traditional dishes have established flavor profiles, culinary innovation often arises from unexpected pairings.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "The sweetness of pineapple can actually complement the saltiness of ham or bacon, creating a complex and enjoyable taste.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Ultimately, taste is subjective, and personal preference should dictate whether someone enjoys pineapple on pizza.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "I tend to agree with Participant 2’s point about subjective taste.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "While I initially share the concern about the clash of flavors, I believe a carefully executed pizza with pineapple can be quite delightful.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "The key seems to be moderation and balancing the sweetness with complementary ingredients like jalapenos or a smoky cheese.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "It's certainly a more interesting and nuanced debate than simply dismissing it as a culinary crime.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "text": "I agree with Participant 3’s assessment that nuance is important in this discussion.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "The addition of jalapenos or a smoky cheese provides a valuable counterpoint to the pineapple’s sweetness.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "text": "However, achieving a truly balanced flavor profile remains the core challenge.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "text": "It’s clear that successful implementation hinges on careful ingredient selection and proportions.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "text": "I disagree with the assertion that it’s simply about balancing flavors.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n18",
+      "text": "The fundamental issue is that pineapple’s inherent sweetness simply doesn’t work well with the established flavors of a traditional pizza.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n19",
+      "text": "While careful ingredient selection is undoubtedly important, the core problem remains the clash of flavors.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n20",
+      "text": "A truly satisfying pizza requires a fundamental shift in how one approaches this combination.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n21",
+      "text": "I find myself in agreement with Participant 2’s observation that the core problem lies in the fundamental clash of flavors.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n22",
+      "text": "Participant 1’s suggestion of additions like jalapenos or smoky cheese attempts to mask the issue rather than solve it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n23",
+      "text": "It seems that a successful pizza hinges on accepting, rather than combating, the inherent dissonance of pineapple’s sweetness.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n24",
+      "text": "Perhaps the debate isn't about achieving balance, but recognizing a distinct and, for some, appealing flavor combination.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n25",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n26",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n27",
+      "type": "PA"
+    },
+    {
+      "nodeID": "n28",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n25",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n26",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n17",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n18",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n19",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n20",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n21",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n22",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n23",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n24",
+      "toID": "n28"
+    }
+  ]
+}

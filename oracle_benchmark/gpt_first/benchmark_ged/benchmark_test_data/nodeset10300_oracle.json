@@ -1,0 +1,174 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "damn. how does donald get those huge fucking balls in his pants?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "SWAG",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He's got fuck you money",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "The Gambler?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "he doesnt need money",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "He puts 'em in his pants just like everyone else, one ball at a time.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "how does donald get those huge fucking balls in his pants?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "SWAG",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "He's got fuck you money",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "The Gambler?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "he doesnt need money",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "He puts 'em in his pants just like everyone else, one ball at a time.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n19",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n13",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n2",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n14",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n3",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n15",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n4",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n16",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n5",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n17",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n6",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n18",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n9",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n11",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n19",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n19",
+      "toID": "n11"
+    }
+  ]
+}

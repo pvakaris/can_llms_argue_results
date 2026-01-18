@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Nice job keeping this impartial guys. There's no need to link to The Democrats' and Hillary Clinton's twitter during a REPUBLICAN debate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "To be fair, Clinton's name has come up a lot",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "And since I last commented, /u/progress18 posted ANOTHER link to The Democrats twitter.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Notice that they're also the mod of /r/HillaryClinton and a full-time poster on /r/Democrat.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I think it's horrible how biased the coverage is. Regardless of your political leaning, you should always be for unbiased coverage.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "How many times has Clinton's name been brought up since then? I mean, she has had more air time then over half the candidates have.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "That has nothing to do with /u/progress18 posting another The Democrats twitter post..",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n8",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n9"
+    }
+  ]
+}

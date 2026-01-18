@@ -1,0 +1,129 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Donald is kind of like the anti-Bernie.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "everyone out there is the anti bernie......",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "A capitalist? Wow, shocking.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "No, a guy who speaks directly about the issues the other politicians are clearly uninterested in discussing due to personal bias. Trump just has the polar opposite opinions on most issues...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "He's still the only one up there saying: yall motherfuckers are bought and paid for.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Except: Trump used to be for single-payer and pro-choice. Now that he's running for president, suddenly he's anti-choice and doesn't even support Obamacare. He acts like he's some kind of maverick, but he isn't. He just uses over-the-top bigoted comments to attract the attention of bigoted voters.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Dude obviously.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "But I don't mind having a guy on stage who can say things like: 'paying you guys is the only way to get things done'.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "It's nice to have as much of that voice as possible at that freak show",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "I have my sneaking suspicion that the only reason Trump is running is to make it so Bernie has a chance.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "What a fucking dream that would be.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n13"
+    }
+  ]
+}

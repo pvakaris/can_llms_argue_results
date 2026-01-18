@@ -1,0 +1,216 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "\"Mr. Trump, I'm giving you 30 seconds to answer my question.\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "\"Mr. Trump, I'm giving you 30 seconds to answer my question.\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Holy shit, Fox News is out for Trump's blood.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Holy shit, Fox News is out for Trump's blood.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Yep, I hate the guy but it's clear this whole thing is about picking winners and losers.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Yep, I hate the guy but it's clear this whole thing is about picking winners and losers.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "They want him gone.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "They want him gone.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "no one can accuse fox news of playing soft ball, thats for sure",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n17",
+      "text": "no one can accuse fox news of playing soft ball, thats for sure",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "text": "I dont think hillary is going to get the same treatment in the dem debates (shes the queen)",
+      "type": "L"
+    },
+    {
+      "nodeID": "n19",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n20",
+      "text": "I dont think hillary is going to get the same treatment in the dem debates (shes the queen)",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n22",
+      "text": "I really hope they pull no punches; despite everything, I think the only way Bernie has a chance is if the Democrats give him a chance.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n23",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n24",
+      "text": "I really hope they pull no punches; despite everything, I think the only way Bernie has a chance is if the Democrats give him a chance.",
+      "type": "I"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n7",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n14",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n15",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n16",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n17",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n21",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n18",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n19",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n22",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n23",
+      "toID": "n24"
+    }
+  ]
+}

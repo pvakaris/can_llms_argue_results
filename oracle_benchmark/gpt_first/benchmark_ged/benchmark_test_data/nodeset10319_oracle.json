@@ -1,0 +1,151 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I hate that I like Trump's realness...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "No need to hate yourself, it's kind of refreshing to peel off the veneer of spin that most politicians are trying to put out.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "You don't have to agree with what he's saying at all, but I do appreciate that he's being blunt about it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "It is just so damn refreshing!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "i love it if he can keep it up and go against the democratic candidate it will be glorious",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "It is weird --- his campaign is such a sideshow but I like it because its the most real.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "and he doesn't need anyone else's money.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Althought he wants it and likes it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Thats what scares me.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "I like a candidate who doesn't need / want to take money from \"public interest\" groups.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "But Trump just likes money.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Right?..",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n13",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n14",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n15",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n11",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n16",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n8",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n17",
+      "toID": "n11"
+    }
+  ]
+}

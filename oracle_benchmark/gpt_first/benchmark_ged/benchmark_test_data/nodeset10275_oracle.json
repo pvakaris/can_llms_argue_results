@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "As someone who menstruates, I would differ from President Obama in that I menstruate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "/r/asablackman",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Actually...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I'm pretty sure shes at the time in her life where that no longer happens.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "You'd have to wipe that dust off that ass to check though",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Pretty sure she's past that stage in life.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n8",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n9",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n6"
+    }
+  ]
+}

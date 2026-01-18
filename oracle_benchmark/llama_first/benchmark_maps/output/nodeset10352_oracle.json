@@ -1,0 +1,330 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I'm enjoying Trump's candidness.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "he's a little bit Jesse Ventura, a little bit \"Rookie of the Year\" and all sleaze.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I was wrong about him. He adds something to this process, he doesn't detract from it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "You can tell he has absolutely no advisers or political team and is just shooting from the hip.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "That hip is due for surgery",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I love it",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "BAM I'll build a wall based on the statement of some guy.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Women's issues aren't issues.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "After hearing all these bullshit #hashtag movements, I am glad someone is willing to dismiss them outright instead of pretending they are sane and rational.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "It's legitimately refreshing",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "I feel like he must have one but I'll bet they know the best strategy they can suggest is for him to just keep doing what he's been doing and not worry about a damned thing.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Why try to fix whats working already?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "He doesn't need those losers. He would just fire them. Trump isn't stupid. He knows what exactly the fuck he's doing. He knows the base. This is fun for him.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "I like to think that Ted Cruz has all his notecards that he rehearses backstage while he rubs grease through his hair, so that when he's on stage he's perfectly prepared to dodge any question they throw at him.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Trump, on the other hand, I suspect does a line off a stripper's ass and then just walks out ready to wing it and kill everybody in the room with that Trump brand ridiculousness.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "Watching this for free feels criminal.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "I've paid for less entertainment",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "text": "Because the next president of the US could very well be a reality TV star",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "He answers to no one",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "text": "Unfortunately that would extend to his constituents.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "text": "There's a lot of things Trump is. Bought is not one of them.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n22",
+      "text": "How can you buy a man worth 10b+... its a weird kind of catch 22 where the president needs to be unbuyable but also shouldn't need billions to run",
+      "type": "I"
+    },
+    {
+      "nodeID": "n23",
+      "text": "Part of me admires someone not willing to slime themselves up in front of the camera though.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n24",
+      "text": "His policy is for the most part bunk but it's awesome seeing a guy that can't be bought having his way with the system",
+      "type": "I"
+    },
+    {
+      "nodeID": "n25",
+      "text": "Because you're looking into the abyss, buddy.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n26",
+      "text": "I enjoy it as well. As long as he doesn't get elected president, I want more of him on my television.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n27",
+      "text": "I feel like he's the reason this debate feels a lot like a free-for-all",
+      "type": "I"
+    },
+    {
+      "nodeID": "n28",
+      "text": "I think the Onion summed it up pretty well.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n29",
+      "text": "Isn't the Onion supposed to be satire? That read like Trump's actual candidacy, IMHO.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n30",
+      "text": "Oh my god I never realized how badly I wanted this.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n31",
+      "text": "Dude/dudette, I know. I went in ready to hate him, and while I still can't agree with any of his ideology, he's just going balls out and not making any apologies.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n32",
+      "text": "The truth is dirty and gonna feel nasty when you first hear it",
+      "type": "I"
+    },
+    {
+      "nodeID": "n33",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n17",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n18",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n19",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n20",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n21",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n22",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n23",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n24",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n25",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n26",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e27",
+      "fromID": "n27",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e28",
+      "fromID": "n28",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e29",
+      "fromID": "n29",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e30",
+      "fromID": "n30",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e31",
+      "fromID": "n31",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e32",
+      "fromID": "n32",
+      "toID": "n33"
+    }
+  ]
+}

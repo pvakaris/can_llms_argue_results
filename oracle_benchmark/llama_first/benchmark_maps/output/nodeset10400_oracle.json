@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Can you even get a job at 14?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Like 50 years ago you probably could. Today, probably not likely.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "BRING BACK CHILD LABOR ya pansies!",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Yes, Federal Law is 14 For some sectors it's lower - like farming and fishing",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I made $5 an hour driving a tractor at age 12 in South Dakota",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Yes my sister in law is 14 and jaut got her first job at McDonalds. Teaches them a lot honestly.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Child labor laws are ruining this country.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "In Maryland you can",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n9",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n10"
+    }
+  ]
+}

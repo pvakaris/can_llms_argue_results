@@ -1,0 +1,90 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Rand Paul ain't backing down.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Fucking love that guy.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I forgot how much I like Rand Paul.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He was the only one that even remotely mentioned civil liberties and trying to roll back legislation that continues to infringe on people's freedom.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "That means a lot to me.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "He is the only Rep I'd be OK to see elected.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Just because I think his main goal would be to totally refactor the NSA/CIA to stop infringing on US citizens.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Too few people are worried about that and he is one of the only Senators who actively works to that goal.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n9",
+      "toID": "n1"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Cost of solar is less expensive than coal.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "If we invested 10 percent of our GDP into that we will be entirely solar by 2025.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "They are discussing 5 percent based on the 10 percent that solar panels currently do.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Solar city is stating they can get 20 percent.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Government only consumes around 17 percent currently for all things including debt service.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "it's less expensive to make solar plants than coal ones.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Invested 10 percent? Are you nuts?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "text": "",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n12",
+      "text": "",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n8",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n9",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n5",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n2",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n11",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n7",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n2",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n12",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n12",
+      "toID": "n7"
+    }
+  ]
+}

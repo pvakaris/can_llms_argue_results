@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Trump claiming he hasn't gone bankrupt?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "he hasn't",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "The entire line of questioning is rediculous. It doesnt matter if a few of Trumps companies declare bankruptcy.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He hasn't, his company did.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Thats him saying he hasn't filed a personal Ch7. Why would he? His personal assets are shielded..lol",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n3"
+    }
+  ]
+}

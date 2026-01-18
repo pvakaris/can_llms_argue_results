@@ -1,0 +1,123 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Sanders isn't answering this question.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "He's not. I have no idea why he wanted to tie himself so much to the democratic socialist label. Clinton has identified herself as a progressive. Sanders has identified himself as a socialist. It's poison for him.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "The term socialist has been demonized so heavily in US politics from the Cold War era. The US is hardly a pure capitalist nation and yet the term socialist makes Americans think it's just a step away from everyone waiting in line for bread rations.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Exactly. So don't try and get cute about it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "He avoided that question like the plague.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "It's empty labeling. That's why he responded with actual explanation rather than a simple \"yes\" or \"no.\" \"Socialism\" means very different things depending on context. Sanders makes it clear he's referring to capitalism with progressive policies (like all other advanced nations, or \"major countries\" as he called them).",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "He isn't answering any question.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "He sounds like a broken record every time he speaks. I feel like these debates are going to expose the lack of substance in his campaign.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "A lot of people in denial here, but that's the honest truth.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "How is there a lack of substance in his campaign?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n11",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n12",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "n13"
+    }
+  ]
+}

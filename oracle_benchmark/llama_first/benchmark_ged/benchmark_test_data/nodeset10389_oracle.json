@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Why is Facebook plastered over everything?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "They're co-sponsors",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Co-hosts",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Because they paid for it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "They sponsored the debate",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Because old white people only use Facebook",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n1"
+    }
+  ]
+}

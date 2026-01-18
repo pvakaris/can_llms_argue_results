@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n0",
+      "text": "71%",
+      "type": "I"
+    },
+    {
+      "nodeID": "n1",
+      "text": "I heavily doubt that Christie...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Yeah especially with the military",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Only if he's including, perhaps, payments to vets?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Of all government spending???",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "This would indicate 66%, not far off",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "https://en.wikipedia.org/wiki/File:U.S._Federal_Spending_-_FY_2011.png",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n7",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n8",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n9",
+      "toID": "n0"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n0",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "n0"
+    }
+  ]
+}

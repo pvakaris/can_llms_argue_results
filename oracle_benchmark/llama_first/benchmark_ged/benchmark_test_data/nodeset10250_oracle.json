@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Hillary doesn't have concrete stands on any issue, doesn't go into details about her ideas, and just uses buzzwords and pure rethoric to try and get people to agree",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "There is nothing impressive about her other than her ambition, and her pandering",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Isn't that kind of the same as Bernie Sanders?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "As president, Sanders has promised to raise minimum wage to $15.00, make sure no one working 40 hours a week is in poverty, put 13 million to work by investing a trillion dollars in infrastructure, reverse the NAFTA, CAFTA and PNTR trade agreements, create a million jobs by investing 5.5 billion in youth jobs, make tuition free at all public colleges, expand social security, enact universal healthcare and prekindergarten program, break up big finanacial institutions, tax carbon and methane emissions, demilitarize the police force, have police forces that reflect the diversity of our communities, make election day a holiday, ban for profit prisons, invest in drug courts, help people who went to jail rebuild their lives, abolish assest forfeiture... and more",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "one difference is that he has shown he actually cares about that shit and not just for votes",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Well being able to care and being able to get stuff done are kind of two different things",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "I think Bernie has made a long list of promises he won't be able to deliver on without approval of congress... which he probably won't have for a lot of his propositions",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n7"
+    }
+  ]
+}

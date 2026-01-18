@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "The real problem with this country's healthcare system is that Ben Carson has been certified to cut people's brains open.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I highly recommend you read his story, he's impressive.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Ben was the first surgeon to successfully separate infant twins conjoined at the head.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I know. I'm being flippant on purpose.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "He's one of the best in the country at what he does....",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Yea. Even if he wouldn't be a good president, Dr. Carson has made a name for himself for a reason.",
+      "type": "L"
+    },
+    {
+      "nodeID": "s1",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s2",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s3",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s4",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "s1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "s2",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "s3",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n1",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n2",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "s4",
+      "toID": "n1"
+    }
+  ]
+}

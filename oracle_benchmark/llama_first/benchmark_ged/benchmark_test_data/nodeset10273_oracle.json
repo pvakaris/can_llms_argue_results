@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Being the first woman president would be quite a change",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "If that's your best foot forward I'd rather vote for someone else",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "When asked what would make her not a third Obama term that's what she lead with; there were other things she followed with that I don't remember the specifics of",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "This was her go-to answer for far too many questions",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n6",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n6"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Am I the only one who noticed that Bernie\n combed his hair?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Maybe you're just the only one who gives a shit about their\n hair.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "No, Bernie is famous for never combing his hair.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Haha. Actually, Bernie Sanders is famous for a lot more than\n his hair.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "The media is famous for distracting us with superficial bullshit\n like his unkempt hair.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Don't you worry, I am very politically informed. It's just\n a fun little thing I noticed.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "More little than fun, I'd say. You have fun with yourself tho.\n Don't ever let your irrelevancy get you down.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n9"
+    }
+  ]
+}

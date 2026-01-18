@@ -1,0 +1,130 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "So um, Trump just lost the Latino vote.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Doesn't matter no one up there is going to get the Latino vote",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "This is true",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Yeah that happened a while ago.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Just now?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Didn't he lose it already?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Lol \"just\" lost",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "He had a Latino vote?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n9",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n10",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n11",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n11",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n12",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n12",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n13",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n14",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n14",
+      "toID": "n8"
+    }
+  ]
+}

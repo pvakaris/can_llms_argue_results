@@ -1,0 +1,109 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "He's terrifying as a potential President",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "fantastic as entertainment.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Jesus, I'm actually starting to like Trump.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Trump is really good at the theatrics of politics",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "at this point 90% of our politics is theatre.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "text": "We get the government we deserve",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "I guess no one caught the True Detective reference",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "I concur.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "\"Chris can tell you.\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "I like how he stared at the camera in exactly the same way he stared at the apprentices on The Apprentice!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "text": "I was like Awwww shit he's judging me!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "Donal Trump is judging me yall!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "text": "DON'T FIRE AMERICA TRUMP!",
+      "type": "L"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n2"
+    }
+  ]
+}

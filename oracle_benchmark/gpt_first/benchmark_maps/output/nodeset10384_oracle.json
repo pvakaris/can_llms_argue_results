@@ -1,0 +1,184 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "There's no need to link to The Democrats' and Hillary Clinton's twitter during a REPUBLICAN debate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Clinton's name has come up a lot",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "And since I last commented, /u/progress18 posted ANOTHER link to The Democrats twitter.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Notice that they're also the mod of /r/HillaryClinton and a full-time poster on /r/Democrat.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I think it's horrible how biased the coverage is.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Regardless of your political leaning, you should always be for unbiased coverage.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "How many times has Clinton's name been brought up since then?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I mean, she has had more air time then over half the candidates have.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "That has nothing to do with /u/progress18 posting another The Democrats twitter post..",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n10",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n11",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n12",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n3",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n4",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n13",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n5",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n14",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n1",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n2",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n15",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n15",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n9",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n2",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n16",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n16",
+      "toID": "n2"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I still can't believe that guy admitted to voting for something he didn't know about hahah",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "They may never come back to him. Haha. Poor guy",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "The only difference between him and the vast majority of others is that he admitted it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "It's sad he's gonna be roasted for being honest.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I've met senators, a lot of them have no fucking clue and their shit's being run for them.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Oh for sure but it would have been easy to say \"it was my first day. I trusted day advisors\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "By far the funniest part of the whole debate - IDK it was my first day lulz cut me some slack",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I think what we just saw right there was career death on national TV.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Good god that was horrible.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n10",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n11",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n1",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n12",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n1",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n2",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n8",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n14",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n4",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n7",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n15",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n7"
+    }
+  ]
+}

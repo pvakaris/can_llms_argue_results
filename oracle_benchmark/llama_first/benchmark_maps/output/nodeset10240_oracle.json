@@ -1,0 +1,79 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "10 hours a week can pay for a college tuition??????!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "help pay",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "5200 before tax won't cover rent",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "It would really help mine :&gt;",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "holy shit she is so removed from reality.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "That wasn't the point......",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n1"
+    }
+  ]
+}

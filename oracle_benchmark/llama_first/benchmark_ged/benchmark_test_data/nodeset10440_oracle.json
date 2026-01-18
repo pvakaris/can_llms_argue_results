@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "in order to make it possible for them to afford their education",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "colleges to get their costs down",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "They are outrageously high in what they're charging",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "expand Social Security",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "make Medicare available to all Americans",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "defending it against continuing Republican efforts to privatize it",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "enhance the benefits for the poorest recipients of Social Security",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "helping those people who need it the most",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "When the Republicans — when the Republicans in the Congress and some Democrats were talking about cutting Social Security and benefits for disabled veterans, for the so-called chained CPI, I founded a caucus called the Defending Social Security Caucus",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "you do away with the absurdity of a millionaire paying the same amount into the system as somebody making $118,000",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "I voted against that piece of legislation because it had guest-worker provisions in it which the Southern Poverty Law Center talked about being semi-slavery",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "comprehensive immigration reform, we need a path toward citizenship, we need to take people out of the shadows",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "text": "open up the opportunity for immigrants to be able to buy in to the exchanges under the Affordable Care Act",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "I think to go beyond that, as I understand what Governor O'Malley has recommended, so that they would get the same subsidies",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "text": "our country is stronger in every generation by the arrival of new American immigrants",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "PA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n17"
+    }
+  ]
+}

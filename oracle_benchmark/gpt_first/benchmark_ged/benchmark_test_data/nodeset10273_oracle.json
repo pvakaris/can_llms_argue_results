@@ -1,0 +1,240 @@
+{
+  "nodes": [
+    {
+      "nodeID": "nL1",
+      "text": "Being the first woman president would be quite a change",
+      "type": "L"
+    },
+    {
+      "nodeID": "nI1",
+      "text": "Being the first woman president would be quite a change",
+      "type": "I"
+    },
+    {
+      "nodeID": "nYA1",
+      "type": "YA"
+    },
+    {
+      "nodeID": "nL2",
+      "text": "If that's your best foot forward I'd rather vote for someone else.",
+      "type": "L"
+    },
+    {
+      "nodeID": "nI2",
+      "text": "If that's your best foot forward I'd rather vote for someone else.",
+      "type": "I"
+    },
+    {
+      "nodeID": "nYA2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "nL3",
+      "text": "did she just say that seriously?",
+      "type": "L"
+    },
+    {
+      "nodeID": "nI3",
+      "text": "did she just say that seriously?",
+      "type": "I"
+    },
+    {
+      "nodeID": "nYA3",
+      "type": "YA"
+    },
+    {
+      "nodeID": "nL4",
+      "text": "When asked what would make her not a third Obama term that's what she lead with; there were other things she followed with that I don't remember the specifics of.",
+      "type": "L"
+    },
+    {
+      "nodeID": "nI4",
+      "text": "When asked what would make her not a third Obama term that's what she lead with; there were other things she followed with that I don't remember the specifics of.",
+      "type": "I"
+    },
+    {
+      "nodeID": "nYA4",
+      "type": "YA"
+    },
+    {
+      "nodeID": "nL5",
+      "text": "incredible",
+      "type": "L"
+    },
+    {
+      "nodeID": "nI5",
+      "text": "incredible",
+      "type": "I"
+    },
+    {
+      "nodeID": "nYA5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "nL6",
+      "text": "This was her go-to answer for far too many questions.",
+      "type": "L"
+    },
+    {
+      "nodeID": "nI6",
+      "text": "This was her go-to answer for far too many questions.",
+      "type": "I"
+    },
+    {
+      "nodeID": "nYA6",
+      "type": "YA"
+    },
+    {
+      "nodeID": "nCA1",
+      "type": "CA"
+    },
+    {
+      "nodeID": "nCA2",
+      "type": "CA"
+    },
+    {
+      "nodeID": "nRA1",
+      "type": "RA"
+    },
+    {
+      "nodeID": "nRA2",
+      "type": "RA"
+    },
+    {
+      "nodeID": "nRA3",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "nL1",
+      "toID": "nYA1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "nYA1",
+      "toID": "nI1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "nL2",
+      "toID": "nYA2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "nYA2",
+      "toID": "nI2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "nL3",
+      "toID": "nYA3"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "nYA3",
+      "toID": "nI3"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "nL4",
+      "toID": "nYA4"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "nYA4",
+      "toID": "nI4"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "nL5",
+      "toID": "nYA5"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "nYA5",
+      "toID": "nI5"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "nL6",
+      "toID": "nYA6"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "nYA6",
+      "toID": "nI6"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "nI1",
+      "toID": "nCA1"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "nI2",
+      "toID": "nCA1"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "nCA1",
+      "toID": "nI1"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "nCA1",
+      "toID": "nI2"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "nI1",
+      "toID": "nCA2"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "nI3",
+      "toID": "nCA2"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "nCA2",
+      "toID": "nI1"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "nCA2",
+      "toID": "nI3"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "nI4",
+      "toID": "nRA1"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "nRA1",
+      "toID": "nI1"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "nI5",
+      "toID": "nRA2"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "nRA2",
+      "toID": "nI3"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "nI6",
+      "toID": "nRA3"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "nRA3",
+      "toID": "nI2"
+    }
+  ]
+}

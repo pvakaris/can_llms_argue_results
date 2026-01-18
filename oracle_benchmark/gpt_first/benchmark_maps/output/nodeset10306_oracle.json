@@ -1,0 +1,353 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I don't know why the critics complain about the lack of diversity in the Republican Party, see plenty of diversity on the stage. I see two Hispanics, one African-American, several with special needs, one hobbit, one fat ass, and a douchebag.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Be real, how long have you been planning that one for? Cause it's fucking BRILLIANT.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "One douchebag?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "The first question was literally \"Gentlemen, everybody knows you're all douchebags. What is your rebuttal?\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "The Fellowship of the RNC.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Kind of reminds me of my high school.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "LOL. That was great to read.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Is Donald Trump the special needs person, the hobbit and the douchebag all in one?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Don't forget the Canadian.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Shhh... we don't talk about them.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Like this comment was funny until you took it too far.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "I needed a chuckle. Thanks.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "text": "and unfoetunately, in the midst of all that...NO WOMEN",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "So? Its not like they're lining up to be candidates.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Simply because Carly didn't make it into the top 10 not because the GOP doesn't have female candidates. Palin, Dole, and Bachman show that Republicans have female candidates.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "text": "*two fatasses, Huckabee gained back all his weight probably due to all the stress from having to defend god-fearing pedophiles from the evil Holocaustin' liberals",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "text": "To be honest, I stopped being able to identify which is which after African American",
+      "type": "L"
+    },
+    {
+      "nodeID": "n18",
+      "text": "Teddy Canada is . . . Canadian",
+      "type": "L"
+    },
+    {
+      "nodeID": "n19",
+      "text": "In Chris Christie's defense, he has slimmed down a lot. I would say that he has slimmed down to the point of it no longer being a good talking point. Look up what he used to look like.",
+      "type": "L"
+    },
+    {
+      "nodeID": "s1",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s2",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s3",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s4",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s5",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s6",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s7",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s8",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s9",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s10",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s11",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s12",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s13",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s14",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s15",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s16",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s17",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s18",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "s1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n1",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "s2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n3",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "s3",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n1",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "s4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n1",
+      "toID": "s5"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "s5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n1",
+      "toID": "s6"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "s6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n1",
+      "toID": "s7"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "s7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n1",
+      "toID": "s8"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "s8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n9",
+      "toID": "s9"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "s9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n1",
+      "toID": "s10"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "s10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n1",
+      "toID": "s11"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "s11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n1",
+      "toID": "s12"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "s12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n13",
+      "toID": "s13"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "s13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e27",
+      "fromID": "n14",
+      "toID": "s14"
+    },
+    {
+      "edgeID": "e28",
+      "fromID": "s14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e29",
+      "fromID": "n1",
+      "toID": "s15"
+    },
+    {
+      "edgeID": "e30",
+      "fromID": "s15",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e31",
+      "fromID": "n1",
+      "toID": "s16"
+    },
+    {
+      "edgeID": "e32",
+      "fromID": "s16",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e33",
+      "fromID": "n1",
+      "toID": "s17"
+    },
+    {
+      "edgeID": "e34",
+      "fromID": "s17",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e35",
+      "fromID": "n1",
+      "toID": "s18"
+    },
+    {
+      "edgeID": "e36",
+      "fromID": "s18",
+      "toID": "n19"
+    }
+  ]
+}

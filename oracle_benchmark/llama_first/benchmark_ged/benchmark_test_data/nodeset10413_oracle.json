@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "The only way a republican can win amongst their own is to eat their own.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "They're devouring eachother here and exposing their methods.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "These guys must hate Trump for showing all the magicians tricks they use.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I hope Hillary chokes.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Bernie beats Hillary by being honest.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Being himself.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "He's already trying to get more Democratic debates going.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "She's the one avoiding him.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "I think Hillary will collapse naturally next to Bernie's honesty and insistence on focusing on actual solutions to actual problems.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Not by playing partisan politics and smear campaign swipes.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n11",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n12",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n12",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n9",
+      "toID": "n10"
+    }
+  ]
+}

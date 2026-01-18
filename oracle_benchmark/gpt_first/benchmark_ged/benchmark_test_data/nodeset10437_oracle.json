@@ -1,0 +1,206 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "We had a murderous dictator , Gadhafi , who had American blood on his hands , as I 'm sure you remember , threatening to massacre large numbers of the Libyan people .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "We had our closest allies in Europe burning up the phone lines begging us to help them try to prevent what they saw as a mass genocide , in their words .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "And we had the Arabs standing by our side saying , `` We want you to help us deal with Gadhafi . ''",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "We did not put one single American soldier on the ground in Libya .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I think President Obama made the right decision at the time .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "We had no treaties at risk .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "We had no Americans at risk .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "There was no threat of attack or imminent attack .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "There is plenty of time for a president to come to the Congress and request authority to use military force in that situation .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "If people think it was a wise thing to do , try to get to the Tripoli airport today . You ca n't do it .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "It is not a wise thing to do .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "So that Iran deal did not allow Russia to come in .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "It was a position of weakness and I think it encouraged the acts that we 've seen in the past several weeks .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n18",
+      "text": "We have failed as a country to invest in the human intelligence that would allow us to make not only better decisions in Libya , but better decisions in Syria today .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "those lessons are that we need to do a much better job as a nation of having human intelligence on the ground so that we know who the emerging next generation leaders are that are coming up to replace a dictator when his time on this planet ends .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n9",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n11",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n13",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n5",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n12",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n14",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n15",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n16",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n17",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n17",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n19",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n20",
+      "toID": "n18"
+    }
+  ]
+}

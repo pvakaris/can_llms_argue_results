@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I want to see Christie vs. Trump in a REAL TALK-off.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Global warming increases by 22.4%",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "SIT DOWN AND SHUT UP",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "The Hindenburg Pt.II",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "There would be no talk, all shouting. It's a who has a bigger epenis battle.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "E-penis? Like internet penis?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n6"
+    }
+  ]
+}

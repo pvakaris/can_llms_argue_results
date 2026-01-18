@@ -1,0 +1,159 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Donald opposed the war?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Donald opposed the war?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Yep.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Yep.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "yes he was",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "yes he was",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Apparently, yeah. I did a brief google and found a forum post quoting him from 2004 that seemed that way.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Apparently, yeah. I did a brief google and found a forum post quoting him from 2004 that seemed that way.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Wars are bad for hospitality",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "Wars are bad for hospitality",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n12",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n15",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n5",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n8",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n16",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n11",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n17",
+      "toID": "n2"
+    }
+  ]
+}

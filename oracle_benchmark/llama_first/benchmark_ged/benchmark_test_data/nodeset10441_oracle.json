@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Giving a pathway to citizenship to those people who had come here, and put down their roots, and met as a series of standards",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "We need a comprehensive reform, and we need to be able to define our borders",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Demonize hard-working immigrants who have insulted them",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I would go further than even the executive orders that President Obama has signed when I'm president",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "My plan would support any state that takes that position, and would work with those states and encourage more states to do the same thing",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "If their states agree, then we want more states to do the same thing",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "We passed a state version of the DREAM Act",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "The more our children learn, the more they will earn, and that's true of children who have yet to be naturalized but will become American citizens",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "We did take action",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "What we did is pass a $15 billion dollar piece of legislation which brought in many, many new doctors, and nurses into the V.A.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "As a result of that legislation, we went further in than any time in recent history in improving health care for the men and women of this country who put their lives on the line to defend them",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "PA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n12",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n13",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n14",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n15"
+    }
+  ]
+}

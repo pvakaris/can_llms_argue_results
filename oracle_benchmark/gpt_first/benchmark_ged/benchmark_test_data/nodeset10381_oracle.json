@@ -1,0 +1,269 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Yo...wtf did Carson just say",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Yo...wtf did Carson just say",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Flat tax rate I think for everyone",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Flat tax rate I think for everyone",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "he said he wants a flat tax",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "he said he wants a flat tax",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "WWJD",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n12",
+      "text": "WWJD",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Carson is not showing well tonight at all.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Carson is not showing well tonight at all.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "flat tax at ten percent because god said so.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n18",
+      "text": "flat tax at ten percent",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n20",
+      "text": "god said so.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "text": "WWJD..flat tax apparantly",
+      "type": "L"
+    },
+    {
+      "nodeID": "n22",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n23",
+      "text": "WWJD..flat tax apparantly",
+      "type": "I"
+    },
+    {
+      "nodeID": "n24",
+      "text": "He said he will make a flat tax rate",
+      "type": "L"
+    },
+    {
+      "nodeID": "n25",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n26",
+      "text": "He said he will make a flat tax rate",
+      "type": "I"
+    },
+    {
+      "nodeID": "n27",
+      "text": "I didn't know who this guy was but he looks like he doesn't know what he's talking about at all.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n28",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n29",
+      "text": "I didn't know who this guy was but he looks like he doesn't know what he's talking about at all.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n30",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n31",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n16",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n17",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n16",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n19",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n21",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n22",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n24",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n25",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n27",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n28",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n29",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n30",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n20",
+      "toID": "n31"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n31",
+      "toID": "n18"
+    }
+  ]
+}

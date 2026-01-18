@@ -1,0 +1,235 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "May not like Rubio, but I think he's winning.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "May not like Rubio, but I think he's winning.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "yeah he is the only adult in the room right now",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "yeah he is the only adult in the room right now",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Kasich is the only adult in this room. Rubio and Jeb are the teenagers of the debate.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Kasich is the only adult in this room.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Rubio and Jeb are the teenagers of the debate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "He's hit the nail on the head on both of his answers so far.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n14",
+      "text": "He's hit the nail on the head on both of his answers so far.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "I though Kasich held his ground well on health care. Again don't really like him generally.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n17",
+      "text": "I though Kasich held his ground well on health care.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n19",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n20",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n21",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n22",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n15",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n16",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n14",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n18",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n17",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n19",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n11",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n20",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n6",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n9",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n21",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n21",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n6",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n11",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n22",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n22",
+      "toID": "n11"
+    }
+  ]
+}

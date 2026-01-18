@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Why can't these motherfuckers actually act like politicians instead of warmongering morons.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Tearing apart the Iran deal and reinstittuing sanctions is ass backwards.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Why do that?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Because they won't have to deal with the consequences of their positions until and unless they're elected, and in the mean time, reactionary chest-beating bolsters their visibility?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I know. It's just frustrating.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I'd rather see a rational, nuanced position.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Yup! I don't think short-form media is really the place for that... And adversarial short-form is even harder to balance out between making salient points and being able to come to grips with complex issues.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Because they wouldn't, but it gets the people going.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n9",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n10",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n11",
+      "toID": "n6"
+    }
+  ]
+}

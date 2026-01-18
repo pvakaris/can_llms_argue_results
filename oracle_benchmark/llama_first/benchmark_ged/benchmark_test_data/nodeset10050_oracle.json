@@ -1,0 +1,79 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Get your shit together man!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "He's doing fine thus far",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "There wasn't anything to respond to...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Did you listen to the question he got and what the other guy said before?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Bernie was, which is why he was like \"What the fuck was I suposed to say to that?\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Pay attention to what everything is being said, not just out of his mouth man.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n8"
+    }
+  ]
+}

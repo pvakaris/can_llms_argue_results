@@ -1,0 +1,109 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I have done the hard job, I have taken the risks, I am your person.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "We were losing 800,000 jobs a month.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "create millions of jobs by rebuilding our crumbling infrastructure; raise the minimum wage to $15 an hour; pay equity for women workers; and our disastrous trade policies, which have cost us millions of jobs; and make every public college and university in this country tuition free.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I want to make sure every single person in this country has the same opportunities that he and I have had, to make the most of their God-given potential and to have the chances that they should have in America for a good education, good job training, and then good jobs.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "The economy does better when you have a Democrat in the White House and that's why we need to have a Democrat in the White House in January 2017.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "We raised the minimum wage, passed the living wage, invested more in infrastructure, went four years in a row without a penny's increase in college tuition.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "we need to separate the casino, speculative, mega-bank gambling that we have to insure with our money, from the commercial banking — namely, reinstating Glass-Steagall.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "My plan is more comprehensive. And frankly, it's tougher because of course we have to deal with the problem that the banks are still too big to fail.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "The greed and recklessness and illegal behavior of Wall Street, where fraud is a business model, helped to destroy this economy and the lives of millions of people.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "PA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n10",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n11"
+    }
+  ]
+}

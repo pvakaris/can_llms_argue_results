@@ -1,0 +1,154 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Everybody up here loves hating teachers...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Everybody up here loves hating teachers...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Because the more people learn, the more they realize how batshit insane a lot of these candidates are.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Because the more people learn, the more they realize how batshit insane a lot of these candidates are.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "text": "How so? I'm not too knowledgeable in this topic, so I'd like to hear why you get that impression?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "How so? I'm not too knowledgeable in this topic, so I'd like to hear why you get that impression?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Mostly because they all hate unions and teachers like to ask for more than minimum wage for to do their absolutely essential job.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Mostly because they all hate unions and teachers like to ask for more than minimum wage for to do their absolutely essential job.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "i see, but does a significant percentage of teachers in this nation really only earn min. wage?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n17",
+      "text": "i see, but does a significant percentage of teachers in this nation really only earn min. wage?",
+      "type": "I"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n14",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n15",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n16",
+      "toID": "n17"
+    }
+  ]
+}

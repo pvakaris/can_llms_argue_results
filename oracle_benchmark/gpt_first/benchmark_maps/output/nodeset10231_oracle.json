@@ -1,0 +1,149 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "O'Malley knows the correct term: ISIL. With an L",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "\"correct\" is all relevant. the 'L' is shitting all over israel by declaring their land part of the islamic state.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "if by \"correct\" you mean giving isis exactly what they want, then sure.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "It's not that I want to shit on Israel or give ISIL what they want. It's that the region they occupy is not merely Syria, but part of the Levant. It's more of a semantic issue.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "It's not that I want to shit on Israel or give ISIL what they want.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "that's what you're doing though. \"the levant\" includes israel. if you want to come up with a better name than isis that more accurately represents the territory they cover, great. that doesn't mean that ISIL is a good name.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Yes, the Levant includes Israel, as well as Syria, Lebanon, Iraq, Jordan, part of Egypt, etc. but they obviously don't occupy ALL of it, as they don't occupy ALL of Syria. So if you want to make it the countries in which they have territory, then it should be ISISI or ISIIS (Islamic State of Syria and Iraq, or Iraq and Syria), a bit of a superfluous my long and maybe hard to pronounce title.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n8",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n9",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n10",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n4",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n11",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n5",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n12",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n6",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n13",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n1",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n2",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n14",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n14",
+      "toID": "n2"
+    }
+  ]
+}

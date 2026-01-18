@@ -1,0 +1,102 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Liberal here: Rubio says the most logical stuff, too bad thats not what people want to hear. they want a crazy candidate and thats just so disappointing.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I don't think so, I think people are starting to come around to Rubio.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He's the only one not making me extremely angry.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Kasich has said some good things about the Medicaid expansion, too. Shame he's been sidelined.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "i wanted to follow him when i heard that he expanded medicaid because of St. Peter logic or whatever",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I agree. He's definitely winning the debate.",
+      "type": "L"
+    },
+    {
+      "nodeID": "s1",
+      "type": "CA"
+    },
+    {
+      "nodeID": "s2",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s3",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s4",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "s1",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "s1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n3",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "s2",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "s3",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n6",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "s4",
+      "toID": "n2"
+    }
+  ]
+}

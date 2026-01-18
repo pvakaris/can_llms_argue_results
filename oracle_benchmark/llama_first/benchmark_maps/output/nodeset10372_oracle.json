@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Has Mike Huckabee said a single word yet?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Just a couple about unborn babies and Jesus",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Yea it seemed like the first time he talked for any period of time was right after I posted that comment, and we're nearly an hour into the debate...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "only that he wants to rewrite the bill of rights. I shit you not.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I've been getting distracted by trying to keep up with/comment on reddit while I'm watching. Damn",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n5"
+    }
+  ]
+}

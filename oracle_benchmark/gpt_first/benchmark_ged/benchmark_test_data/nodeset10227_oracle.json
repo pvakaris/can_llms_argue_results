@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Holy shit. Anderson Cooper giving a little knowledge drop by telling the viewers what Glass Steagall is so it's more than just a talking point, and something people actually know what the candidates are talking about.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Anderson is really doing a great job as moderator of this debate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He's really providing a good platform for this debate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He isn't letting them get away with not answering the question either.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Great moderator.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "My only issue is he gets caught up with Webb over time but won't cut off Clinton.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n2"
+    }
+  ]
+}

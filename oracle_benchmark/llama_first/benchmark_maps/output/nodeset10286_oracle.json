@@ -1,0 +1,130 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I feel like Bernie starts every answer the same way",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Let us understand what we're talking about",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Well, I will say this...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Well, isn't that because his entire premise is that these problems are caused by rampant corporatism?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "first he raises his speaking hands",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "the middle class is struggling in this country and the rich are getting richer, we need to take action on _____",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "No, I meant like 'now I'll tell you (5 second pause)', 'here's the point (3 second pause)'",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "He's trying to stick to his main points but it's making him seem like he can't focus on the question in front of him",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "It's like watching a snowball of frustration and old age roll down a hill",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "It gives him a second to think",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "He needs like 5 - 10 sec to get fired up",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "By thinking",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n13"
+    }
+  ]
+}

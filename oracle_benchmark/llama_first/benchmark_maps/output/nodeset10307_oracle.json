@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Megyn, you ignorant slut",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "You're a loser",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I'd fuck my daughter over you!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "For the record, I'm not a slut.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "He really did interrupt her question about sexism.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "For a joke.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Haha.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Also screw Rosie O'Donnell. Cause apparently saying that raises you in the polls. I can't wait to see the numbers within the next weeks polls. I am already massively anxious to see. If Trump goes up, i'm having a celebratory party. My favorite part was the opening. Basically a fuck you to the republican party. If he runs third party it would be amazing",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Dee you gangly uncoordinated bitch",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n10",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n11",
+      "toID": "n9"
+    }
+  ]
+}

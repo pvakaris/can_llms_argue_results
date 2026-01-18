@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Can you even get a job at 14?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Like 50 years ago you probably could. Today, probably not likely.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "BRING BACK CHILD LABOR ya pansies!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Yes, Federal Law is 14",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "For some sectors it's lower - like farming and fishing",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "http://www.dol.gov/dol/topic/youthlabor/agerequirements.htm",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "I made $5 an hour driving a tractor at age 12 in South Dakota",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Yes my sister in law is 14 and jaut got her first job at McDonalds.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Teaches them a lot honestly.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Child labor laws are ruining this country.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "In Maryland you can",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n5",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n12",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n13",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n14",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n15",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n11",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n16",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n2",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n4",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n17",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n17",
+      "toID": "n4"
+    }
+  ]
+}

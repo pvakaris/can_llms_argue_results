@@ -1,0 +1,194 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I've never seen a debate moderated with such an agenda in my life.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Thanks. I wasn't sure I was going to get a question tonight",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Fox News is determined to marginalize the horses in the race they don't want to back at all.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Just think about that first question - a pledge not to run as an independent if you don't get the GOP nomination... it's almost like they demanded every candidate kiss the Fox News ring.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "And the guy that refuses is Donald Trump.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "What a joke of a party!!",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Trump played this well.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Since he is leading them there is no other choice but to give him the nomination.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "And if the mess with him then he will run as 3rd party.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "So republicans better start getting on trumps side.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "At least they had a debate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "The democrats are capping it at 6.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "I don't think anyone but Clinton will be given a chance.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "Carson is a Christian Ayatollah and one of the worst candidates I have ever seen with respect to how much damage could be done to the country.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "He has no political experience and it showed tonight.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "If it weren't for those last few minutes his campaign would have completely died tonight I think.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "He knows how to easily and freely talk about Christianity but not a lot of these other things.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "text": "Trump as president would be bad, but you gotta give it to him for standing up and not kissing their asses.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "He refused and got thrown under a fucking tank for good measure.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "text": "It's completely ridiculous.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "text": "I think they were baiting Trump from the get go so they could rattle him.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n22",
+      "text": "What a joke of a party!!",
+      "type": "I"
+    },
+    {
+      "nodeID": "n23",
+      "text": "Now enough about the Democrats",
+      "type": "I"
+    },
+    {
+      "nodeID": "n24",
+      "text": "They're all jokes.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n25",
+      "text": "Sorry -- what a joke of a party and \"news\" organization.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n26",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n27",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n26",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n27",
+      "toID": "n6"
+    }
+  ]
+}

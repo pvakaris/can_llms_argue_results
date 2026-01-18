@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "They've only asked Rand one question so far...everyone else has at least 3.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "He has been an ass once or twice",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Yeah he destroyed Trump and Christie. Because he knew he wouldn't get any questions.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Trump shut him down pretty quickly, Paul didn't listen",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Were you not watching the beginning of the debate? Trump withdrew from Rand's attack",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "The second attack on Trump wasn't the best",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n6"
+    }
+  ]
+}

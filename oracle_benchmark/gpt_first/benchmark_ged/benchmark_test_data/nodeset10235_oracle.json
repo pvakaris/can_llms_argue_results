@@ -1,0 +1,202 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Did Bernie say cost of college today is the cost of high school years ago?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Not the cost, but kind of \"experience equivalent\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I think he means it's equivalent worth.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He means everyone should be able to go to college",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I'm assuming he meant value.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "He said that a college degree today provides the same opportunities as a high school degree did 50 years ago.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "i think he said College today is the equivalent of high school 50 years ago, 50 years ago finishing high was seen as the standard of education and was somewhat \"expected\" of people. Nowadays college is seen as that standard.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I think he meant \"value\", not cost",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "He said that a college degree is as important to your future today as the high school diploma was 50 years ago.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Equivalent. Like you have about the same economic outcomes",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "I think he meant in terms of what the degrees means to employers. A college degree today is worth what a high school degree was worth decades ago.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "got it folks, thank you!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n19",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n20",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n21",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n13",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n14",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n15",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n16",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n17",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n9",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n18",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n10",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n19",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n11",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n20",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n4",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n6",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n21",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n21",
+      "toID": "n6"
+    }
+  ]
+}

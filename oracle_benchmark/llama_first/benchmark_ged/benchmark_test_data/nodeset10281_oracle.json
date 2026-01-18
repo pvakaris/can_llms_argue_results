@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "The top 10 percent of income earners paid 68 percent of all federal income taxes in 2011 (the latest year available), though they earned 45 percent of all income.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "The bottom 50 percent paid 3 percent of income taxes, but earned 12 percent of income.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Because the bottom fifty percent cannot afford it?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "In the fifties and sixties the income tax rate on the nation's wealthiest citizens was ninety percent, and as a result the country as a whole was much more successful.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Here: http://eml.berkeley.edu//~saez/piketty-saezJEP07taxprog.pdf.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "the middle class was far stronger (comparatively wealthier, had more employment benefits despite no real difference in relative pay, etc.), and the poor were also not struggling as much (although it was still generally bad for them).",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n3"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Mr. Trump, I'm giving you 30 seconds to answer my question.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Fox News is out for Trump's blood.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "this whole thing is about picking winners and losers.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "They want him gone.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "no one can accuse fox news of playing soft ball, thats for sure",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I dont think hillary is going to get the same treatment in the dem debates (shes the queen)",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "I really hope they pull no punches; despite everything, I think the only way Bernie has a chance is if the Democrats give him a chance.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "PA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n6",
+      "toID": "n7"
+    }
+  ]
+}

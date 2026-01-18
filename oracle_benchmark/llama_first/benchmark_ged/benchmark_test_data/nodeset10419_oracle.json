@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "the United States was not the only country negotiating with Iran but instead most of the world's major powers",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "tear up the deal day one, add more sanctions, and just convince our allies to do the same thing",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "The US doesn't have carte blanche on this deal, this is a UN deal",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "they just like to blame Obama for everything",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n6",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n5"
+    }
+  ]
+}

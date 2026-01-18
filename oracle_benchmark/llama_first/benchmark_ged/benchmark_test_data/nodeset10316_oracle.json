@@ -1,0 +1,104 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "as a brit, i must wonder. wtf is wrong with the republicans?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "you have one candidate who's entire policy on illegal immigrants is to build a fucking wall.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "it's just totally going to be a one horse race.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "i know it's so staggering",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "just talk fiscally conservatively. and please nothing on abortion",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "they've had 8 years to find one guy to do that",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Are you still laughing as three more people also support the Wall?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "He will flame out soon. This is the time when Herman Cain and Michelle Bachmann were leading last time around.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Trust me, many Americans wonder the same thing. Please don't judge us, I swear we're not all crazy.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "PA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n10"
+    }
+  ]
+}

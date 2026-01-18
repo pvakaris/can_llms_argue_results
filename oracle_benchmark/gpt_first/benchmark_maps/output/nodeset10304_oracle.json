@@ -1,0 +1,79 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I love how out of nowhere the donbot just bashes rosie for no reason. Fly on you crazy eagle",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "It wasn't for no reason.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Rosie was who his most obvious women bashing was against.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "The rest have been more subtle.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Trump subtle so not normal subtle.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n5",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n6",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n5",
+      "toID": "n2"
+    }
+  ]
+}

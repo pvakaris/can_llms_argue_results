@@ -1,0 +1,109 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I don't think Bernie knows the definition of \"national security threat.\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "National security: security of country",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "The end of the world? Affects the country.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "so, climate change doesn't seem like a national security threat to you? Tell me, what is a national security threat?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Well the world ending is a threat.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "The destabilization caused by unrest in the middle east is nothing compared to what's coming.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Pentagon classifies global warming as a national security threat. Maybe he just knows more than you.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "http://www.nytimes.com/2014/05/14/us/politics/climate-change-deemed-growing-security-threat-by-military-researchers.html?_r=1",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "The accelerating rate of climate change poses a severe risk to national security and acts as a catalyst for global political conflict, a report published Tuesday by a leading government-funded military research organization concluded.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n11"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "If you have a country $18,000,000,000,000 in debt, you'd want the best businessman possible to run the country in that situation.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "He's the biggest name in business and an icon though.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He's honest. He is saying exactly what he thinks.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Still, I want to know who agrees with him on what and why.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n5",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n1"
+    }
+  ]
+}

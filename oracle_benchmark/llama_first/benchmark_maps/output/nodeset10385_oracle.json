@@ -1,0 +1,133 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Hillary is so fucked now",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "These guys are so much more competent than her",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Painfully obvious after tonight",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Rubio is the only one that really worries me",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I don't think he'll be at the top of the ticket, but I'd put money on him being the veep candidate",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "a lot of them radiate huge alpha confidence",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "They would eat clinton for breakfast",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Clinton may have better plans etc. but you have to hand to the republicans they are a confident bunch",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Without her screwing up, that is",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Shhh, it's always way more fun when they are convinced they are a shoe-in to win when they are totally fucked",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "If by competent, you mean they're like a 3 year old trying to understand calculus, then yes",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n11",
+      "toID": "n14"
+    }
+  ]
+}

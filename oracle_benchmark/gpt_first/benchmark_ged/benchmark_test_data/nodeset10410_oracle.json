@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Fox News is throwing softballs to everyone but Trump. They're going right for his throat and he's eating them up.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Trump was also given the most speaking time.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "They gave him a chance to answer, early in the primaries game, to some of the biggest critiques against him.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I feel like assuming Fox is trying to eliminate him may be somewhat naive.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "All the attention he's been receiving has made him shoot up in the Republican polls.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "He's gunning hard for the white male vote, and it's working fairly well.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "They stopped throwing anything to Carson like half an hour in, though.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "He's the turd in Roger Ailes punchbowl.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n9",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n10",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n7",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n8",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n12",
+      "toID": "n1"
+    }
+  ]
+}

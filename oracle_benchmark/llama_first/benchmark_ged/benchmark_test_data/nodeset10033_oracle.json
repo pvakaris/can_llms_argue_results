@@ -1,0 +1,147 @@
+[
+  {
+    "edgeID": "e1",
+    "fromID": "n1",
+    "toID": "n27"
+  },
+  {
+    "edgeID": "e2",
+    "fromID": "n2",
+    "toID": "n27"
+  },
+  {
+    "edgeID": "e3",
+    "fromID": "n3",
+    "toID": "n27"
+  },
+  {
+    "edgeID": "e4",
+    "fromID": "n4",
+    "toID": "n28"
+  },
+  {
+    "edgeID": "e5",
+    "fromID": "n5",
+    "toID": "n28"
+  },
+  {
+    "edgeID": "e6",
+    "fromID": "n6",
+    "toID": "n27"
+  },
+  {
+    "edgeID": "e7",
+    "fromID": "n7",
+    "toID": "n27"
+  },
+  {
+    "edgeID": "e8",
+    "fromID": "n8",
+    "toID": "n28"
+  },
+  {
+    "edgeID": "e9",
+    "fromID": "n9",
+    "toID": "n28"
+  },
+  {
+    "edgeID": "e10",
+    "fromID": "n10",
+    "toID": "n28"
+  },
+  {
+    "edgeID": "e11",
+    "fromID": "n11",
+    "toID": "n28"
+  },
+  {
+    "edgeID": "e12",
+    "fromID": "n12",
+    "toID": "n29"
+  },
+  {
+    "edgeID": "e13",
+    "fromID": "n13",
+    "toID": "n29"
+  },
+  {
+    "edgeID": "e14",
+    "fromID": "n14",
+    "toID": "n29"
+  },
+  {
+    "edgeID": "e15",
+    "fromID": "n15",
+    "toID": "n27"
+  },
+  {
+    "edgeID": "e16",
+    "fromID": "n16",
+    "toID": "n27"
+  },
+  {
+    "edgeID": "e17",
+    "fromID": "n17",
+    "toID": "n27"
+  },
+  {
+    "edgeID": "e18",
+    "fromID": "n18",
+    "toID": "n29"
+  },
+  {
+    "edgeID": "e19",
+    "fromID": "n19",
+    "toID": "n29"
+  },
+  {
+    "edgeID": "e20",
+    "fromID": "n20",
+    "toID": "n28"
+  },
+  {
+    "edgeID": "e21",
+    "fromID": "n21",
+    "toID": "n28"
+  },
+  {
+    "edgeID": "e22",
+    "fromID": "n22",
+    "toID": "n28"
+  },
+  {
+    "edgeID": "e23",
+    "fromID": "n23",
+    "toID": "n27"
+  },
+  {
+    "edgeID": "e24",
+    "fromID": "n24",
+    "toID": "n27"
+  },
+  {
+    "edgeID": "e25",
+    "fromID": "n25",
+    "toID": "n29"
+  },
+  {
+    "edgeID": "e26",
+    "fromID": "n26",
+    "toID": "n29"
+  },
+  {
+    "edgeID": "e27",
+    "fromID": "n27",
+    "toID": "n6"
+  },
+  {
+    "edgeID": "e28",
+    "fromID": "n28",
+    "toID": "n11"
+  },
+  {
+    "edgeID": "e29",
+    "fromID": "n29",
+    "toID": "n13"
+  }
+]

@@ -1,0 +1,169 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Sanders has had an absolute terrible showing, possibly the worst one up there.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Not that his ideas are bad, but he's been terrible at presenting anything and responding to others without sounding crazy and out of touch on the left end of the spectrum.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Hillary is the only one up there not stuttering and giving poised responses which is quite sad because no one wants Clinton.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I consider myself pretty moderate and I was hoping there's be something here after not having anything on the republican side.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I just really want to vote for anyone but Clinton and Bernie sanders just isn't that guy.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "There is no way Sanders has done worse than Chafee.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Yea that's true and he's done a lot better in the last twenty minutes.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "They're all doing fairly well now and seem like they're all just working off each other having fun up there.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "It's amazing how unified the Democratic Party is compared to the republicans.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "The biggest issue for Sanders is that expectations for him were really high.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Remember how people thought that having fewer debates was going to be a massive advantage for Hillary?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "I'm afraid it ain't so.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "text": "If you're basing your political opinion based on which speaker is smoother and not based on a plethora of political issues, you shouldn't be fucking voting.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "I'm aware I'm railing against a brick wall here, but I'm even more willing to vote for Sanders because he doesn't sound like a used car salesman and rather speaks about issues.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "text": "I've done heavy research on Bernie before the debate.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "text": "He's too far left for me.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "text": "It's not how he's debating that's turning me away, but I think it will turn a lot of people away.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n18",
+      "text": "With that said he's completely turned it around in the last twenty minutes, but he's got a lot to make up for his slow rough start.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n19",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n20",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n19",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n10",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n11",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n20",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n13",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n14",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n15",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n16",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n17",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n18",
+      "toID": "n19"
+    }
+  ]
+}

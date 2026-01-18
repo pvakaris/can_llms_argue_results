@@ -1,0 +1,104 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "It's quite scary to imagine that everyone on that stage but Bernie is a Billionaire.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "This fact is incorrect. Trump is the only Billionaire.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "They aren't though",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "They aren't.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Fair, probably shouldn't have jumped to conclusions.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Typical American over here.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Millionaire.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Only 1 billionaire running (trump)",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n9",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n8"
+    }
+  ]
+}

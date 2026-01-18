@@ -1,0 +1,135 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "My plan would support any state that takes that position , and would work with those states and encourage more states to do the same thing .",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "My plan would support any state that takes that position , and would work with those states and encourage more states to do the same thing .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "We passed a state version of the DREAM Act ...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "We passed a state version of the DREAM Act ...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "we won with 58 percent of the vote .",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "we won with 58 percent of the vote .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "The more our children learn , the more they will earn , and that 's true of children who have yet to be naturalized but will become American citizens ...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n12",
+      "text": "The more our children learn , the more they will earn , and that 's true of children who have yet to be naturalized but will become American citizens ...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n6",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n13",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n14",
+      "toID": "n3"
+    }
+  ]
+}

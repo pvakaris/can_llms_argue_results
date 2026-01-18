@@ -1,0 +1,160 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Sanders has had an absolute terrible showing, possibly the worst one up there.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "There is no way Sanders has done worse than Chafee.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n4",
+      "text": "because he doesn't sound like a used car salesman and rather speaks about issues.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I'm even more willing to vote for Sanders",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "If you're basing your political opinion based on which speaker is smoother and not based on a plethora of political issues, you shouldn't be fucking voting.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I just really want to vote for anyone but Clinton and Bernie sanders just isn't that guy.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "He's too far left for me.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "text": "I've done heavy research on Bernie before the debate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "text": "The biggest issue for Sanders is that expectations for him were really high.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Remember how people thought that having fewer debates was going to be a massive advantage for Hillary?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n11",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n13",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n14"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "someone who believes that all lives matter is offensive",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "black lives are at much more risk and much more threatened than other American lives and we're just ignoring it",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I believe every life matters and do not support the #blacklivesmatter movement",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "there are idiots in BLM just like there are in every other group in the world",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Black lives do matter. No one is arguing that except for racists",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Black lives are valued less than the lives of other races",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "All lives matter does not bring attention to the problem",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "PA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n9",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n8"
+    }
+  ]
+}

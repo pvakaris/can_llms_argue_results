@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Hillary is killing it",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "most of what she said has been fluff and targeted rhetoric",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "she's staying above the noise, which is all she has to do with a 30% lead in the polls",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "People just want to be a part of history in getting the first woman elected president",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Sanders has just been full of platitudes with no specifics",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Hillary actually has specifics, names names, etc",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n8"
+    }
+  ]
+}

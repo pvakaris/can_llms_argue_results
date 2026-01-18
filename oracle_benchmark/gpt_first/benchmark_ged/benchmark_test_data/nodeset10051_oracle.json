@@ -1,0 +1,254 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "How do you respond to that Bernie?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "How do you respond to that Bernie?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Respond to what?? Webb just went on a random tangent, what the fuck is he supposed to say to that?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Respond to what?? Webb just went on a random tangent, what the fuck is he supposed to say to that?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "That's a good point.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "That's a good point.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Yeah, but it made Bernie appear to be the old guy who can't keep up.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Yeah, but it made Bernie appear to be the old guy who can't keep up.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Even when Webb's answer to Putin ended up in the south china sea, it made Bernie look bad.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "Even when Webb's answer to Putin ended up in the south china sea, it made Bernie look bad.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n16",
+      "text": "Haha Bernie went back to addressing the point before Webb.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "text": "Haha Bernie went back to addressing the point before Webb.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n19",
+      "text": "I personally believe that U.S. Americans are unable to do so because, uh, some, uh, people out there in our nation don't have maps and, uh, I believe that our education like such as in South Africa and, uh, the Iraq, everywhere like such as, and, I believe that they should, our education over here in the U.S. should help the U.S., uh, or, uh, should help South Africa and should help the Iraq and the Asian countries, so we will be able to build up our future for our children.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n20",
+      "text": "I personally believe that U.S. Americans are unable to do so because, uh, some, uh, people out there in our nation don't have maps and, uh, I believe that our education like such as in South Africa and, uh, the Iraq, everywhere like such as, and, I believe that they should, our education over here in the U.S. should help the U.S., uh, or, uh, should help South Africa and should help the Iraq and the Asian countries, so we will be able to build up our future for our children.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n22",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n23",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n24",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n25",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n26",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n12",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n15",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n16",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n18",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n19",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n21",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n8",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n22",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n14",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n23",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n11",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n17",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n24",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n24",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n1",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n25",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n4",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n26",
+      "toID": "n7"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Did Trump take credit for making immigration an issue, and admit he will be an asshole if elected?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "yes",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Why do you think people like him he is an asshole and owns it",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "better the devil you know than the devil you don't",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "All the other candidates talk in polished political doublespeak - you don't know where they really stand - Hillary does it too...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "There are two candidates that are speaking their minds without all the bullshit (for better or worse) and they are Trump and Bernie",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "speak his mind",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Yuuuuup.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n9"
+    }
+  ]
+}

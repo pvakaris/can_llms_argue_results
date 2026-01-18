@@ -1,0 +1,108 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Reddit is not going to be happy Bernie wants to throw Snowden in the slammer.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "That's not what he said.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He didn't say that.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He said Snowden broke the law, but the civil liberty violations that were discovered because of it should be taken into consideration.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "If there's jail time it would be minimal.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "It makes logical sense though.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "You can't just make exceptions to laws because it was justified.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I don't think anyone denies he broke some laws, everyone just knows he wouldn't get fair treatment in court.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "They'll ignore it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "s1",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s2",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s3",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n4",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "s1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n7",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "s2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n1",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n2",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "s3",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "s3",
+      "toID": "n2"
+    }
+  ]
+}

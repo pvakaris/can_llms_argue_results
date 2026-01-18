@@ -1,0 +1,15 @@
+{
+  "sums": {
+    "input_tokens": 188856.0,
+    "output_tokens": 103338.0,
+    "total_tokens": 292194.0,
+    "elapsed_time": 57628.224878787994
+  },
+  "averages": {
+    "input_tokens": 1348.9714285714285,
+    "output_tokens": 738.1285714285714,
+    "total_tokens": 2087.1,
+    "elapsed_time": 411.6301777056285
+  },
+  "files_analysed": 140
+}

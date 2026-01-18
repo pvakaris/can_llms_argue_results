@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Use the deaths of people in 9/11 to help your campaign, classy. Fuck off Chris Christie.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I've hugged victims, dammit!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "ELECT ME!!!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "You can't even watch the most popular video on C-SPAN because you're a 9/11 Faither? That's pathetic.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "To be fair, he specifically said that hugging the families of 9/11 victims had nothing to do with politics, seems legit to me.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "He said when he hugged families after 9/11 it wasn't political.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n2"
+    }
+  ]
+}

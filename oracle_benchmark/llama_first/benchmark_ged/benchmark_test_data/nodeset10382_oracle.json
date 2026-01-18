@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Ben Carson just spent 200 words to say \"flat tax\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "No, he said \"bible tax\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "WAR ON CHRISTIANITY!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He takes so long to talk, and definitely looks like he doesn't really know what he's talking about.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n4"
+    }
+  ]
+}

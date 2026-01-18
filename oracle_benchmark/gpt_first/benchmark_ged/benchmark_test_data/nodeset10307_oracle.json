@@ -1,0 +1,241 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Megyn, you ignorant slut",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Megyn, you ignorant slut",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "\"You're a loser\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "\"You're a loser\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "\"I'd fuck my daughter over you!\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "\"I'd fuck my daughter over you!\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "\"For the record, I'm not a slut.\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n12",
+      "text": "\"For the record, I'm not a slut.\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "He really did interrupt her question about sexism.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "He really did interrupt her question about sexism.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "For a joke. He then let her continue",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n18",
+      "text": "For a joke. He then let her continue",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "Haha.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n20",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n21",
+      "text": "Haha.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n22",
+      "text": "Also screw Rosie O'Donnell. Cause apparently saying that raises you in the polls. I can't wait to see the numbers within the next weeks polls. I am already massively anxious to see. If Trump goes up, i'm having a celebratory party. My favorite part was the opening. Basically a fuck you to the republican party. If he runs third party it would be amazing",
+      "type": "L"
+    },
+    {
+      "nodeID": "n23",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n24",
+      "text": "Also screw Rosie O'Donnell. Cause apparently saying that raises you in the polls. I can't wait to see the numbers within the next weeks polls. I am already massively anxious to see. If Trump goes up, i'm having a celebratory party. My favorite part was the opening. Basically a fuck you to the republican party. If he runs third party it would be amazing",
+      "type": "I"
+    },
+    {
+      "nodeID": "n25",
+      "text": "Dee you gangly uncoordinated bitch",
+      "type": "L"
+    },
+    {
+      "nodeID": "n26",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n27",
+      "text": "Dee you gangly uncoordinated bitch",
+      "type": "I"
+    },
+    {
+      "nodeID": "n28",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n16",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n17",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n19",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n20",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n22",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n23",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n25",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n26",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n3",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n12",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n28",
+      "toID": "n3"
+    }
+  ]
+}

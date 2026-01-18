@@ -1,0 +1,129 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "It's quite scary to imagine that everyone on that stage but Bernie is a Billionaire.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "edit: This fact is incorrect. Trump is the only Billionaire.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "They aren't though",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "They aren't.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Fair, probably shouldn't have jumped to conclusions.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Typical American over here.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Millionaire.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "http://www.usatoday.com/story/news/politics/elections/2015/08/26/24-7-wall-st-net-worth-presidential-candidates/32409491/",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Only 1 billionaire running (trump)",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n10",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n10",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n8",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n11",
+      "toID": "n9"
+    }
+  ]
+}

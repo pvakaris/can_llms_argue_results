@@ -1,0 +1,202 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Holy shit. Anderson Cooper giving a little knowledge drop by telling the viewers what Glass Steagall is so it's more than just a talking point, and something people actually know what the candidates are talking about.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Anderson is really doing a great job as moderator of this debate. He's really providing a good platform for this debate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Even Elizabeth Warren admits now that glass steagal would not have been enough to stop the 08 collapse.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Elizabeth Warren is not a candidate",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Anderson is killing it as moderator.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "My only issue is he gets caught up with Webb over time but won't cut off Clinton.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Cutting mics should totally be a thing in debates",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Bring back the talking stick.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "I mean, would you want the future president to remember you as the guy who cut your mic off while you were talking?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "AS an 18 yr/o viewer, I have to thank him.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Things are not going to change if my generation decides to sit on their hands and think voting isnt important.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "He isn't letting them get away with not answering the question either. Great moderator.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Props to my US History Teacher for actually making me remember that and how it was repealed by Clinton.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "Also dropped the population of Denmark off the top of his head. Not bad at all",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "PA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n15",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n15",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n16",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n17",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n17",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n17",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n18",
+      "toID": "n9"
+    }
+  ]
+}

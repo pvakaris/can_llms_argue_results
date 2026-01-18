@@ -1,0 +1,79 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Hilary's \"fuck the republicans\" stance",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "We want to keep hearing about how much they suck",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "arguing \"the other side is bad\" is actually helpful for our political system",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "they're all more cohesive and reasonable than the other side",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "this debate being mostly about policy",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "the absolutely brilliant move to disregard the email scandal by Sanders",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n4"
+    }
+  ]
+}

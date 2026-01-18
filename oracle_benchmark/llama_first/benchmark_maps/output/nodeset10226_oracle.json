@@ -1,0 +1,178 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "As President, I promise I will give people a fair fucking amount of time to speak",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I like what I'm hearing from him but stop complaining about the time.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I have liked most of what he's said. That has just kept annoying me.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I did think the time wasn't divided all that equally, but bitching about it definitely didn't help him.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "It wasn't, but I feel like it never is.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Honestly, I think we should hear more from the candidates that are polling higher.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "That kinda goes against the democratic process, though. Everyone should have the same amount of time to fairly expouse their views, regardless of how popular they are...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Everyone should be allowed to express themselves in public places freely, but a cable news network isn't a public place.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Clinton is extremely likely to win the Democratic nomination. Sanders has a shot at beating her. O'Malley, Webb, and Chafee are all sideshow candidates in the primary just like the nominees from the Green, Libertarian, and Communist parties will be in the general election.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "I get what you're saying, but at the very least for the first debate I'd like to see everyone get a fair shot at expressing themselves.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "The first debate was already limited to five people. According to the FEC, 171 people have officially declared their candidacy for the Democratic Party nomination with the FEC.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Wow, you went way past my point, dude. It's fine to pick the top handful of people who actually have a serious campaign, funding, support, even register on a poll, etc...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "text": "I kind of feel the opposite. I already know what Bernie and Hillary think about most of the issues because they've been getting all of the news coverage up to this point, to such an extreme that I can barely tell the other three guys apart on sight.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "171 people have filed paperwork with the FEC to run for the Democratic nomination. Should we hear equally from all 171 of those candidates during the first Democratic debate, or should we focus on the ones that have an actual shot at winning the nomination?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Given that the Republicans had the top eleven or so in their debate, I don't think it's unreasonable to suggest that we listen to the top five Democrats.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "PA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n17",
+      "toID": "n18"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Donald opposed the war",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Yep",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "yes he was",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Apparently, yeah. I did a brief google and found a forum post quoting him from 2004 that seemed that way",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Wars are bad for hospitality",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n5"
+    }
+  ]
+}

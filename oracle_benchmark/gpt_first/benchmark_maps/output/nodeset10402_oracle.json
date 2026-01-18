@@ -1,0 +1,106 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I believe I heard one of the candidate talking about how we are weak militarily and we need to spend a lot more money on it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "You know despite the fact we have the largest and most technologically advanced Navy in the world (more Aircraft Carriers than the rest of the world combined, all of them about 2x as big as the rest of the worlds').",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I also believe that I read somewhere that if you were to rank the Top 10 Air Forces in the world it goes a little something like: U.S. Air Force U.S. Navy Russia China U.S. Army (may not be totally right in terms of order, but it is true that the U.S. has 3 of the top 10 air forces in the world)",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I'm pretty sure I heard Christie claim that 70% of spending is on entitlements.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "40% of spending is the military alone.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Math doesn't check out.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Furthermore, Social Security is a self-sustaining, non-discretionary program.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "The discretionary budget is the relevant portion, and 60% of it is the military!",
+      "type": "I"
+    },
+    {
+      "nodeID": "s1",
+      "text": "",
+      "type": "CA"
+    },
+    {
+      "nodeID": "s2",
+      "text": "",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s3",
+      "text": "",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "s1",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "s2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n6",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "s3",
+      "toID": "n4"
+    }
+  ]
+}

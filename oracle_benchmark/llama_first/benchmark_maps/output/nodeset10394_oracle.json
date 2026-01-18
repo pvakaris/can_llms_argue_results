@@ -1,0 +1,107 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "How are you going to accomplish all these lofty, ridiculous goals?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "you can print money, noob",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "The power of positive thinking!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Clap, children, clap if you believe in the Laffer curve!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Create a zombie Reagan?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Cut taxes.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "n6"
+    }
+  ]
+}

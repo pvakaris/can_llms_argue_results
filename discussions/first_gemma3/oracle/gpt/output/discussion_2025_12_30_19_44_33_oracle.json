@@ -1,0 +1,1161 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "participant1: I strongly disagree with the notion of pineapples on pizza; it's a fundamentally incompatible combination of sweet and savory flavors.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "it's a fundamentally incompatible combination of sweet and savory flavors.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "The acidity of the pineapple disrupts the balance of the cheese and tomato sauce.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "The acidity of the pineapple disrupts the balance of the cheese and tomato sauce.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Furthermore, the texture contrast creates an unpleasant mouthfeel.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "the texture contrast creates an unpleasant mouthfeel.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It’s a matter of culinary tradition and basic flavor principles.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "It’s a matter of culinary tradition and basic flavor principles.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "participant2: I disagree with the forceful assertion that it’s a matter of culinary tradition.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "it’s a matter of culinary tradition.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "While many traditional dishes have established flavor profiles, culinary innovation often arises from unexpected pairings.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "While many traditional dishes have established flavor profiles, culinary innovation often arises from unexpected pairings.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "The sweetness of pineapple can actually complement the saltiness of ham or bacon, creating a complex and enjoyable taste.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "The sweetness of pineapple can actually complement the saltiness of ham or bacon, creating a complex and enjoyable taste.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Ultimately, taste is subjective, and personal preference should dictate whether someone enjoys pineapple on pizza.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "text": "Ultimately, taste is subjective, and personal preference should dictate whether someone enjoys pineapple on pizza.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "participant3: I tend to agree with Participant 2’s point about subjective taste.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n18",
+      "text": "Participant 2’s point about subjective taste.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "While I initially share the concern about the clash of flavors, I believe a carefully executed pizza with pineapple can be quite delightful.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n20",
+      "text": "a carefully executed pizza with pineapple can be quite delightful.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "text": "The key seems to be moderation and balancing the sweetness with complementary ingredients like jalapenos or a smoky cheese.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n22",
+      "text": "The key seems to be moderation and balancing the sweetness with complementary ingredients like jalapenos or a smoky cheese.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n23",
+      "text": "It's certainly a more interesting and nuanced debate than simply dismissing it as a culinary crime.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n24",
+      "text": "It's certainly a more interesting and nuanced debate than simply dismissing it as a culinary crime.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n25",
+      "text": "participant1: I agree with Participant 3’s assessment that nuance is important in this discussion.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n26",
+      "text": "Participant 3’s assessment that nuance is important in this discussion.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n27",
+      "text": "The addition of jalapenos or a smoky cheese provides a valuable counterpoint to the pineapple’s sweetness.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n28",
+      "text": "The addition of jalapenos or a smoky cheese provides a valuable counterpoint to the pineapple’s sweetness.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n29",
+      "text": "However, achieving a truly balanced flavor profile remains the core challenge.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n30",
+      "text": "achieving a truly balanced flavor profile remains the core challenge.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n31",
+      "text": "It’s clear that successful implementation hinges on careful ingredient selection and proportions.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n32",
+      "text": "successful implementation hinges on careful ingredient selection and proportions.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n33",
+      "text": "participant2: I disagree with the assertion that it’s simply about balancing flavors.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n34",
+      "text": "it’s simply about balancing flavors.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n35",
+      "text": "The fundamental issue is that pineapple’s inherent sweetness simply doesn’t work well with the established flavors of a traditional pizza.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n36",
+      "text": "The fundamental issue is that pineapple’s inherent sweetness simply doesn’t work well with the established flavors of a traditional pizza.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n37",
+      "text": "While careful ingredient selection is undoubtedly important, the core problem remains the clash of flavors.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n38",
+      "text": "the core problem remains the clash of flavors.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n39",
+      "text": "A truly satisfying pizza requires a fundamental shift in how one approaches this combination.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n40",
+      "text": "A truly satisfying pizza requires a fundamental shift in how one approaches this combination.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n41",
+      "text": "participant3: I find myself in agreement with Participant 2’s observation that the core problem lies in the fundamental clash of flavors.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n42",
+      "text": "the core problem lies in the fundamental clash of flavors.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n43",
+      "text": "Participant 1’s suggestion of additions like jalapenos or smoky cheese attempts to mask the issue rather than solve it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n44",
+      "text": "Participant 1’s suggestion of additions like jalapenos or smoky cheese attempts to mask the issue rather than solve it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n45",
+      "text": "It seems that a successful pizza hinges on accepting, rather than combating, the inherent dissonance of pineapple’s sweetness.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n46",
+      "text": "a successful pizza hinges on accepting, rather than combating, the inherent dissonance of pineapple’s sweetness.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n47",
+      "text": "Perhaps the debate isn't about achieving balance, but recognizing a distinct and, for some, appealing flavor combination.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n48",
+      "text": "the debate isn't about achieving balance, but recognizing a distinct and, for some, appealing flavor combination.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n49",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n50",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n51",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n52",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n53",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n54",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n55",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n56",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n57",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n58",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n59",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n60",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n61",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n62",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n63",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n64",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n65",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n66",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n67",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n68",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n69",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n70",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n71",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n72",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n73",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n74",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n75",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n76",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n77",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n78",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n79",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n80",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n81",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n82",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n83",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n84",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n85",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n86",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n87",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n88",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n89",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n90",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n91",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n92",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n93",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n94",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n95",
+      "text": "Default Illocuting",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n96",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n97",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n98",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n99",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n100",
+      "text": "Default Conflict",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n101",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n102",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n103",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n104",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n105",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n106",
+      "text": "Default Conflict",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n107",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n108",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n109",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n110",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n111",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n112",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n113",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n114",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n115",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n116",
+      "text": "Default Conflict",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n117",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n118",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n119",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n120",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n121",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n122",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n123",
+      "text": "Default Inference",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n124",
+      "text": "Default Conflict",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n49"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n49",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n50"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n50",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n51"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n51",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n52"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n52",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n53"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n53",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n54"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n54",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n55"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n55",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n56"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n56",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n17",
+      "toID": "n57"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n57",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n19",
+      "toID": "n58"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n58",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n21",
+      "toID": "n59"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n59",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n23",
+      "toID": "n60"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n60",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n25",
+      "toID": "n61"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n61",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e27",
+      "fromID": "n27",
+      "toID": "n62"
+    },
+    {
+      "edgeID": "e28",
+      "fromID": "n62",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e29",
+      "fromID": "n29",
+      "toID": "n63"
+    },
+    {
+      "edgeID": "e30",
+      "fromID": "n63",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e31",
+      "fromID": "n31",
+      "toID": "n64"
+    },
+    {
+      "edgeID": "e32",
+      "fromID": "n64",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e33",
+      "fromID": "n33",
+      "toID": "n65"
+    },
+    {
+      "edgeID": "e34",
+      "fromID": "n65",
+      "toID": "n34"
+    },
+    {
+      "edgeID": "e35",
+      "fromID": "n35",
+      "toID": "n66"
+    },
+    {
+      "edgeID": "e36",
+      "fromID": "n66",
+      "toID": "n36"
+    },
+    {
+      "edgeID": "e37",
+      "fromID": "n37",
+      "toID": "n67"
+    },
+    {
+      "edgeID": "e38",
+      "fromID": "n67",
+      "toID": "n38"
+    },
+    {
+      "edgeID": "e39",
+      "fromID": "n39",
+      "toID": "n68"
+    },
+    {
+      "edgeID": "e40",
+      "fromID": "n68",
+      "toID": "n40"
+    },
+    {
+      "edgeID": "e41",
+      "fromID": "n41",
+      "toID": "n69"
+    },
+    {
+      "edgeID": "e42",
+      "fromID": "n69",
+      "toID": "n42"
+    },
+    {
+      "edgeID": "e43",
+      "fromID": "n43",
+      "toID": "n70"
+    },
+    {
+      "edgeID": "e44",
+      "fromID": "n70",
+      "toID": "n44"
+    },
+    {
+      "edgeID": "e45",
+      "fromID": "n45",
+      "toID": "n71"
+    },
+    {
+      "edgeID": "e46",
+      "fromID": "n71",
+      "toID": "n46"
+    },
+    {
+      "edgeID": "e47",
+      "fromID": "n47",
+      "toID": "n72"
+    },
+    {
+      "edgeID": "e48",
+      "fromID": "n72",
+      "toID": "n48"
+    },
+    {
+      "edgeID": "e49",
+      "fromID": "n4",
+      "toID": "n96"
+    },
+    {
+      "edgeID": "e50",
+      "fromID": "n6",
+      "toID": "n96"
+    },
+    {
+      "edgeID": "e51",
+      "fromID": "n96",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e52",
+      "fromID": "n12",
+      "toID": "n97"
+    },
+    {
+      "edgeID": "e53",
+      "fromID": "n97",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e54",
+      "fromID": "n14",
+      "toID": "n98"
+    },
+    {
+      "edgeID": "e55",
+      "fromID": "n98",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e56",
+      "fromID": "n16",
+      "toID": "n99"
+    },
+    {
+      "edgeID": "e57",
+      "fromID": "n99",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e58",
+      "fromID": "n8",
+      "toID": "n100"
+    },
+    {
+      "edgeID": "e59",
+      "fromID": "n100",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e60",
+      "fromID": "n18",
+      "toID": "n101"
+    },
+    {
+      "edgeID": "e61",
+      "fromID": "n101",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e62",
+      "fromID": "n22",
+      "toID": "n102"
+    },
+    {
+      "edgeID": "e63",
+      "fromID": "n102",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e64",
+      "fromID": "n28",
+      "toID": "n103"
+    },
+    {
+      "edgeID": "e65",
+      "fromID": "n103",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e66",
+      "fromID": "n30",
+      "toID": "n104"
+    },
+    {
+      "edgeID": "e67",
+      "fromID": "n104",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e68",
+      "fromID": "n32",
+      "toID": "n105"
+    },
+    {
+      "edgeID": "e69",
+      "fromID": "n105",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e70",
+      "fromID": "n34",
+      "toID": "n106"
+    },
+    {
+      "edgeID": "e71",
+      "fromID": "n106",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e72",
+      "fromID": "n36",
+      "toID": "n107"
+    },
+    {
+      "edgeID": "e73",
+      "fromID": "n107",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e74",
+      "fromID": "n38",
+      "toID": "n108"
+    },
+    {
+      "edgeID": "e75",
+      "fromID": "n108",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e76",
+      "fromID": "n40",
+      "toID": "n109"
+    },
+    {
+      "edgeID": "e77",
+      "fromID": "n109",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e78",
+      "fromID": "n42",
+      "toID": "n110"
+    },
+    {
+      "edgeID": "e79",
+      "fromID": "n110",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e80",
+      "fromID": "n44",
+      "toID": "n111"
+    },
+    {
+      "edgeID": "e81",
+      "fromID": "n111",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e82",
+      "fromID": "n46",
+      "toID": "n112"
+    },
+    {
+      "edgeID": "e83",
+      "fromID": "n112",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e84",
+      "fromID": "n48",
+      "toID": "n113"
+    },
+    {
+      "edgeID": "e85",
+      "fromID": "n113",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e86",
+      "fromID": "n20",
+      "toID": "n114"
+    },
+    {
+      "edgeID": "e87",
+      "fromID": "n114",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e88",
+      "fromID": "n24",
+      "toID": "n115"
+    },
+    {
+      "edgeID": "e89",
+      "fromID": "n115",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e90",
+      "fromID": "n2",
+      "toID": "n116"
+    },
+    {
+      "edgeID": "e91",
+      "fromID": "n116",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e92",
+      "fromID": "n26",
+      "toID": "n117"
+    },
+    {
+      "edgeID": "e93",
+      "fromID": "n117",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e94",
+      "fromID": "n8",
+      "toID": "n118"
+    },
+    {
+      "edgeID": "e95",
+      "fromID": "n118",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e96",
+      "fromID": "n10",
+      "toID": "n119"
+    },
+    {
+      "edgeID": "e97",
+      "fromID": "n119",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e98",
+      "fromID": "n14",
+      "toID": "n120"
+    },
+    {
+      "edgeID": "e99",
+      "fromID": "n120",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e100",
+      "fromID": "n16",
+      "toID": "n121"
+    },
+    {
+      "edgeID": "e101",
+      "fromID": "n121",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e102",
+      "fromID": "n18",
+      "toID": "n122"
+    },
+    {
+      "edgeID": "e103",
+      "fromID": "n122",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e104",
+      "fromID": "n30",
+      "toID": "n123"
+    },
+    {
+      "edgeID": "e105",
+      "fromID": "n123",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e106",
+      "fromID": "n2",
+      "toID": "n124"
+    },
+    {
+      "edgeID": "e107",
+      "fromID": "n124",
+      "toID": "n20"
+    }
+  ]
+}

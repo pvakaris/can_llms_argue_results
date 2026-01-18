@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Gettem Rand",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "The only one I don't absolutely hate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I'm not voting for him, but still.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Rand vs. Bernie is my pipe-dream.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I don't see it happening, but that's my ideal.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "It won't happen",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "if it the 15% flat tax would do Rand in for the loss.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "That's fine.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "It would still be the best scenario for the country.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n10",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n11",
+      "toID": "n6"
+    }
+  ]
+}

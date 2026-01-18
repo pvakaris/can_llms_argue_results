@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "spoiler alert: they're all liars.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Pretty much all candidates",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Except Bernie.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "My bumper stickers arrived last week.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "You can't be serious",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "all politicians",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n7",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n8",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n10",
+      "toID": "n4"
+    }
+  ]
+}

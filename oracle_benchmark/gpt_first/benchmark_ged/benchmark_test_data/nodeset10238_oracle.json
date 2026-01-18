@@ -1,0 +1,201 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Chafee just fucked himself.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Webb is right though.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "O'Malley and Clinton just keep talking, but Cooper keeps saying \"you agreed to the rules\" to him.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "To some extent it's up to him to muscle his way in like the others.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "It's a weird part of the game.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Doesn't make him wrong, but crying \"foul\" in a debate is bad form and shows weakness.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It just rubbed me wrong.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Before I got more exposure to Sanders, I was a Webb supporter, because I think his record would preclude the Republicans in Congress from their usual shit, and therefore would be able to work more bi-partisan.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "The Republicans would obstruct Clinton's policies even more than Obama, if you thought that was possible.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "They've always hated her, and have been talking shit for years to prepare for this election cycle.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Definitely agree there.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Whether she is qualified or not, I don't believe she can win the general election because the Republican party has so thoroughly prepped for it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "I think she could win, it just depends on voter turnout.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "She's not very energizing.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Due to demographics, high turnout means Democratic victories in state-wide and federal elections.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "IIRC, even in the Bush era, more voters were registered as Democrats or indicated left leaning than as Republican or conservative.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "The gap is growing due to each younger generation becoming statistically more progressive.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "text": "Liberals just tend to have lower turnout.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "She could win, I just don't think she would accomplish anything due to obstruction.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n21",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n22",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n23",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n24",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n10",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n20",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n10",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n21",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n14",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n15",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n16",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n17",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n18",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n22",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n9",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n23",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n12",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n13",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n24",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n24",
+      "toID": "n13"
+    }
+  ]
+}

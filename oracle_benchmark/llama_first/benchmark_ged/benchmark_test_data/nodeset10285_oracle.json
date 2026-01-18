@@ -1,0 +1,99 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I'm still confused from earlier...how does anderson cooper know the exact population of Denmark off the top of his head?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Education is weird like that.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He was most likely expecting Sanders to specifically bring up Denmark when asked about universal healthcare and wanted to ZIP ZING POW him right back with some numbers.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Bernie talks about Denmark often. It's probably a sparknote that he had just because CNN figured it'd show up.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I would imagine he has some way, likely an earpiece, to talk to some people specially for situations like that.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Earpiece: he's got a room full of people telling him what to say.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Hes superhuman",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "He probably knew Sanders would cite Denmark as an example of democratic socialism and was prepared with the figure.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "PA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n2",
+      "toID": "n10"
+    }
+  ]
+}

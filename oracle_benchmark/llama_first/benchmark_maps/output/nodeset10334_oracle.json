@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I didn't realize 9/11 happened in New Jersey.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Christie is bigger than Jersey",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Would it really have been any better had it been New York instead?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I find his 9/11 pandering a sad way of avoiding about talking about anything with substance.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "New Jersey was certainly effected by 9/11, but the fact that you saw it first hand is irrelevant to what we are talking about here.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "My sister lives in New Jersey and she could see it from her porch.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n8"
+    }
+  ]
+}

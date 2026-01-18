@@ -1,0 +1,167 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Do you think that Fox News executives and the RNC told the moderators to hammer Trump?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Yes.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "absolutely.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "They do seem to be out to get him.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Yes",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Straight down from Ailes. 100%",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It has to be an edict from the higher-ups at Fox News and the RNC.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "So if Trump survives tonight, then he'll really have a teflon-skin.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "100% yes",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "For sure.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "They're aiming to pick the winners and losers. Trump is not a winner to them.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "and talk about how great Carly Fiorina is. Three fox analysts have said awesome she was in the first debate",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Fox News executives and the RNC told the moderators to hammer Trump",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n17",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n2",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n14",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n11",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n12",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n15",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n13",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n8"
+    }
+  ]
+}

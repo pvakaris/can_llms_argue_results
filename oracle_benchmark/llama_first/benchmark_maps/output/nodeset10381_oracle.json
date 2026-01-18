@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Flat tax rate I think for everyone",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "he said he wants a flat tax",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "flat tax at ten percent because god said so",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He said he will make a flat tax rate",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Carson is not showing well tonight at all",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "I didn't know who this guy was but he looks like he doesn't know what he's talking about at all",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n8",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n9"
+    }
+  ]
+}

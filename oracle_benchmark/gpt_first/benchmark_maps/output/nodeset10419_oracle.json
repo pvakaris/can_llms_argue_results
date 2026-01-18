@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Do these guys realize the United States was not the only country negotiating with Iran but instead most of the world's major powers.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "and thats exactly why walkers response was BS. tear up the deal day one, add more sanctions, and just convince our allies to do the same thing. like we can play some jedi mind tricks on our allies to get them to do our bidding.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "That's my thought. The US doesn't have carte blanche on this deal, this is a UN deal.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Of course not they just like to blame Obama for everything.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Nope.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n2"
+    }
+  ]
+}

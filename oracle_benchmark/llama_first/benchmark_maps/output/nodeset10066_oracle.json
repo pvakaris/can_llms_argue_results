@@ -1,0 +1,98 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Bernie sanders knows when to shut up, Hilary won't",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Fuck cnn, they refuse to stop her",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "It feels like they're artificially making her look more like a leader",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "They are trying to play her up because she's female",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Fuck it I'm female, I want Bernie",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "They're playing her up because she's bought and paid for",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Truuue",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n6",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n7"
+    }
+  ]
+}

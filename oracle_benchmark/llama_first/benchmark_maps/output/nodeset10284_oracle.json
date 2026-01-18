@@ -1,0 +1,173 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Cost of solar is less expensive than coal.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "If we invested 10 percent of our GDP into that we will be entirely solar by 2025.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "2050 is going to happen anyway.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Sooner the better",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Invested 10 percent? Are you nuts?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I know that's a lot but free energy was my point.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "They are discussing 5 percent based on the 10 percent that solar panels currently do.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Solar city is stating they can get 20 percent.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "That is a super safe answer was my point.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "You realize how much 20 percent of GDP is exactly?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Government only consumes around 17 percent currently for all things including debt service.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Wow lol yes I do.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "I said 10 percent and that was based on current energy use and current solar technology.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "I just wanted to point it that it's less expensive to make solar plants than coal ones.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "I just used those numbers because it's easy math.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "That's why said 10 percent",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n19",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n17",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n18",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n16"
+    }
+  ]
+}

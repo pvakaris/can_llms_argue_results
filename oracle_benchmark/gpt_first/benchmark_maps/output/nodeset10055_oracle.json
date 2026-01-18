@@ -1,0 +1,209 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Take the people who are Bernie supporters,\n some jump to Webb because he's killing it,",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Hillary supporters stay,",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n4",
+      "text": "she ends up ahead because of split votes on Bernie and Webb...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Sanders has some good points but his delivery is not solid.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Clinton has pretty good delivery.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I think there is a three way tie.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Webb is as far right as you can go as a democrat",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Bernie is as far left as the party allows.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "You are wrong.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Jim Webb isn't killing it, at least not in any way that would impress Bernie supporters.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "text": "You're wrong.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n19",
+      "text": "Well, it depends on how many, Bernie might drop and endorse Webb or vice versa",
+      "type": "I"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n4",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n14",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n14",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n15",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n16",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n4",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n17",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n18",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n18",
+      "toID": "n17"
+    }
+  ]
+}

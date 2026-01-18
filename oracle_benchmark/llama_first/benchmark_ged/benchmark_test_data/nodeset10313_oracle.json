@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Trump just lost the Latino vote",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "no one up there is going to get the Latino vote",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "This is true",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He had a Latino vote?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n1",
+      "toID": "n4"
+    }
+  ]
+}

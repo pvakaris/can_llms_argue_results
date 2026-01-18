@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Rubio has been on point tonight",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "i haven't heard him actually answer a single question.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Every time he gets a chance to speak instead of addressing what is asked he either blatantly ignores it or goes off with irrelevant points that his campaign runs on while barely touching what was asked",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n5",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "He's been almost reasonable",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "text": "No he's doing really well.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Even as a democrat I am finding myself nodding along with him ironically.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "text": "(Edited): I think he is.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "text": "He's education point was cringe worthy",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n4",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n9",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n11",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n13",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n15",
+      "toID": "n1"
+    }
+  ]
+}

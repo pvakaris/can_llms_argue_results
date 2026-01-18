@@ -1,0 +1,154 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Bernie spaced the fuck out there.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Gettin old",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Yeah, he wasn't paying any attention to Webb (who can blame him) and it sure came back to bite him. That was a rough moment.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Anderson probably noticed he wasn't paying any attention and tried to call him on it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I think Anderson was trying to get the discussion back on topic and Sanders had to remember what that was.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Haha it was pretty clear he had no idea where the debate was when his name was called",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It has always been clear that he doesn't rehearse canned answers, he doesn't have a scripted response to certain questions.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "He's just saying what he actually thinks, thinking on his feet. That doesn't look as polished, but it's genuine.",
+      "type": "I"
+    },
+    {
+      "nodeID": "s1",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s2",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s3",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s4",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s5",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s6",
+      "type": "CA"
+    },
+    {
+      "nodeID": "s7",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "s1",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "s2",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "s3",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "s4",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n6",
+      "toID": "s5"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "s5",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n1",
+      "toID": "s6"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n8",
+      "toID": "s6"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "s6",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "s6",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n7",
+      "toID": "s7"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "s7",
+      "toID": "n8"
+    }
+  ]
+}

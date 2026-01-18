@@ -1,0 +1,180 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "How high would a sales tax have to be to eliminate the income tax?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "That's a regressive tax",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Just legalize weed.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "It's helped offset out lack of income tax here in Washington state.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Google \"Washington state budget\" then \"Washington marijuana revenues\".",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Sorry to burst your bubble.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "I didn't say they cancelled out.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "That'd be pretty foolish, just that it helps offset our regressive tax.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Oh, no doubt about it!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Just wondering how much extra we're talking for the lowest 20% of earners would be paying on food and school supplies.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "20%?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "30%?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Are welfare benefits going to go up 40%+ to compensate?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "($100 - $30) * 1.42 = $100",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n19",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n20",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n4",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n15",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n16",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n16",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n17",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n2",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n1",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n18",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n18",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n9",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n19",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n6",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n20",
+      "toID": "n5"
+    }
+  ]
+}

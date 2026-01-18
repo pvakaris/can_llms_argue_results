@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Rand vs. Bernie is my pipe-dream. I don't see it happening, but that's my ideal.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "The only one I don't absolutely hate. I'm not voting for him, but still.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Agreed. It won't happen, but if it the 15% flat tax would do Rand in for the loss.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "That's fine. It would still be the best scenario for the country.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n4"
+    }
+  ]
+}

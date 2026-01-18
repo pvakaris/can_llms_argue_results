@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Fox News executives and the RNC told the moderators to hammer Trump",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Yes",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "They do seem to be out to get him",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Straight down from Ailes",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "It has to be an edict from the higher-ups at Fox News and the RNC",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "100%",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "They're aiming to pick the winners and losers",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Trump is not a winner to them",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "and talk about how great Carly Fiorina is",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n10",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n11",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n12",
+      "toID": "n1"
+    }
+  ]
+}

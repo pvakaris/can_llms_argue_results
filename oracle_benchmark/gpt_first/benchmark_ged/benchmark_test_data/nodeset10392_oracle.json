@@ -1,0 +1,35 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "How to destroy a state, Scott Walker edition*.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Edition*",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I edited it. Is it showing up? (On mobile so it's showing the edit to me)",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Edition?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Listening and typing is hard to do at the same time..",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Agred",
+      "type": "I"
+    }
+  ],
+  "edges": []
+}

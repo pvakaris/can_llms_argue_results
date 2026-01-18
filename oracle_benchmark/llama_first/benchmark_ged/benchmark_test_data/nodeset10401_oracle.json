@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "scaling back on social security/medicare",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "capping liquid assets/income",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Huckabee always drops these good ideas in the debates and then they ask him about creationism",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "They wann' cut mah dag gone benefits!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n4"
+    }
+  ]
+}

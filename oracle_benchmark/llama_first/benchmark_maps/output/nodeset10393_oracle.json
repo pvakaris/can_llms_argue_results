@@ -1,0 +1,98 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Walker has it but Cruz and Christie give him a run for his money",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "It's definitely Walker",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Cruz and its not even close",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Walker",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I was going to say Walker but then I remembered Cruz and I vomited in my mouth... So probably him",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Walker",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "I shit things that would be better suited to run this country",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n9",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n1"
+    }
+  ]
+}

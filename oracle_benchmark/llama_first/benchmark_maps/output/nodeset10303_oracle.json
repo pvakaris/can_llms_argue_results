@@ -1,0 +1,273 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "They call me Jeb. Because I earned it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "He's saying he's not riding on his families success.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He chose a strange way of wording it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Sounds like you don't understand how rhetoric works...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Which is hilarious because the b in jeb stands for bush",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "And Je means'me' or 'I' in french.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "and 'bush' stands for failed presidency in america",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "he's 'not' a Bush",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Hes trying to say he earned familiarity with his'stituents.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "More like pleb",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "First name basis you clown lol.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "well, initials-basis",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Exactly... Um,, that's your name!?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "Must be some weird nickname, like Gob Bluth in Arrested development",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Gob stands for George-Oscar Bluth, no?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "Makes sense, since Jeb is actually his initials John Ellis Bush",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "Pretty sure that's where the inspiration for Gob's name came from",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "text": "That's exactly what it is. GOB stands for George Oscar Bluth and Jeb is for John Ellis Bush.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "I think he's referring to the fact that no one is giving him credit just for being a bush. They don't call him governor bush, implying he's just another spoiled bush politician, they call him Jeb because he's his own man.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "text": "Not Jeb Bush.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "text": "JUST JEB ROUND THESE PARTS!",
+      "type": "I"
+    },
+    {
+      "nodeID": "n22",
+      "text": "The question was about what separates him from his brother. What he was trying to articulate (not so eloquently) is that in Florida, he's earned the right to not be lumped in the same category as his brother.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n23",
+      "text": "He flubbed the delivery of 'They call me Veto Corleone. Because I earned it.'",
+      "type": "I"
+    },
+    {
+      "nodeID": "n24",
+      "text": "Lol, was confused at first, too. Pretty sure he was saying he earned recognition in FL as Jeb, not as Bush.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n25",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n26",
+      "type": "PA"
+    },
+    {
+      "nodeID": "n27",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n17",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n18",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n19",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n20",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n21",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n22",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n23",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n24",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n25",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n26",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e27",
+      "fromID": "n27",
+      "toID": "n25"
+    }
+  ]
+}

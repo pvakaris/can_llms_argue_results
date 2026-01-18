@@ -1,0 +1,321 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Isn't what Trump just said what's wrong with our gov't. The rich donate and get in teh pockets of the politicians. Special treatment for special donations. sounds great for the other 98% of people that can't donate hundreds of thousands.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "The rich donate and get in teh pockets of the politicians.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Special treatment for special donations.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "sounds great for the other 98% of people that can't donate hundreds of thousands.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "He's telling the truth. Trump donates to Republicans and Democrats to hedge his bets. Then when he needs something, he can go to them.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "He's telling the truth.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Trump donates to Republicans and Democrats to hedge his bets.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Then when he needs something, he can go to them.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "I know but isn't that just an admission of the worst part of politics? I mean, I don't have any money but big oil sure does. If they wanna destroy all of the habitat of the donkey monkey wombat just to drill for oil, all they have to do is pay for it? This sounds really close to bribery.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "I know but isn't that just an admission of the worst part of politics?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "I mean, I don't have any money but big oil sure does.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "If they wanna destroy all of the habitat of the donkey monkey wombat just to drill for oil, all they have to do is pay for it?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "This sounds really close to bribery.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "That's how it has worked for a long time. I doubt we even know any other way.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "text": "That's how it has worked for a long time.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "I doubt we even know any other way.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "IT's true, I agree. But it seems like nobody is even trying to hide the fact that capitalism has ahem...trumped democracy as the rule of law in this government. Then again, the news is run by special interests and the majority of the populace enjoys being spoon fed their opinions by puffed up suits.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n18",
+      "text": "IT's true, I agree.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "But it seems like nobody is even trying to hide the fact that capitalism has ahem...trumped democracy as the rule of law in this government.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "text": "Then again, the news is run by special interests",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "text": "the majority of the populace enjoys being spoon fed their opinions by puffed up suits.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n22",
+      "text": "Doesn't that make him just as corrupt as the system?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n23",
+      "text": "Doesn't that make him just as corrupt as the system?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n24",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n25",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n26",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n27",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n28",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n29",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n30",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n31",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n32",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n33",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n24",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n24",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n24",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n25",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n25",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n25",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n7",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n8",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n26",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n9",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n27",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n27",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n27",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n27",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n13",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n28",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n14",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n29",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n29",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n15",
+      "toID": "n30"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n30",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n17",
+      "toID": "n31"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n31",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n31",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e27",
+      "fromID": "n31",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e28",
+      "fromID": "n31",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e29",
+      "fromID": "n22",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e30",
+      "fromID": "n32",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e31",
+      "fromID": "n2",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e32",
+      "fromID": "n33",
+      "toID": "n23"
+    }
+  ]
+}

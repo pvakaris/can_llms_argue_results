@@ -1,0 +1,99 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Rubio has been on point tonight",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "he hasn't actually answer a single question",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "he either blatantly ignores it or goes off with irrelevant points",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He's been almost reasonable",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "he feels the opposite of her and could look far more humble",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I'm disappointed, though, at the extent to which all these candidates have fallen into line with the Republican Base's chapter and verse",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "He hasn't hurt his cause but he hasn't really stood out to me",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "He's education point was cringe worthy",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n10"
+    }
+  ]
+}

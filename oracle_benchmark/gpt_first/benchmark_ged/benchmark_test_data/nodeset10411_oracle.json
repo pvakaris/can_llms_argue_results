@@ -1,0 +1,137 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "The RNC and Fox are trying to kill Trump",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "They're failing so hard",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I'm so glad he's getting the nomination",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "The nation is seeing the true Republican party",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "It's so ridiculously visible that Trump will be able to have a great time afterward pointing it out",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Trump thrives on conflict and chaos",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Giving him mediocre, softball questions would likely have been the better way to hurt his campaign",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "They're making it worse if anything",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Or better",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Whichever way that works for you...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Why would they do, though?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "What do they have against him?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "YESSSSS",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n5",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n14",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n7",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n15",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n16",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n1",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n2",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n17",
+      "toID": "n4"
+    }
+  ]
+}

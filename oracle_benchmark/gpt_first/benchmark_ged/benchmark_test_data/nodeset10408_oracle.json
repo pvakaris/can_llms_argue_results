@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Can tell me one redeeming thing about Trump? I don't mean to be rude to anyone who supports him, I just feel like I only hear and see negative things about him.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "If you have a country $18,000,000,000,000 in debt, you'd want the best businessman possible to run the country in that situation.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Is he the best businessman possible?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Probably not. He's the biggest name in business and an icon though.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "He's honest.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "He is saying exactly what he thinks.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "I guess that is true. Still, I want to know who agrees with him on what and why.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n6",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n8",
+      "toID": "n5"
+    }
+  ]
+}

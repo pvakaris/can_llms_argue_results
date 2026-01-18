@@ -1,0 +1,264 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I'm a white woman!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Panderingggg.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I hate the NRA",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Wall Street is to blame",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I support this party line opinion",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "My dad died",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It's kind of a dumb question.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I think it's a reasonable question.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "She just doubled down on it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "She is the definition of an establishment, insider candidate.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "The only way she could be more of an establishment candidate would be if she did a fusion dance with one of the Kennedies to form SUPER SAIYAN KENNELINTON.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "I'm not surprised.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "text": "You could say it was...Hilaryous.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "This was such a disgusting attempt to pander to women voters.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Does it matter to women in this country if they are represented in a government that continually tries to dictate what we can and can't do with our uteruses and tries to defund clinics providing birth control and reproductive health screenings to low-income women?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "text": "Vote for me, I am facing serious federal felony charges.. but look, I have a vagina...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "text": "What's the difference between a salesman and a saleswoman?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n18",
+      "text": "Otherwise good performance but this answer boiled down to 'I have a vagina'",
+      "type": "L"
+    },
+    {
+      "nodeID": "n19",
+      "text": "The answer was expected.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n20",
+      "text": "I am a women!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n21",
+      "text": "Obama trusted me.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n22",
+      "text": "Everyone changes their mind.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n23",
+      "text": "Republicans.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n24",
+      "text": "She immediately followed it up saying how she would stay the course of the Obama admin.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n25",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n26",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n17",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n18",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n19",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n20",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n21",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n22",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n23",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n24",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n25",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n26",
+      "toID": "n8"
+    }
+  ]
+}

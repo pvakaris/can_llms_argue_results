@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "As someone who menstruates, I would differ from President Obama in that I menstruate.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I menstruate",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I'm pretty sure she's at the time in her life where that no longer happens.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "You'd have to wipe that dust off that ass to check though",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Pretty sure she's past that stage in life.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n7"
+    }
+  ]
+}

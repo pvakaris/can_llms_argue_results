@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "yes charge them pimps",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Could just legalize prostitution and tax it, same with a lot of drugs",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "i agree. How much money has been made in colorado so far?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "pun intended",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I edited my comment, check it out",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "wow that is a lot higher than i expected. Imagine if it were nationwide.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Yeah, it would go down for Colorado and all the states that have already legalized it but nationwide it would create so many jobs and bring in a lot of momey",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n6",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n8",
+      "toID": "n7"
+    }
+  ]
+}

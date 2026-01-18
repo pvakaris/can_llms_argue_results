@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "This debate is very one sided.. (Bernie/Hillary and everyone else) no one else gets that much time to speak, it's a bit unfair.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "it's pre-decided and based on polling",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "That makes sense but I honestly haven't heard of the other three candidates before tonight, I would personally like to hear what the other candidates would like to say",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I'm a Bernie fan and I think it's one sided, and only in Hillary's favor.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "She's had impeccable speech skills that are going to impress viewers a lot more than Bernie's huge fuck ups and stumbling this whole debate.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "People who were off the wall with Bernie worrying he might be senile are only given fuel to the fire with his spacing out and \"ums\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It really is, he is not a good debater",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "but he's making a lot of good points when talking about the issues.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "I personally do not like Hillary's demeanor, not agreeing with a lot of her responses and very \"structured and cookie cutter-esque.\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "She's forming her responses to get the crowd going.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n11",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n12",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n13",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n14",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n6",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n15",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n7",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n16",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n9",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n17",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n10",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n18",
+      "toID": "n1"
+    }
+  ]
+}

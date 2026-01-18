@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "O'Malley is doing pretty damn good.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "O'Malley has no charisma, some of his answers might be decent but he puts me to sleep.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "O'Malley is doing well for debate standards.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "O'Malley would have been a very strong candidate if Freddy Gray never got arrested.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "O'Malley strikes me as your typical politician, I don't believe he will be able to bring anything different to the White House",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "O'Malley is the democratic version of John Kasich.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "He's the only one who looks composed and confident while also making good points",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Bernie seems to be rushing through things, like an overworked university professor.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Hillary seems practiced and false, mastering the art of saying lots of things without saying anything.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "O'Malley is strong, firm, and on-point.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "He might position himself for a Veep nom, but yeah he has no chance to catch Bernie/Hill unfortunately.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "In this field of Republicans and Democrats, I don't think a 'good but not game-changing president' would be the worst thing in the world.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n11"
+    }
+  ]
+}

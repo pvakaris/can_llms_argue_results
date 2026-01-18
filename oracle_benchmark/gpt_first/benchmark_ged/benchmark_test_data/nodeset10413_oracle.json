@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Bernie beats Hillary by being honest. Being himself.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I don't see how Bernie beats Hillary by not eating her.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "For sure, but that also means confronting her on the issues and not letting things go unchallenged with the guise of being \"civil.\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "In time. He's already trying to get more Democratic debates going. She's the one avoiding him.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I think Hillary will collapse naturally next to Bernie's honesty and insistence on focusing on actual solutions to actual problems. Not by playing partisan politics and smear campaign swipes.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n6",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n8",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n7",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n7",
+      "toID": "n2"
+    }
+  ]
+}

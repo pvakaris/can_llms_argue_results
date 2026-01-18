@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "RAND PAUL JUST EYEROLLED 9/11",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "BUT CHRISTIE IS USING IT FOR POLITICAL GAIN",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I DON'T KNOW WHO I HATE MORE",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He eyerollled Christie",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "That fat shit who uses the deaths on 9/11 for leverage on a debate",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Why not both?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "The GOP seems to be the snake eating it's own tail in this debate",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Legitimately eye rolled when it was mentioned",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "it's pretty ridiculous that politicians are still using it for justification",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "He eye rolled Christie",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Christie, the answer is christie",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n12",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n13"
+    }
+  ]
+}

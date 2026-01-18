@@ -1,0 +1,213 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I don't know why the critics complain about the lack of diversity in the Republican Party, see plenty of diversity on the stage. I see two Hispanics, one African-American, several with special needs, one hobbit, one fat ass, and a douchebag.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Be real, how long have you been planning that one for? Cause it's fucking BRILLIANT.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "One douchebag?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "The first question was literally \"Gentlemen, everybody knows you're all douchebags. What is your rebuttal?\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "The Fellowship of the RNC.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Kind of reminds me of my high school.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "LOL. That was great to read.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Is Donald Trump the special needs person, the hobbit and the douchebag all in one?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Don't forget the Canadian.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Shhh... we don't talk about them.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Like this comment was funny until you took it too far.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "I needed a chuckle. Thanks.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "and unfoetunately, in the midst of all that...NO WOMEN",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "So? Its not like they're lining up to be candidates.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Simply because Carly didn't make it into the top 10 not because the GOP doesn't have female candidates. Palin, Dole, and Bachman show that Republicans have female candidates.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "*two fatasses, Huckabee gained back all his weight probably due to all the stress from having to defend god-fearing pedophiles from the evil Holocaustin' liberals",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "To be honest, I stopped being able to identify which is which after African American",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "text": "Teddy Canada is... Canadian",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "In Chris Christie's defense, he has slimmed down a lot. I would say that he has slimmed down to the point of it no longer being a good talking point. Look up what he used to look like.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n21",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n22",
+      "type": "PA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n20",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n11",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n12",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n13",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n14",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n15",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n16",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n17",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n18",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n19",
+      "toID": "n22"
+    }
+  ]
+}

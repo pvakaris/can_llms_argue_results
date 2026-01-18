@@ -1,0 +1,264 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "......I don't think Bernie knows the definition of \"national security threat.\" Can't keep hitting repeat on that tape, Berns.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I don't think Bernie knows the definition of \"national security threat.\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n4",
+      "text": "National security: security of country",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "National security: security of country",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "The end of the world? Affects the country.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "The end of the world? Affects the country.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "so, climate change doesn't seem like a national security threat to you? Tell me, what is a national security threat?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "so, climate change doesn't seem like a national security threat to you? Tell me, what is a national security threat?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Well the world ending is a threat.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "Well the world ending is a threat.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n16",
+      "text": "The destabilization caused by unrest in the middle east is nothing compared to what's coming.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "text": "The destabilization caused by unrest in the middle east is nothing compared to what's coming.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n19",
+      "text": "Pentagon classifies global warming as a national security threat.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n20",
+      "text": "Pentagon classifies global warming as a national security threat.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n22",
+      "text": "The accelerating rate of climate change poses a severe risk to national security and acts as a catalyst for global political conflict, a report published Tuesday by a leading government-funded military research organization concluded.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n23",
+      "text": "The accelerating rate of climate change poses a severe risk to national security and acts as a catalyst for global political conflict, a report published Tuesday by a leading government-funded military research organization concluded.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n24",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n25",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n26",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n27",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n28",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n12",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n15",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n16",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n18",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n19",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n21",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n22",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n24",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n5",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n8",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n25",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n23",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n26",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n14",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n17",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n27",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n2",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n20",
+      "toID": "n28"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Why is Facebook plastered over everything?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Why is Facebook plastered over everything?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "They're co-sponsors",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "They're co-sponsors",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Co-hosts",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Co-hosts",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Because they paid for it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Because they paid for it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "They sponsored the debate",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "They sponsored the debate",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "Because old white people only use Facebook",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n18",
+      "text": "Because old white people only use Facebook",
+      "type": "I"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n16",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n17",
+      "toID": "n18"
+    }
+  ]
+}

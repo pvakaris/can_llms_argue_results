@@ -1,0 +1,175 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Honestly, I think we should hear more from the candidates that are polling higher.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "If you're only polling at 1% you don't deserve as much air time as someone polling over 20%.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Everyone should have the same amount of time to fairly expouse their views, regardless of how popular they are...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Everyone should be allowed to express themselves in public places freely, but a cable news network isn't a public place.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "but there's no obligation to give them equal time on privately owned networks compared to the Democratic or Republican candidates that actually have a shot at winning the election.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "According to the FEC, 171 people have officially declared their candidacy for the Democratic Party nomination with the FEC (sort by party to see the 171 people a bit easier).",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "I already know what Bernie and Hillary think about most of the issues because they've been getting all of the news coverage up to this point, to such an extreme that I can barely tell the other three guys apart on sight.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I think it would be more productive to give the less known candidates a chance to get their platform out there in case it might change people's minds about the ones polling higher.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Visibility and recognition are half the battle, so it doesn't seem fair to funnel all of the attention to the candidates who are already on top, because letting the other guys into the discussion more could actually have an impact on the race if the media wanted to let it happen.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "171 people have filed paperwork with the FEC to run for the Democratic nomination.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "The only people that are going to remember that Chafee, O'Malley, or Webb ran for the nomination in a few years will be people brushing up on Jeopardy knowledge.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "They are sideshow candidates and their ideas and opinions simply don't matter.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n4",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n13",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n9",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n14",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n12",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n15",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n11",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n16",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n1",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n3",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n1",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n8",
+      "toID": "n18"
+    }
+  ]
+}

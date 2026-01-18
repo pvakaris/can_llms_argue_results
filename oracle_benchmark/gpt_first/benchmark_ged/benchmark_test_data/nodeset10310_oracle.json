@@ -1,0 +1,109 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I'M SO PRO-LIFE, I'LL KILL A BITCH. ALSO FUCK HILLARY",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "What are your views on an abortion exception for women who were victims of rape?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I THINK THEY NEED TO HAVE THE CHILD AND RAISE IT AND THAT CHILD BETTER LOOK EXACTLY LIKE THE RAPIST SO EVERYDAY THE MOTHER WAKES UP REMINDED THAT SHE WAS RAPED ONLY TO LOOK AT THE RAPIST IN THE EYES AND HAVE TO RAISE HIM",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He never said that.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "You're putting words in his mouth.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "It was implied.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It's implied when they ask if you would allow for a rape exception and you say \"Hell No\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I read that as \"I'M SO PRO-LIFE, I'LL KILL A BITCH AND FUCK HILARY.\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "TL;DR: the entire debate.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n4",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n6",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n11",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n11",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n11",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n11",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n6"
+    }
+  ]
+}

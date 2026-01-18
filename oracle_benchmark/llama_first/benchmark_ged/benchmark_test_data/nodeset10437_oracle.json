@@ -1,0 +1,257 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "We had a murderous dictator, Gadhafi, who had American blood on his hands, as I'm sure you remember, threatening to massacre large numbers of the Libyan people.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "We had our closest allies in Europe burning up the phone lines begging us to help them try to prevent what they saw as a mass genocide, in their words.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "And we had the Arabs standing by our side saying, ``We want you to help us deal with Gadhafi.''",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Our response, which I think was smart power at its best, is that the United States will not lead this.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "We will provide essential, unique capabilities that we have, but the Europeans and the Arabs had to be first over the line.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "We did not put one single American soldier on the ground in Libya.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "I think President Obama made the right decision at the time.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "The Libyan people had a free election the first time since 1951.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "And you know what, they voted for moderates, they voted with the hope of democracy.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Because of the Arab Spring, because of a lot of other things, there was turmoil to be followed.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Unless you believe the United States should not send diplomats to any place that is dangerous, which I do not, then when we send them forth, there is always the potential for danger and risk.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "We need to do a much better job as a nation of having human intelligence on the ground so that we know who the emerging next generation leaders are that are coming up to replace a dictator when his time on this planet ends.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "We have failed as a country to invest in the human intelligence that would allow us to make not only better decisions in Libya, but better decisions in Syria today.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "This is not about Benghazi per se.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "To me it is the inevitability of something like Benghazi occurring in the way that we intervened in Libya.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "We had no treaties at risk.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "We had no Americans at risk.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "text": "There was no threat of attack or imminent attack.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "I called for it on the Senate floor again and again.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "text": "I called for it in Senate hearings.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "text": "It is not a wise thing to do.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n22",
+      "text": "If people think it was a wise thing to do, try to get to the Tripoli airport today.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n23",
+      "text": "You can't do it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n24",
+      "text": "I believe that the signal that we sent to the region when the Iran nuclear deal was concluded was that we are accepting Iran's greater position on this very important balance of power, among our greatest ally Israel, and the Sunnis represented by the Saudi regime, and Iran.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n25",
+      "text": "It was a position of weakness and I think it encouraged the acts that we've seen in the past several weeks.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n26",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n27",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n28",
+      "type": "PA"
+    },
+    {
+      "nodeID": "n29",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n26",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n8",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n27",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n11",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n12",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n13",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n14",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n15",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n16",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n17",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n18",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n19",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n20",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n21",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n22",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n23",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n24",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n25",
+      "toID": "n29"
+    }
+  ]
+}

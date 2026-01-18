@@ -1,0 +1,130 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Manning01: You can tell he has absolutely no advisers or political team and is just shooting from the hip.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "he has absolutely no advisers or political team and is just shooting from the hip.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Atheose_Writing: I'm enjoying Trump's candidness.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I'm enjoying Trump's candidness.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "text": "ShellInTheGhost: There's a lot of things Trump is. Bought is not one of them.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Bought is not one of them.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "YoungCinny: How can you buy a man worth 10b+...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "How can you buy a man worth 10b+...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n12",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n14",
+      "toID": "n10"
+    }
+  ]
+}

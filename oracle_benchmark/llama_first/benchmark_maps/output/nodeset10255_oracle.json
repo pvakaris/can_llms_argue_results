@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Reddit is not going to be happy Bernie wants to throw Snowden in the slammer.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "That's not what he said.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "What does that mean then? Fines? Parole? Washing police cars on the weekends?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I dunno.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I don't think anyone denies he broke some laws, everyone just knows he wouldn't get fair treatment in court.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "They'll ignore it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "He didn't say that. He said Snowden broke the law, but the civil liberty violations that were discovered because of it should be taken into consideration. If there's jail time it would be minimal.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "It makes logical sense though. You can't just make exceptions to laws because it was justified.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n9",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n10",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n6",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n11",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n7",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n8",
+      "toID": "n12"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "as a brit, i must wonder. wtf is wrong with the republicans? you have one candidate who's entire policy on illegal immigrants is to build a fucking wall. as funny as it is, it's just totally going to be a one horse race.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "i know it's so staggering",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "just talk fiscally conservatively. and please nothing on abortion",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "they've had 8 years to find one guy to do that",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Are you still laughing as three more people also support the Wall?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "He will flame out soon.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "This is the time when Herman Cain and Michelle Bachmann were leading last time around.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Trust me, many Americans wonder the same thing. Please don't judge us, I swear we're not all crazy.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n9",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n10",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n3",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n11",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n1",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n6",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n12",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n12",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n8",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n13",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n5",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n1",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n14",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n14",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n7",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n15",
+      "toID": "n6"
+    }
+  ]
+}

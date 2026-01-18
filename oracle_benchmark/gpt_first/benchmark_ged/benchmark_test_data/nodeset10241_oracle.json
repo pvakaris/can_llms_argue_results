@@ -1,0 +1,222 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Bothers me that CNN calls it \"Obamacare\" and not \"Affordable Care Act\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Bothers me that CNN calls it \"Obamacare\" and not \"Affordable Care Act\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Obamacare has been used by the administration themselves, I think it works.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Obamacare has been used by the administration themselves, I think it works.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Even Obama calls it Obamacare these days",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Even Obama calls it Obamacare these days",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Obama likes \"Obamacare\" because he does care.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Obama likes \"Obamacare\" because he does care.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "President Obama likes the term.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "President Obama likes the term.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n19",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n12",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n15",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n2",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n5",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n16",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n16",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n2",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n8",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n17",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n17",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n2",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n11",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n18",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n18",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n2",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n14",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n19",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n19",
+      "toID": "n14"
+    }
+  ]
+}

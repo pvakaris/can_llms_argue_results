@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "As a Kentuckian, I'm sorry for Rand Paul. He is an embarrassment.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "He's the only logical person on this stage in some places",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "And that is sad.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I like him.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "You're an embarrassment.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "too bad he ducked his question. Cuz he's right.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Id be more proud to be from Kentucky than the people in New Jersey at least...holy shit.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n8",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n9",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n10",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n1",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n4",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n11",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n1",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n5",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n12",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n12",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n3",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n13",
+      "toID": "n1"
+    }
+  ]
+}

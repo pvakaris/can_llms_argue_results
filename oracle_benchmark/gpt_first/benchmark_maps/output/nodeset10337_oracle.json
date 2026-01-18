@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "BUT CHRISTIE IS USING IT FOR POLITICAL GAIN",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "it's pretty ridiculous that politicians are still using it for justification",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n4",
+      "text": "That fat shit who uses the deaths on 9/11 for leverage on a debate.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I never thought the words \"9/11 card\" would come out of my mouth and I am equally ashamed.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n1"
+    }
+  ]
+}

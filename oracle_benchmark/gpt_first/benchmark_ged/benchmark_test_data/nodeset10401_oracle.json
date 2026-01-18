@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "And now the candidates try to sell scaling back on social security/medicare without committing political suicide.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "The part about capping liquid assets/income was not a bad idea imo",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Huckabee always drops these good ideas in the debates and then they ask him about creationism",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Lol",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "'They wann' cut mah dag gone benefits!'",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n6",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n7",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n5"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Hillary loves to talk, and talk, and talk; what will she DO?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "She will do things.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "She has plans and stuff.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "In the beginning she said how she was going to go into specifics",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "she's done anything but.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Talk?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It's a debate...I mean...what do you...talking is what you do here.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "She is the only candidate who has put forth comprehensive plans on these issues.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "You want to know what she'll do? It's all on her website.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "To be clear I prefer sanders.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "But this vilification of Hillary is just groupthink and illiterate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "I certainly wouldn't consider myself a member of the Sanders circlejerk (though I do support him on many points ).",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "I just hate listening to politicians, Bernie included, speak in hypotheticals and rhetoric rather than actual plans.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n19",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n4",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n14",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n15",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n8",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n17",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n3",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n18",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n3",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n16",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n19",
+      "toID": "n5"
+    }
+  ]
+}

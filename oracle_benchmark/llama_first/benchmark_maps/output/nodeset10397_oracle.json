@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Pretty much all candidates",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Except Bernie.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "You can't be serious",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "all politicians",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n6",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n6"
+    }
+  ]
+}

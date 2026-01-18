@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "What's the difference between you and Obama",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "VAGINA!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I'm a woman = that's all I need to be better.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Embarrassing moment.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Me, me, me...me,me...me,me,me. Vagina.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "She says she doesn't want to be recognized as just another Clinton, but apparently her being a woman is something we should all take note of.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "To be fair, it's basically the biggest difference they have",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n8"
+    }
+  ]
+}

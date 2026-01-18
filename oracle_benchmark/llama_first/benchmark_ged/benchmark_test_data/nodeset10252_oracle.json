@@ -1,0 +1,60 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "This debate is very one sided.. (Bernie/Hillary and everyone else) no one else gets that much time to speak, it's a bit unfair.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "it's pre-decided and based on polling",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "That makes sense but I honestly haven't heard of the other three candidates before tonight, I would personally like to hear what the other candidates would like to say",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I'm a Bernie fan and I think it's one sided, and only in Hillary's favor. She's had impeccable speech skills that are going to impress viewers a lot more than Bernie's huge fuck ups and stumbling this whole debate. People who were off the wall with Bernie worrying he might be senile are only given fuel to the fire with his spacing out and \"ums\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "It really is, he is not a good debater, but he's making a lot of good points when talking about the issues. I personally do not like Hillary's demeanor, not agreeing with a lot of her responses and very \"structured and cookie cutter-esque.\" She's forming her responses to get the crowd going.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n6"
+    }
+  ]
+}

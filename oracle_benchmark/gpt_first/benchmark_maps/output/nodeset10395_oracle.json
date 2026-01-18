@@ -1,0 +1,201 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "So can we go through a damn question without attacking Hillary Clinton?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "So can we go through a damn question without attacking Hillary Clinton?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Well, she's a pretty easy target.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Well, she's a pretty easy target.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "These debates are just as much about attacking the other party as it is about promoting their own party.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "These debates are just as much about attacking the other party as it is about promoting their own party.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "So attack Obama then?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "So attack Obama then?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Maybe? Or we could go through a couple of question without vamping for time by attacking somebody else.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Maybe? Or we could go through a couple of question without vamping for time by attacking somebody else.",
+      "type": "I"
+    },
+    {
+      "nodeID": "s1",
+      "type": "YA"
+    },
+    {
+      "nodeID": "s2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "s3",
+      "type": "YA"
+    },
+    {
+      "nodeID": "s4",
+      "type": "YA"
+    },
+    {
+      "nodeID": "s5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "s6",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s7",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s8",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s9",
+      "type": "TA"
+    },
+    {
+      "nodeID": "s10",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "s1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "s2",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "s3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "s4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "s5"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "s5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n1",
+      "toID": "s6"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "s6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n3",
+      "toID": "s7"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "s7",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n5",
+      "toID": "s8"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "s8",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n7",
+      "toID": "s9"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "s9",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n2",
+      "toID": "s10"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n4",
+      "toID": "s10"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "s10",
+      "toID": "n2"
+    }
+  ]
+}

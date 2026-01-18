@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I CANT WAIT TO REGISTER REPUBLICAN JUST TO VOTE FOR TRUMP IN MY STATE'S PRIMARY HOLY FUCK",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "You and everyone else. Oh God. This could actually be a thing...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "YES WE CAN!",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I don't know if this is illegal, but it violates the spirit of democracy...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "So is the entire election process in America. All of these suits are bought and paid for by people who don't give a fuck about me. I'm gaming the system and the system can blow me.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n6",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n8",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n7",
+      "toID": "n4"
+    }
+  ]
+}

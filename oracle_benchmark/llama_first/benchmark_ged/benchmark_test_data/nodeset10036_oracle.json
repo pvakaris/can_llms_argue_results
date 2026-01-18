@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Bernie Sanders",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Sorry I zone out every time Webb starts talking.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Don't we all",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Who?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "He's the only sane Republican running for President.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Her?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "I really thought he might say something like, 'I actually went to sleep, what did he say?' when prompted for a response to Webb",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n9"
+    }
+  ]
+}

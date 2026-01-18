@@ -1,0 +1,109 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "illegal immigrants would be getting obamacare coverage",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "deny healthcare to people regardless of citizenship status",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "They should get the coverage. They are here, they work, they are a part of this society.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "stop encouraging them to be here.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "crack down on companies that employ them, and don't give them benefits if they come in illegally.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "offer them benefits if they are here on a visa and are actually making an honest effort to be here legally",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "spend that money on a legal resident instead",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "that's actually the problem",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "No it isn't",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n10",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n10"
+    }
+  ]
+}

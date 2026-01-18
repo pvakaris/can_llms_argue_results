@@ -1,0 +1,191 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I didn't realize 9/11 happened in New Jersey.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I didn't realize 9/11 happened in New Jersey.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Would it really have been any better had it been New York instead? I find his 9/11 pandering a sad way of avoiding about talking about anything with substance. But I'd feel the exact same way had he been mayor of New York at the time... New Jersey was certainly effected by 9/11, but the fact that you saw it first hand is irrelevant to what we are talking about here.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Would it really have been any better had it been New York instead?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I find his 9/11 pandering a sad way of avoiding about talking about anything with substance.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I'd feel the exact same way had he been mayor of New York at the time...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "New Jersey was certainly effected by 9/11, but the fact that you saw it first hand is irrelevant to what we are talking about here.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "My sister lives in New Jersey and she could see it from her porch.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "My sister lives in New Jersey and she could see it from her porch.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n11",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n12",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n14",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n16",
+      "text": "",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "text": "",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n10",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n11",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n3",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n12",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n3",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n13",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n3",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n14",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n8",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n15",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n4",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n6",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n7",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n7",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n9",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n17",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n17",
+      "toID": "n9"
+    }
+  ]
+}

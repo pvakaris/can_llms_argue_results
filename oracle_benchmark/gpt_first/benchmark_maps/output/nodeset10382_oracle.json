@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Ben Carson just spent 200 words to say \"flat tax\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "No, he said \"bible tax\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "WAR ON CHRISTIANITY!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I actuallyhavemoretosay",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "He takes so long to talk, and definitely looks like he doesn't really know what he's talking about.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n6",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n7",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n9",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n10",
+      "toID": "n2"
+    }
+  ]
+}

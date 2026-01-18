@@ -1,0 +1,79 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Fuck you Clinton.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Snowden does not deserve jail.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "bernie just said he did as well...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Yeah, actually disappointed by that.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Sanders agreed with her",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n5"
+    }
+  ]
+}

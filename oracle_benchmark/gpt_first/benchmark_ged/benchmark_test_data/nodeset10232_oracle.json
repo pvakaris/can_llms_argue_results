@@ -1,0 +1,206 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "inflation being a college degree is basically high school now",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Not everybody should go to college!",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "it's true not everyone needs college.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "You still have to get in",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "ASU enrollment will double But seriously that would just widen the gap between elite schools and normal schools",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "It's still possible to fail out of college...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "By having the Government pay for college education they have massively increased bargaining power with the universities and can lower rates.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "High School= Middle School",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "College= High School",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Post Grads and Masters Programs= College",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Or high school is high school, college is college.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Have you been to high school? It's shit.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Make it better.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "How did they make high schools better back in the day? They cut it up and made middle school. How can they make high school better now? Take away some of the pressure placed on it by making college a sure thing. The best thing about this is that liberal arts degrees are already poised to be made the new makeshift diploma of minimal worth that high school diplomas are nowadays.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "If college was a sure thing, I wouldn't try in high school.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "Conversely many don't try in high school because they feel that they are already shut out of college. Fine, community college can be high school, and for profit shitholes like kaplan and university of Phoenix can be our outsourced remedial programs.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "Education inflation is mostly caused by administrative bloat and insufficient public funding.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "text": "If you are talking about tuition increases.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "If you're talking about employers requiring a degree to tie your own shoelaces, you're out of luck.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "text": "Getting more people a degree will saturate the entry level market even more. It's already a disaster",
+      "type": "I"
+    },
+    {
+      "nodeID": "s1",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s2",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s3",
+      "type": "CA"
+    },
+    {
+      "nodeID": "s4",
+      "type": "CA"
+    },
+    {
+      "nodeID": "s5",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "s1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n14",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "s2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n9",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n11",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "s3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "s3",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n15",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n16",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "s4",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "s4",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n17",
+      "toID": "s5"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n20",
+      "toID": "s5"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "s5",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "s5",
+      "toID": "n20"
+    }
+  ]
+}

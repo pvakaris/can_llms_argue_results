@@ -1,0 +1,160 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Webb is not being given the same time as Clinton or Sanders.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Welcome to politics",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Not too different from how the Republican debates went, which was all Trump, Bush, and Fiorina",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Does he deserve it after suggesting that we go to war with China over cyber crimes?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I am an Sanders supporter and I think that this is horseshit that Webb and the others aren't given the same time.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I have a lot of respect for Sanders, but he's too far to the left.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "He's really not. He's also wasting the time he is given.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "There are other candidates besides Clinton and Sanders.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "True but he agreed to the format of the debate as they all did.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "The major media outlets should not be the ones dictating who wins the primaries.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n13",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n14",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n9",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n15",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n11",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n16",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n4",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n1",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n17",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n17",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n10",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n1",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n18",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n18",
+      "toID": "n10"
+    }
+  ]
+}

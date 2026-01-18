@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Where is Huckabee's flag pin?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Dirty Communist.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Christie ate it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "God dammit, where's his birth certificate?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "The only thing he loves is money and sanctimony.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "My exact thought.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n6"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "when you have millions of seniors in this country trying to get by — and I do n't know how they do on $ 11,000 , $ 12,000 , $ 13,000 a year —",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "you do n't cut Social Security , you expand it .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "The way you expand it is by lifting the cap on taxable incomes so that you do away with the absurdity of a millionaire paying the same amount into the system as somebody making $ 118,000 .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Social Security is solvent until 2061 and you can expand benefits .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n5",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n2"
+    }
+  ]
+}

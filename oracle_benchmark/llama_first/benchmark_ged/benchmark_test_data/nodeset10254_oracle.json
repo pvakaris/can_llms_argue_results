@@ -1,0 +1,104 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Zero evidence of that, that I know of.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "The american people are the wrong people to her",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "To be fair, the evidence of aiding adversaries would be classified.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Actually the New York Times released some documents released by Snowden that were supposed to be redacted by the Times before publishing the papers.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "These papers deal with operations against Al-Qaeda, and unfortunately Al-Qaeda was able to look at these papers and operations that were supposed to be redacted.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "That by itself makes Snowden guilty under the 1917 Espionage Act.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Seems more like the NYT should be held responsible for that?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Think of it this way, when you give an illegally (as in you stole it) acquired firearm to a friend to use responsibly, then that person accidentally shoots someone, who should be blamed.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Both should be held responsible.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "This is the same case for Snowden, he gave illegally acquired papers that he stole, to the Times in the hopes that they would responsible with it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "They failed in that and a terrorist group was able to use the exposed information to alter their plans.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "It's cut and dry.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n4",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n5",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n13",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n10",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n11",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n14",
+      "toID": "n9"
+    }
+  ]
+}

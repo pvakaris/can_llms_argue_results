@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "You say Secretary Clinton should be disqualified from the presidency because she voted in favor of using force in Iraq .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "it's the worst decision in American history .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "if you 're looking ahead , and you 're looking at someone who made that poor decision in 2002 to go into Iraq when there was no real evidence of weapons of mass destruction in Iraq — I know because I did my homework , and , so , that 's an indication of how someone will perform in the future .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He valued my judgment , and I spent a lot of time with him ...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "After the election , he asked me to become Secretary of State .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I think I have a lot of evidence ...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n6"
+    }
+  ]
+}

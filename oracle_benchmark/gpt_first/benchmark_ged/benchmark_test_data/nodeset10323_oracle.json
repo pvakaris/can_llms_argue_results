@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "yes",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Why do you think people like him he is an asshole and owns it",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "better the devil you know than the devil you don't",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "All the other candidates talk in polished political doublespeak - you don't know where they really stand - Hillary does it too...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "There are two candidates that are speaking their minds without all the bullshit (for better or worse) and they are Trump and Bernie",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "speak his mind",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Yuuuuuup.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n8",
+      "toID": "n2"
+    }
+  ]
+}

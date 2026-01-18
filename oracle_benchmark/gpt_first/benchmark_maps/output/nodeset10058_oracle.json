@@ -1,0 +1,179 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "This debate has honestly been making me uncomfortable, its been way too hostile.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "If all they succeed at is making the entire panel seem unlikable, the democratic nominee will be bleeding votes no matter who wins",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Aka a debate....",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "CNN and Anderson Cooper are horseshit.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "you must have missed the GOP debates.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Respectfully disagree, the GOP debates were a lot of fluff. I guess that's what happens when your leading candidate its calling people fat and ugly and just being silly",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Yeah it got chippy, but only when Hillary chimes in (her responses seem to be targeted to make Bernie look bad). I really think everyone is being incredibly respectful, even when they disagree with each other.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n9",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n10",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n11",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n1",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n4",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n12",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n12",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n1",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n6",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n13",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n6",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n7",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n14",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n14",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n1",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n8",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n15",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n15",
+      "toID": "n8"
+    }
+  ]
+}

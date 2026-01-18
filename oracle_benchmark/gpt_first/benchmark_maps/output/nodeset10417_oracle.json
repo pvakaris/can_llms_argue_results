@@ -1,0 +1,129 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "That's the thing the left ignores when Rubio, and others like him, talk about obamacare. Consistently, he talks about \"repeal and replace.\" The last two words are often left out. Conservatives don't think there should be no public healthcare, they think it should be efficient, and basic. It shouldn't be a life support, it should be a stepping stone to getting better healthcare.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I'd be absolutely fine with hearing that argument if we ever get concrete ideas about what \"replacing\" would look like.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "But none of those dickweeds actually come up with any ideas.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Conservatives also never have a good answer for what that 'replace' is",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Fair. But when universal healthcare is in the national debate, the republicans haven't been in a place of power for negotiating.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n6",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n7",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n9",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n3",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n11",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n4",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n12",
+      "toID": "n5"
+    }
+  ]
+}

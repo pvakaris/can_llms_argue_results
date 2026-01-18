@@ -1,0 +1,170 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "\"What's the difference between you and Obama\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "\"VAGINA!\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "and she receives massive applause, incredible.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "wooohoooo for the feminist party as a subset of the democratic party! I'm a woman = that's all I need to be better. GG merit out the window boys praise be our woman overlords.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Embarrassing moment. Reminded me of the behavior of Republican crowds we like to ridicule so much here.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Seriously! I swear to fuck her whole argument this debate has been \"Me, me, me...me,me...me,me,me. Vagina.\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Well it's kinda true",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "She says she doesn't want to be recognized as just another Clinton, but apparently her being a woman is something we should all take note of. What a crock of shit.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "\"Im sorry Mr. Chafee, but that question was directed at Hillary.\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "To be fair, it's basically the biggest difference they have",
+      "type": "I"
+    },
+    {
+      "nodeID": "s1",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s2",
+      "type": "CA"
+    },
+    {
+      "nodeID": "s3",
+      "type": "CA"
+    },
+    {
+      "nodeID": "s4",
+      "type": "CA"
+    },
+    {
+      "nodeID": "s5",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s6",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n10",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "s1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n2",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "s2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "s2",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n8",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n2",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "s3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "s3",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n4",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n2",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "s4",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "s4",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n7",
+      "toID": "s5"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "s5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n3",
+      "toID": "s6"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "s6",
+      "toID": "n5"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "EGYPT IS NOW IN ISRAEL",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "That's my...governor :(",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I'm sorry for your loss",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I feel the exact same sentiment every time Jindal speaks.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Who said this?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Oh I don't remember, I think it was Cruz",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Ah yes. The lipless Puerto – Canadian",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n6",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n7",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n12"
+    }
+  ]
+}

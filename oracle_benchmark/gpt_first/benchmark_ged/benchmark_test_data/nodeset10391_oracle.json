@@ -1,0 +1,73 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Yeah he destroyed Trump and Christie.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Because he knew he wouldn't get any questions.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Trump shut him down pretty quickly, Paul didn't listen",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Were you not watching the beginning of the debate? Trump withdrew from Rand's attack",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "The second attack on Trump wasn't the best",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n6",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n7",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n3",
+      "toID": "n8"
+    }
+  ]
+}

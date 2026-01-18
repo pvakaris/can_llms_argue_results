@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Jeb is heavily invested in private education.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Voucher programs are very beneficial to his portfolio value.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "His whole family are involved with and invested in private education.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "What a corrupt politician.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I grew up in his education system - talk about teaching to a test.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Every year was getting students to pass the FCAT because that is how schools were funded.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It was a terrible system.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "It's shocking to think people would invest in something they believe in.",
+      "type": "I"
+    },
+    {
+      "nodeID": "s1",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s2",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s3",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s4",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "s1",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "s2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "s3",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n8",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "s4",
+      "toID": "n4"
+    }
+  ]
+}

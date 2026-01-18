@@ -1,0 +1,170 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "remember when republicans used to get mocked and laughed at when they said that illegal immigrants would be getting obamacare coverage? now you have a field of democrat presidential candidates supporting it.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "No. If anything they were mocking them because why would you deny healthcare to people regardless of citizenship status?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "They should get the coverage.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "They are here, they work, they are a part of this society.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Fuck off with your xenophobia.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "They are here",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "that's actually the problem. stop encouraging them to be here.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "crack down on companies that employ them, and don't give them benefits if they come in illegally.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "by all means, offer them benefits if they are here on a visa and are actually making an honest effort to be here legally, but if they can't bother to come in the right way, we shouldn't be spending a dime to make their life easier. spend that money on a legal resident instead.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "No it isn't.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Go fear monger about immigrants to someone else.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n6",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n13",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n9",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n14",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n4",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n15",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n2",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n16",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n3",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n9",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n17",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n17",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n7",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n11",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n18",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n18",
+      "toID": "n11"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Chris Wallace: \"Fuck you, John Kasich. Rubio, give me what Ima lookin\n for\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "\"Fuck you, John Kasich. Rubio, give me what Ima lookin\n for\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Lionel-RichieTennessee: \"You're mexican right? What do you\n think\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "\"You're mexican right? What do you\n think\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "AwkwardBurritoChick: This totally made me laugh out loud.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "This totally made me laugh out loud.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "keatonbug: Should've been Perry instead of him. Kaisch is to smart.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Should've been Perry instead of him. Kaisch is to smart.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "unluckycowboy: Perry was invited to the later debate, but he doesn't\n understand how numbers work.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Perry was invited to the later debate, but he doesn't\n understand how numbers work.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n12",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n15",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n16",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n16",
+      "toID": "n15"
+    }
+  ]
+}

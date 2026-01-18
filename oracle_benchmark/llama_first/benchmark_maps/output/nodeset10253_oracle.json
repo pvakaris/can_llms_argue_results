@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Snowden does not deserve jail",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "bernie just said he did as well...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Sanders agreed with her",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Yeah, actually disappointed by that.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n6",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n5",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n4"
+    }
+  ]
+}

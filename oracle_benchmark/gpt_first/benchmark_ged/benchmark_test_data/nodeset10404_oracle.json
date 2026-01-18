@@ -1,0 +1,106 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I agree with Huckabee. I don't even know what I'm doing with life anymore.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He makes sense when you don't think about it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n5",
+      "text": "That's why I shouldn't drink while I watch these",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "How else could we watch?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "So true. I've been sipping since five.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Boss.",
+      "type": "L"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n11"
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I've never seen a debate moderated with such an agenda in my life. Carson's comment \"Thanks. I wasn't sure I was going to get a question tonight\" is all you need to know. Fox News is determined to marginalize the horses in the race they don't want to back at all. Just think about that first question - a pledge not to run as an independent if you don't get the GOP nomination... it's almost like they demanded every candidate kiss the Fox News ring. And the guy that refuses is Donald Trump. What a joke of a party!!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Fox News is determined to marginalize the horses in the race they don't want to back at all.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Just think about that first question - a pledge not to run as an independent if you don't get the GOP nomination... it's almost like they demanded every candidate kiss the Fox News ring.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Trump played this well. Since he is leading them there is no other choice but to give him the nomination. And if the mess with him then he will run as 3rd party. So republicans better start getting on trumps side.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Since he is leading them there is no other choice but to give him the nomination.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n11",
+      "text": "So republicans better start getting on trumps side.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "At least they had a debate. The democrats are capping it at 6. I don't think anyone but Clinton will be given a chance.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "At least they had a debate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n17",
+      "text": "The democrats are capping it at 6.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n19",
+      "text": "I don't think anyone but Clinton will be given a chance.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n21",
+      "text": "Good. Carson is a Christian Ayatollah and one of the worst candidates I have ever seen with respect to how much damage could be done to the country.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n22",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n23",
+      "text": "Carson is a Christian Ayatollah and one of the worst candidates I have ever seen with respect to how much damage could be done to the country.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n24",
+      "text": "This. He has no political experience and it showed tonight. If it weren't for those last few minutes his campaign would have completely died tonight I think. He knows how to easily and freely talk about Christianity but not a lot of these other things.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n25",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n26",
+      "text": "He has no political experience and it showed tonight.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n27",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n28",
+      "text": "If it weren't for those last few minutes his campaign would have completely died tonight I think.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n29",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n30",
+      "text": "Look, Trump as president would be bad, but you gotta give it to him for standing up and not kissing their asses.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n31",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n32",
+      "text": "Trump as president would be bad",
+      "type": "I"
+    },
+    {
+      "nodeID": "n33",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n34",
+      "text": "you gotta give it to him for standing up and not kissing their asses.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n35",
+      "text": "He refused and got thrown under a fucking tank for good measure. It's completely ridiculous.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n36",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n37",
+      "text": "He refused and got thrown under a fucking tank for good measure.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n38",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n39",
+      "text": "It's completely ridiculous.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n40",
+      "text": "I think they were baiting Trump from the get go so they could rattle him.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n41",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n42",
+      "text": "I think they were baiting Trump from the get go so they could rattle him.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n43",
+      "text": "\"What a joke of a party!!\" Now enough about the Democrats",
+      "type": "L"
+    },
+    {
+      "nodeID": "n44",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n45",
+      "text": "\"What a joke of a party!!\" Now enough about the Democrats",
+      "type": "I"
+    },
+    {
+      "nodeID": "n46",
+      "text": "They're all jokes.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n47",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n48",
+      "text": "They're all jokes.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n49",
+      "text": "Sorry -- what a joke of a party and \"news\" organization.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n50",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n51",
+      "text": "what a joke of a party and \"news\" organization.",
+      "type": "I"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n1",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n9",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n13",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n13",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n18",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n17",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n20",
+      "toID": "n19"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n21",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n22",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n24",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n25",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n24",
+      "toID": "n27"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n27",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e27",
+      "fromID": "n26",
+      "toID": "n29"
+    },
+    {
+      "edgeID": "e28",
+      "fromID": "n29",
+      "toID": "n28"
+    },
+    {
+      "edgeID": "e29",
+      "fromID": "n30",
+      "toID": "n31"
+    },
+    {
+      "edgeID": "e30",
+      "fromID": "n31",
+      "toID": "n32"
+    },
+    {
+      "edgeID": "e31",
+      "fromID": "n30",
+      "toID": "n33"
+    },
+    {
+      "edgeID": "e32",
+      "fromID": "n33",
+      "toID": "n34"
+    },
+    {
+      "edgeID": "e33",
+      "fromID": "n35",
+      "toID": "n36"
+    },
+    {
+      "edgeID": "e34",
+      "fromID": "n36",
+      "toID": "n37"
+    },
+    {
+      "edgeID": "e35",
+      "fromID": "n35",
+      "toID": "n38"
+    },
+    {
+      "edgeID": "e36",
+      "fromID": "n38",
+      "toID": "n39"
+    },
+    {
+      "edgeID": "e37",
+      "fromID": "n40",
+      "toID": "n41"
+    },
+    {
+      "edgeID": "e38",
+      "fromID": "n41",
+      "toID": "n42"
+    },
+    {
+      "edgeID": "e39",
+      "fromID": "n43",
+      "toID": "n44"
+    },
+    {
+      "edgeID": "e40",
+      "fromID": "n44",
+      "toID": "n45"
+    },
+    {
+      "edgeID": "e41",
+      "fromID": "n46",
+      "toID": "n47"
+    },
+    {
+      "edgeID": "e42",
+      "fromID": "n47",
+      "toID": "n48"
+    },
+    {
+      "edgeID": "e43",
+      "fromID": "n49",
+      "toID": "n50"
+    },
+    {
+      "edgeID": "e44",
+      "fromID": "n50",
+      "toID": "n51"
+    }
+  ]
+}

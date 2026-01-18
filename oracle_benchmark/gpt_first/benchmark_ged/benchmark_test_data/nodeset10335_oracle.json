@@ -1,0 +1,288 @@
+{
+  "nodes": [
+    {
+      "nodeID": "l1",
+      "text": "Rand Paul ain't backing down.",
+      "type": "L"
+    },
+    {
+      "nodeID": "ya1",
+      "type": "YA"
+    },
+    {
+      "nodeID": "i1",
+      "text": "Rand Paul ain't backing down.",
+      "type": "I"
+    },
+    {
+      "nodeID": "l2",
+      "text": "Fucking love that guy.",
+      "type": "L"
+    },
+    {
+      "nodeID": "ya2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "i2",
+      "text": "Fucking love that guy.",
+      "type": "I"
+    },
+    {
+      "nodeID": "l3",
+      "text": "I forgot how much I like Rand Paul.",
+      "type": "L"
+    },
+    {
+      "nodeID": "ya3",
+      "type": "YA"
+    },
+    {
+      "nodeID": "i3",
+      "text": "I forgot how much I like Rand Paul.",
+      "type": "I"
+    },
+    {
+      "nodeID": "l4",
+      "text": "He was the only one that even remotely mentioned civil liberties and trying to roll back legislation that continues to infringe on people's freedom.",
+      "type": "L"
+    },
+    {
+      "nodeID": "ya4",
+      "type": "YA"
+    },
+    {
+      "nodeID": "i4",
+      "text": "He was the only one that even remotely mentioned civil liberties and trying to roll back legislation that continues to infringe on people's freedom.",
+      "type": "I"
+    },
+    {
+      "nodeID": "l5",
+      "text": "That means a lot to me.",
+      "type": "L"
+    },
+    {
+      "nodeID": "ya5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "i5",
+      "text": "That means a lot to me.",
+      "type": "I"
+    },
+    {
+      "nodeID": "l6",
+      "text": "He is the only Rep I'd be OK to see elected.",
+      "type": "L"
+    },
+    {
+      "nodeID": "ya6",
+      "type": "YA"
+    },
+    {
+      "nodeID": "i6",
+      "text": "He is the only Rep I'd be OK to see elected.",
+      "type": "I"
+    },
+    {
+      "nodeID": "l7",
+      "text": "Just because I think his main goal would be to totally refactor the NSA/CIA to stop infringing on US citizens.",
+      "type": "L"
+    },
+    {
+      "nodeID": "ya7",
+      "type": "YA"
+    },
+    {
+      "nodeID": "i7",
+      "text": "Just because I think his main goal would be to totally refactor the NSA/CIA to stop infringing on US citizens.",
+      "type": "I"
+    },
+    {
+      "nodeID": "l8",
+      "text": "Too few people are worried about that",
+      "type": "L"
+    },
+    {
+      "nodeID": "ya8",
+      "type": "YA"
+    },
+    {
+      "nodeID": "i8",
+      "text": "Too few people are worried about that",
+      "type": "I"
+    },
+    {
+      "nodeID": "l9",
+      "text": "he is one of the only Senators who actively works to that goal.",
+      "type": "L"
+    },
+    {
+      "nodeID": "ya9",
+      "type": "YA"
+    },
+    {
+      "nodeID": "i9",
+      "text": "he is one of the only Senators who actively works to that goal.",
+      "type": "I"
+    },
+    {
+      "nodeID": "ra1",
+      "type": "RA"
+    },
+    {
+      "nodeID": "ra2",
+      "type": "RA"
+    },
+    {
+      "nodeID": "ra3",
+      "type": "RA"
+    },
+    {
+      "nodeID": "ra4",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "l1",
+      "toID": "ya1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "ya1",
+      "toID": "i1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "l2",
+      "toID": "ya2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "ya2",
+      "toID": "i2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "l3",
+      "toID": "ya3"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "ya3",
+      "toID": "i3"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "l4",
+      "toID": "ya4"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "ya4",
+      "toID": "i4"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "l5",
+      "toID": "ya5"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "ya5",
+      "toID": "i5"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "l6",
+      "toID": "ya6"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "ya6",
+      "toID": "i6"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "l7",
+      "toID": "ya7"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "ya7",
+      "toID": "i7"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "l8",
+      "toID": "ya8"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "ya8",
+      "toID": "i8"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "l9",
+      "toID": "ya9"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "ya9",
+      "toID": "i9"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "i4",
+      "toID": "ra1"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "i5",
+      "toID": "ra1"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "ra1",
+      "toID": "i3"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "i7",
+      "toID": "ra2"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "ra2",
+      "toID": "i6"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "i8",
+      "toID": "ra3"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "i9",
+      "toID": "ra3"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "ra3",
+      "toID": "i7"
+    },
+    {
+      "edgeID": "e27",
+      "fromID": "i1",
+      "toID": "ra4"
+    },
+    {
+      "edgeID": "e28",
+      "fromID": "ra4",
+      "toID": "i2"
+    }
+  ]
+}

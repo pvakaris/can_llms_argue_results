@@ -1,0 +1,198 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I'm still confused from earlier...how does anderson cooper know the exact population of Denmark off the top of his head?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I'm still confused from earlier...how does anderson cooper know the exact population of Denmark off the top of his head?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Education is weird like that.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Education is weird like that.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "He was most likely expecting Sanders to specifically bring up Denmark when asked about universal healthcare and wanted to ZIP ZING POW him right back with some numbers.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n9",
+      "text": "He was most likely expecting Sanders to specifically bring up Denmark when asked about universal healthcare and wanted to ZIP ZING POW him right back with some numbers.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Bernie talks about Denmark often. It's probably a sparknote that he had just because CNN figured it'd show up.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Bernie talks about Denmark often. It's probably a sparknote that he had just because CNN figured it'd show up.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "I would imagine he has some way, likely an earpiece, to talk to some people specially for situations like that.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n15",
+      "text": "I would imagine he has some way, likely an earpiece, to talk to some people specially for situations like that.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "Earpiece: he's got a room full of people telling him what to say.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n18",
+      "text": "Earpiece: he's got a room full of people telling him what to say.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "Hes superhuman",
+      "type": "L"
+    },
+    {
+      "nodeID": "n20",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n21",
+      "text": "Hes superhuman",
+      "type": "I"
+    },
+    {
+      "nodeID": "n22",
+      "text": "He probably knew Sanders would cite Denmark as an example of democratic socialism and was prepared with the figure.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n23",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n24",
+      "text": "He probably knew Sanders would cite Denmark as an example of democratic socialism and was prepared with the figure.",
+      "type": "I"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n11",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n14",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n16",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n17",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n19",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n20",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n22",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n23",
+      "toID": "n24"
+    }
+  ]
+}

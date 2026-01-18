@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "ISIL",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "the 'L' is shitting all over Israel by declaring their land part of the islamic state",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "It's not that I want to shit on Israel or give ISIL what they want",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "that's what you're doing though",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "the levant includes israel",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "if you want to come up with a better name than isis that more accurately represents the territory they cover, great",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Yes, the Levant includes Israel, as well as Syria, Lebanon, Iraq, Jordan, part of Egypt, etc",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "they obviously don't occupy ALL of it, as they don't occupy ALL of Syria",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "if you want to make it the countries in which they have territory, then it should be ISISI or ISIIS (Islamic State of Syria and Iraq, or Iraq and Syria)",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n2",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n5",
+      "toID": "n11"
+    }
+  ]
+}

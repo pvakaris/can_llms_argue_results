@@ -1,0 +1,178 @@
+{
+  "nodes": [
+    {
+      "nodeID": "nL1",
+      "text": "So who does everyone think is the biggest scumbag on stage? I'm thinking Walker has it but Cruz and Christie give him a run for his money.",
+      "type": "L"
+    },
+    {
+      "nodeID": "nL2",
+      "text": "It's definitely Walker",
+      "type": "L"
+    },
+    {
+      "nodeID": "nL3",
+      "text": "Cruz and its not even close. This is coming from a Wisconsinite too.",
+      "type": "L"
+    },
+    {
+      "nodeID": "nL4",
+      "text": "I was going to say Walker but then I remembered Cruz and I vomited in my mouth... So probably him.",
+      "type": "L"
+    },
+    {
+      "nodeID": "nL5",
+      "text": "Walker. I shit things that would be better suited to run this country.",
+      "type": "L"
+    },
+    {
+      "nodeID": "nI1",
+      "text": "I'm thinking Walker has it",
+      "type": "I"
+    },
+    {
+      "nodeID": "nI2",
+      "text": "It's definitely Walker",
+      "type": "I"
+    },
+    {
+      "nodeID": "nI3",
+      "text": "Cruz and its not even close.",
+      "type": "I"
+    },
+    {
+      "nodeID": "nI4",
+      "text": "So probably him.",
+      "type": "I"
+    },
+    {
+      "nodeID": "nI5",
+      "text": "Walker.",
+      "type": "I"
+    },
+    {
+      "nodeID": "nSY1",
+      "type": "YA"
+    },
+    {
+      "nodeID": "nSY2",
+      "type": "YA"
+    },
+    {
+      "nodeID": "nSY3",
+      "type": "YA"
+    },
+    {
+      "nodeID": "nSY4",
+      "type": "YA"
+    },
+    {
+      "nodeID": "nSY5",
+      "type": "YA"
+    },
+    {
+      "nodeID": "nR1",
+      "type": "RA"
+    },
+    {
+      "nodeID": "nR2",
+      "type": "RA"
+    },
+    {
+      "nodeID": "nC1",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "nL1",
+      "toID": "nSY1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "nSY1",
+      "toID": "nI1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "nL2",
+      "toID": "nSY2"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "nSY2",
+      "toID": "nI2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "nL3",
+      "toID": "nSY3"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "nSY3",
+      "toID": "nI3"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "nL4",
+      "toID": "nSY4"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "nSY4",
+      "toID": "nI4"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "nL5",
+      "toID": "nSY5"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "nSY5",
+      "toID": "nI5"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "nI3",
+      "toID": "nR1"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "nR1",
+      "toID": "nI4"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "nI2",
+      "toID": "nR2"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "nR2",
+      "toID": "nI5"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "nI2",
+      "toID": "nC1"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "nI3",
+      "toID": "nC1"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "nC1",
+      "toID": "nI2"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "nC1",
+      "toID": "nI3"
+    }
+  ]
+}

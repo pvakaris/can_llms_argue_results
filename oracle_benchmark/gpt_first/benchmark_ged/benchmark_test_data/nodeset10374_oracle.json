@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Paul is trying to be feisty, but is coming off like a jack ass",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "He needs to regain that cat-like suave persona",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I think he is getting real fed up",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "He is really missing all the things that made people like Ron",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "He's right at home.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n6",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n7",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n5"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I still think he is a secret democrat doing this because he has the influence.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "the establishment GOP hate him,",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "he has no filter.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I'm pretty sure he's a Democrat and just trying to prove he can be elected president.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "The guy is a spineless billionaire, he'll do absolutely anything.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "he would be doing more harm to the democrats if he was....but ok.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n7",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n8",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n9",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n6",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n10",
+      "toID": "n1"
+    }
+  ]
+}

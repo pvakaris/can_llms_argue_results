@@ -1,0 +1,276 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Lol Hillary is so fucked now. These guys are so much more competent than here. Painfully obvious after tonight.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Lol Hillary is so fucked now. These guys are so much more competent than here. Painfully obvious after tonight.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I think Paul or Rubio would have a good chance.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I think Paul or Rubio would have a good chance.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Rubio is the only one that really worries me. I don't think he'll be at the top of the ticket, but I'd put money on him being the veep candidate.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Rubio is the only one that really worries me. I don't think he'll be at the top of the ticket, but I'd put money on him being the veep candidate.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Not really, a lot of them radiate huge alpha confidence.\nThey would eat clinton for breakfast. Clinton may have better plans etc. but you have to hand to the republicans they are a confident bunch.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Not really, a lot of them radiate huge alpha confidence.\nThey would eat clinton for breakfast. Clinton may have better plans etc. but you have to hand to the republicans they are a confident bunch.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Without her screwing up, that is.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "Without her screwing up, that is.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n16",
+      "text": "Shhh, it's always way more fun when they are convinced they are a shoe-in to win when they are totally fucked. (See 2008 and 2012)",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "text": "Shhh, it's always way more fun when they are convinced they are a shoe-in to win when they are totally fucked. (See 2008 and 2012)",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n19",
+      "text": "If by competent, you mean they're like a 3 year old trying to understand calculus, then yes.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n20",
+      "text": "If by competent, you mean they're like a 3 year old trying to understand calculus, then yes.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n21",
+      "text": "",
+      "type": "YA"
+    },
+    {
+      "nodeID": "n22",
+      "text": "",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n23",
+      "text": "",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n24",
+      "text": "",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n25",
+      "text": "",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n26",
+      "text": "",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n12",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n13",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n15",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n16",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n18",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n19",
+      "toID": "n21"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n21",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n5",
+      "toID": "n22"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n22",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n11",
+      "toID": "n23"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n23",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n8",
+      "toID": "n24"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n24",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n2",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n20",
+      "toID": "n25"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n25",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "n25",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n2",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n17",
+      "toID": "n26"
+    },
+    {
+      "edgeID": "e27",
+      "fromID": "n26",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e28",
+      "fromID": "n26",
+      "toID": "n17"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "So can we go through a damn question without attacking Hillary Clinton?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Well, she's a pretty easy target.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "These debates are just as much about attacking the other party as it is about promoting their own party.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "So attack Obama then?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Maybe? Or we could go through a couple of question without vamping for time by attacking somebody else.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n3"
+    }
+  ]
+}

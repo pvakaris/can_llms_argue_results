@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "If you went into this debate blind, not knowing a single thing about any candidates, you'd think O'Malley were winning.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "O'Malley's great out there.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "O'Malley is doing pretty damn good.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "O'Malley is doing well for debate standards.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "He's the only one who looks composed and confident while also making good points .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "O'Malley is strong, firm, and on- point. He has a Presidential voice.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "O'Malley has no charisma, some of his answers might be decent but he puts me to sleep.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n8",
+      "toID": "n1"
+    }
+  ]
+}

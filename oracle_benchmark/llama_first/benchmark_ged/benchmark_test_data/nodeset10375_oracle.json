@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "You have no idea how many people I've bribed",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "The book would either be a 'tell-all' or an 'exposé'. Not 'expose all'.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "It would if he got naked.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Why are you poor? I robbed three banks on my way to this public broadcast.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n5"
+    }
+  ]
+}

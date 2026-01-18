@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "They practically ask thr other canadites \"So how shitty is Trump?\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Could thry be anymore biased against Trump?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "This is a character assassination against Trump.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "That's not what this debate is about",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "He is trying to protect himseslf form these cunning assholes.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "\"Is he a bankrupt hypocrite? Gov. Walker, to you\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "That should be the a question they ask.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n8",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n9",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n10",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n3",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n11",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n6",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n12",
+      "toID": "n7"
+    }
+  ]
+}

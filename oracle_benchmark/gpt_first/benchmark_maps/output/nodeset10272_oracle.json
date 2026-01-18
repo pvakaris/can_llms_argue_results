@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Lincoln Chafee just isn't presidential material. He seems more like a cool college professor.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "I'd argue that he's president material, he's just not figurehead material. If elections weren't just popularity contests he'd probably do just fine.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I get your point, he does have good positions, I was speaking more of his presentation.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "\"Extra credit if you write 420 blaze 4 dayz on your paper.\"",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "he is very charasmatic, but i see what you're saying.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n6",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n3",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n1"
+    }
+  ]
+}

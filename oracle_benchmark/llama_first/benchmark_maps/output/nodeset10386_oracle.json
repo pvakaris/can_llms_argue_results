@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Everybody up here loves hating teachers...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Because the more people learn, the more they realize how batshit insane a lot of these candidates are.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "How so? I'm not too knowledgeable in this topic, so I'd like to hear why you get that impression?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Mostly because they all hate unions and teachers like to ask for more than minimum wage for to do their absolutely essential job.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "i see, but does a significant percentage of teachers in this nation really only earn min. wage?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n7",
+      "type": "TA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n6"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n7",
+      "toID": "n5"
+    }
+  ]
+}

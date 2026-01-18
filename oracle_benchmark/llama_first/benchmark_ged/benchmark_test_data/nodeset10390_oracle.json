@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "No ones debating anything",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Because these aren't debates, they're simultaneous press conferences.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "'cause they all agree on 90% of the issues.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "That's why they call it a debate! (shh it's secretly ironic)",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "this isn't a debate, it's a culling of the herd.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "man, so much this",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n5"
+    }
+  ]
+}

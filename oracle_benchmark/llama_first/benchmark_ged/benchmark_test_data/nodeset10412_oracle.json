@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Chris can tell you.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Jesus, I'm actually starting to like Trump.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He's terrifying as a potential President, but fantastic as entertainment.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Trump is really good at the theatrics of politics and at this point 90% of our politics is theatre.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I like how he stared at the camera in exactly the same way he stared at the apprentices on The Apprentice!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "I was like Awwww shit he's judging me! Donal Trump is judging me yall! DON'T FIRE AMERICA TRUMP!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "We get the government we deserve",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I guess no one caught the True Detective reference",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "I concur.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n10",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n10",
+      "toID": "n3"
+    }
+  ]
+}

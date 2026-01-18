@@ -1,0 +1,107 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Well.. he's a black man and I'm a white woman!",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Panderingggg.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "This was such a disgusting attempt to pander to women voters.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Was it the best answer she could have given? No.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Did you watch the debate? There were numerous times where she alluded to her gender regardless of the question.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Does it matter to women in this country if they are represented in a government that continually tries to dictate what we can and can't do with our uteruses and tries to defund clinics providing birth control and reproductive health screenings to low-income women? Yes.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n9",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n10",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n3",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n6",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n11",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n6"
+    }
+  ]
+}

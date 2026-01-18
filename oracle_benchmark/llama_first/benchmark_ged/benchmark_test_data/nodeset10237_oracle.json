@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Assad's invasion of Syria will be seen as a blunder",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "People misspeak",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He was basically Assad senior. Evil dictator who bulldozed his people when they got too uppity",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n5",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n5"
+    }
+  ]
+}

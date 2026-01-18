@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "The top 10 percent of income earners paid 68 percent of all federal income taxes in 2011 (the latest year available), though they earned 45 percent of all income.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "The bottom 50 percent paid 3 percent of income taxes, but earned 12 percent of income.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Because the bottom fifty percent cannot afford it?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "There is no retort.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "It absolutely should be that way.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "In the fifties and sixties the income tax rate on the nation's wealthiest citizens was ninety percent",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "and as a result the country as a whole was much more successful.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I guess you can try to argue fairness",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "I do not think it is fair for some people to have nothing while others have everything and then try to prevent you from spreading some of that everything to the people who have nothing.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "source please.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Here: http://eml.berkeley.edu//~saez/piketty-saezJEP07taxprog.pdf.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "I do not have a lot of time to research further.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "Also, when I refer to national success, I mean the middle class was far stronger (comparatively wealthier, had more employment benefits despite no real difference in relative pay, etc.), and the poor were also not struggling as much (although it was still generally bad for them).",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n3",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n14",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n6",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n7",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n15",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n9",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n16",
+      "toID": "n5"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "FFS Trump they're not all Mexicans",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "They are to us.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I actually really liked Rubio's stance about the border. Seemed very pragmatic and realistic, almost like he takes it personally. You could actually hear some, what seemed like normal, emotion from him when he spoke briefly about the people who call his office about immigrating here legally.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "I think he said we should build a wall though, and I don't like that idea, but for the most part I think he's got it right.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "Rubio isn't your typical republican, I'll give him that. I don't see the base choosing him, though. Partly because he might fling open the gates and let all the 'Mexicans' in, partly because he's not crass enough to compete with the others feeding the base red meat.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Rubio and Kasich remind me of Huntsman in that they're not batshit insane, so they'll get bounced out sooner than later...",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n8",
+      "type": "PA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n7",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n8"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Chafee just fucked himself.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Webb is right though.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "O'Malley and Clinton just keep talking, but Cooper keeps saying \"you agreed to the rules\" to him.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "To some extent it's up to him to muscle his way in like the others.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "It's a weird part of the game.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Doesn't make him wrong, but crying \"foul\" in a debate is bad form and shows weakness.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It just rubbed me wrong.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Before I got more exposure to Sanders, I was a Webb supporter, because I think his record would preclude the Republicans in Congress from their usual shit, and therefore would be able to work more bi-partisan.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "The Republicans would obstruct Clinton's policies even more than Obama, if you thought that was possible.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "They've always hated her, and have been talking shit for years to prepare for this election cycle.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Definitely agree there.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n12",
+      "text": "Whether she is qualified or not, I don't believe she can win the general election because the Republican party has so thoroughly prepped for it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n13",
+      "text": "I think she could win, it just depends on voter turnout.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n14",
+      "text": "She's not very energizing.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Due to demographics, high turnout means Democratic victories in state-wide and federal elections.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n16",
+      "text": "IIRC, even in the Bush era, more voters were registered as Democrats or indicated left leaning than as Republican or conservative.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n17",
+      "text": "The gap is growing due to each younger generation becoming statistically more progressive.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n18",
+      "text": "Liberals just tend to have lower turnout.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n19",
+      "text": "She could win, I just don't think she would accomplish anything due to obstruction.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n20",
+      "type": "TA"
+    },
+    {
+      "nodeID": "n21",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n17",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n18",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n19",
+      "toID": "n20"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n20",
+      "toID": "n21"
+    }
+  ]
+}

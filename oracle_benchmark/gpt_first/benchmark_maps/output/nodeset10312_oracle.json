@@ -1,0 +1,206 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "scientific DNA evidence that an unborn child is actually a human.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "a fetus has 46 unique chromosomes and therefore is its own person",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Cancer can also have unique chromosomes.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Because the hair on the floor of the barbershop has 46 chromosomes. It doesn't make it any more of a person.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "What about identical twins?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "once you get a complete set of 46 chromosomes, you're a human, which, naturally, happens at conception",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "the fertilized egg has its own complete genetic code that is different from both the mother's and father's.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "We now do blood testing at about 14 weeks for genetic abnormalities by sampling the mother's blood and removing the waste DNA from the fetus.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "The statement you posted is literally true.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "\"Human\" does not necessarily mean \"living person\" under the law",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Scientists have known this for a very long time now.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "He insisted it was a \"recent\" discovery",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "The point he was making was that this evidence made it a \"living person\"",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n15",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n16",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "CA"
+    },
+    {
+      "nodeID": "n18",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n6",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n7",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n8",
+      "toID": "n14"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n14",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n14",
+      "toID": "n1"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n3",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n4",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n5",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n2",
+      "toID": "n15"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n15",
+      "toID": "n2"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n15",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n15",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n15",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n11",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n12",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n16",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n16",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "n10",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n13",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n17",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "n17",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n9",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n18",
+      "toID": "n1"
+    }
+  ]
+}

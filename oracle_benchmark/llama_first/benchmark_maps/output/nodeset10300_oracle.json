@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "how does donald get those huge fucking balls in his pants?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "SWAG",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "He's got fuck you money",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "The Gambler?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "he doesnt need money",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "He puts 'em in his pants just like everyone else, one ball at a time.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n1"
+    }
+  ]
+}

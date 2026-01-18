@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Trump is getting ridiculous questions while other candidates get spoon-fed easy questions.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Trump feeds off of ridiculous questions. Without ridiculous questions he may not be where he is today.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "I just feel like he's being attacked. Let him speak. Let him talk about the issues he feels are important.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "You're supporting Trump here?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "No, I want him to bring up important issues like he has been. He strikes a nerve with alot of Americans. I don't want him to be president.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Yelling rhetoric and buzz words is all he knows how to do though. Notice how any actual solutions he comes up with are just plain stupid. Build a giant wall on the border to solve the illegal immigrant problem? That's the best solution?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "To be fair, He(or anyone) didn't have that much time to respond.. but lets real, in beginning of the debate he mentioned that no one would be bringing it up if he didn't say anything and he's right.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "Right cuz immigration definitely hasn't been a hot button issue for a couple decades or anything.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n5"
+    }
+  ]
+}

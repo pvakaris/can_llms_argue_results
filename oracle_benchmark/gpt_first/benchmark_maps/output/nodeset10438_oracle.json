@@ -1,0 +1,276 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "We were losing 800,000 jobs a month .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "The world 's financial markets system was on the verge of collapse .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "Are we better off today than we were then ? Absolutely .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "The great middle class of this country has been disappearing .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "What we need to do is create millions of jobs by rebuilding our crumbling infrastructure ; raise the minimum wage to $ 15 an hour ; pay equity for women workers ; and our disastrous trade policies , which have cost us millions of jobs ; and make every public college and university in this country tuition free .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "It has n't been this bad since the 1920s .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "The economy does better when you have a Democrat in the White House",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "That 's why we need to have a Democrat in the White House in January 2017.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "We need to reinstate Glass-Steagall",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "A Wall Street crash wiped out millions of jobs and millions of savings for families .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "We are still just as vulnerable Paul Volcker says today .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "We need to separate the casino , speculative , mega-bank gambling that we have to insure with our money , from the commercial banking — namely , reinstating Glass-Steagall .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "My plan is more comprehensive . And frankly , it 's tougher",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "We have to deal with the problem that the banks are still too big to fail .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "We also have to worry about some of the other players — AIG , a big insurance company ; Lehman Brothers , an investment bank . There's this whole area called ``shadow banking . ''",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "text": "The plan that I have put forward would actually empower regulators to break up big banks if we thought they posed a risk .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n17",
+      "text": "I want to make sure we 're going to cover everybody , not what caused the problem last time , but what could cause it next time .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n18",
+      "text": "That 's not true .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n19",
+      "text": "The greed and recklessness and illegal behavior of Wall Street , where fraud is a business model , helped to destroy this economy and the lives of millions of people .",
+      "type": "I"
+    },
+    {
+      "nodeID": "n20",
+      "text": "Bernie Sanders fought them , and helped lead the opposition to deregulation .",
+      "type": "I"
+    },
+    {
+      "nodeID": "s1",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s2",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s3",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s4",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s5",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s6",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s7",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s8",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s9",
+      "type": "RA"
+    },
+    {
+      "nodeID": "s10",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "s1"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "s1",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "s2"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "s2",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "s3"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "s3",
+      "toID": "n7"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n7",
+      "toID": "s4"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "s4",
+      "toID": "n8"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "s5"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n11",
+      "toID": "s5"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "s5",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n12",
+      "toID": "s6"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "s6",
+      "toID": "n9"
+    },
+    {
+      "edgeID": "e16",
+      "fromID": "n14",
+      "toID": "s7"
+    },
+    {
+      "edgeID": "e17",
+      "fromID": "n15",
+      "toID": "s7"
+    },
+    {
+      "edgeID": "e18",
+      "fromID": "s7",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e19",
+      "fromID": "n16",
+      "toID": "s8"
+    },
+    {
+      "edgeID": "e20",
+      "fromID": "n17",
+      "toID": "s8"
+    },
+    {
+      "edgeID": "e21",
+      "fromID": "s8",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e22",
+      "fromID": "n19",
+      "toID": "s9"
+    },
+    {
+      "edgeID": "e23",
+      "fromID": "n20",
+      "toID": "s9"
+    },
+    {
+      "edgeID": "e24",
+      "fromID": "s9",
+      "toID": "n18"
+    },
+    {
+      "edgeID": "e25",
+      "fromID": "n18",
+      "toID": "s10"
+    },
+    {
+      "edgeID": "e26",
+      "fromID": "n13",
+      "toID": "s10"
+    }
+  ]
+}

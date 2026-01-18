@@ -1,0 +1,82 @@
+[
+  {
+    "edgeID": "e1",
+    "fromID": "n1",
+    "toID": "s1"
+  },
+  {
+    "edgeID": "e2",
+    "fromID": "n2",
+    "toID": "s1"
+  },
+  {
+    "edgeID": "e3",
+    "fromID": "s1",
+    "toID": "n1"
+  },
+  {
+    "edgeID": "e4",
+    "fromID": "s1",
+    "toID": "n2"
+  },
+  {
+    "edgeID": "e5",
+    "fromID": "n6",
+    "toID": "s4"
+  },
+  {
+    "edgeID": "e6",
+    "fromID": "n7",
+    "toID": "s4"
+  },
+  {
+    "edgeID": "e7",
+    "fromID": "s4",
+    "toID": "n6"
+  },
+  {
+    "edgeID": "e8",
+    "fromID": "s4",
+    "toID": "n7"
+  },
+  {
+    "edgeID": "e9",
+    "fromID": "n8",
+    "toID": "s5"
+  },
+  {
+    "edgeID": "e10",
+    "fromID": "n9",
+    "toID": "s5"
+  },
+  {
+    "edgeID": "e11",
+    "fromID": "s5",
+    "toID": "n8"
+  },
+  {
+    "edgeID": "e12",
+    "fromID": "s5",
+    "toID": "n9"
+  },
+  {
+    "edgeID": "e13",
+    "fromID": "n8",
+    "toID": "s2"
+  },
+  {
+    "edgeID": "e14",
+    "fromID": "s2",
+    "toID": "n5"
+  },
+  {
+    "edgeID": "e15",
+    "fromID": "n6",
+    "toID": "s3"
+  },
+  {
+    "edgeID": "e16",
+    "fromID": "s3",
+    "toID": "n5"
+  }
+]

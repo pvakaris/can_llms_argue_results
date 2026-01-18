@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "In terms of gay marriage, great answer Kasich. It's nice to hear a different, refreshing perspective from the Republican side of things.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "That answer was so obvious, it was damn near a non-answer.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "But there were candidates on that stage who would have given a very different answer, one that would have been torn apart by most of the media but praised by some of the further right media.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "This isn't really that new, he stated what is pretty much the Catholic Church's stance on gay marriage, of which he is a part of.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "I don't know about attending a gay marriage though, it would sort of amount to a sacrilege, as marriage is a sacrament in the catholic church",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "The Church's position technically and generally speaking, of course, is that gay marriage and acting on homosexual urges and desires is a sin.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Pope Francis essentially reaffirmed this teaching of the church in 2013.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "If you think you are gay, your only real option is to not act on it in any way.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "But the homosexuals acting on those tendencies? JUDGE JUDGE JUDGE, because they're doing something very wrong.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "If you think a church member must uphold and follow every thought and teaching, then you probably shouldn't support marriage equality and probably shouldn't participate in or attend a gay wedding.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "text": "Why would attending a gay marriage be any different than attending a person with a different religion?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n12",
+      "text": "The church accepts marriages in or out of the church and you only need to get it blessed to have it officially recognized",
+      "type": "I"
+    },
+    {
+      "nodeID": "n13",
+      "text": "But a union of the same sex is a distortion of the whole institution",
+      "type": "I"
+    },
+    {
+      "nodeID": "n14",
+      "text": "Do they have the same stance on attending the marriage of a Muslim bigamist?",
+      "type": "I"
+    },
+    {
+      "nodeID": "n15",
+      "text": "Maybe they understand that pretty much every civilization has some form of marriage and that it didn't originate from the church.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n16",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n17",
+      "type": "PA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n10",
+      "toID": "n17"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n11",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e12",
+      "fromID": "n12",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e13",
+      "fromID": "n13",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e14",
+      "fromID": "n14",
+      "toID": "n16"
+    },
+    {
+      "edgeID": "e15",
+      "fromID": "n15",
+      "toID": "n16"
+    }
+  ]
+}

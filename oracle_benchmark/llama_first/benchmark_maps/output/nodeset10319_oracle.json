@@ -1,0 +1,109 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "I hate that I like Trump's realness...",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "it's kind of refreshing to peel off the veneer of spin that most politicians are trying to put out.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "he's being blunt about it.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "It is just so damn refreshing!",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "i love it if he can keep it up and go against the democratic candidate it will be glorious",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "his campaign is such a sideshow but I like it because its the most real.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "he doesn't need anyone else's money.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "I like a candidate who doesn't need / want to take money from \"public interest\" groups.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "But Trump just likes money.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n3",
+      "toID": "n10"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n10",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n5",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n6",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n7",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n8",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n9",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n11",
+      "toID": "n4"
+    }
+  ]
+}

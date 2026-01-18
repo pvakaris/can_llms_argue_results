@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "Am I the only one who noticed that Bernie combed his hair?",
+      "type": "L"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Maybe you're just the only one who gives a shit about their hair.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n3",
+      "text": "No, Bernie is famous for never combing his hair.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n4",
+      "text": "Bernie Sanders is famous for a lot more than his hair.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n5",
+      "text": "The media is famous for distracting us with superficial bullshit like his unkempt hair.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n6",
+      "text": "Don't you worry, I am very politically informed.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n7",
+      "text": "It's just a fun little thing I noticed.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n8",
+      "text": "More little than fun, I'd say.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n9",
+      "text": "You have fun with yourself tho.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n10",
+      "text": "Don't ever let your irrelevancy get you down.",
+      "type": "L"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "CA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n1",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n2",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n11",
+      "toID": "n3"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n3",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n4",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n5",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n6",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n7",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e9",
+      "fromID": "n8",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e10",
+      "fromID": "n9",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e11",
+      "fromID": "n10",
+      "toID": "n11"
+    }
+  ]
+}

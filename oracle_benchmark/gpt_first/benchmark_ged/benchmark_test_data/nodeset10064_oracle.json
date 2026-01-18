@@ -1,0 +1,108 @@
+{
+  "nodes": [
+    {
+      "nodeID": "n1",
+      "text": "The notion that black lives are at much more risk and much more threatened than other American lives and we're just ignoring it",
+      "type": "I"
+    },
+    {
+      "nodeID": "n2",
+      "text": "Black lives are valued less than the lives of other races.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n3",
+      "text": "It's a real problem.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n4",
+      "text": "To bring attention to that problem, we say Black Lives Matter.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n5",
+      "text": "It's because all lives matter is the point of black lives matter.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n6",
+      "text": "All lives matter does not bring attention to the problem.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n7",
+      "text": "Because there are idiots in BLM just like there are in every other group in the world.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n8",
+      "text": "BLM being an ideological extreme doesn't help either.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n9",
+      "text": "Black lives do matter.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n10",
+      "text": "No one is arguing that except for racists.",
+      "type": "I"
+    },
+    {
+      "nodeID": "n11",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n12",
+      "type": "RA"
+    },
+    {
+      "nodeID": "n13",
+      "type": "RA"
+    }
+  ],
+  "edges": [
+    {
+      "edgeID": "e1",
+      "fromID": "n2",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e2",
+      "fromID": "n3",
+      "toID": "n11"
+    },
+    {
+      "edgeID": "e3",
+      "fromID": "n11",
+      "toID": "n4"
+    },
+    {
+      "edgeID": "e4",
+      "fromID": "n4",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e5",
+      "fromID": "n6",
+      "toID": "n12"
+    },
+    {
+      "edgeID": "e6",
+      "fromID": "n12",
+      "toID": "n5"
+    },
+    {
+      "edgeID": "e7",
+      "fromID": "n1",
+      "toID": "n13"
+    },
+    {
+      "edgeID": "e8",
+      "fromID": "n13",
+      "toID": "n2"
+    }
+  ]
+}
